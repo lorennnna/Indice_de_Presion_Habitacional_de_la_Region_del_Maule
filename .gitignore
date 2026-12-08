@@ -5,8 +5,12 @@ __pycache__/
 .ipynb_checkpoints/
 resultados/construccion_indice_ejecutado.ipynb
 
-# Originales extraídos localmente; los paquetes se distribuyen en la raíz y Releases
-/fuentes_originales/
+# Originales extraídos localmente; los paquetes se distribuyen en la raíz y Releases.
+# Excepción: el archivo SAE (60 KB) se incluye porque ejecutar_todo.py lo necesita.
+/fuentes_originales/*
+!/fuentes_originales/mds_pobreza_comunal_2024/
+/fuentes_originales/mds_pobreza_comunal_2024/*
+!/fuentes_originales/mds_pobreza_comunal_2024/sae_ingresos_2024.xlsx
 /fuentes_no_coincidentes/
 
 # Archivos auxiliares de compilación
