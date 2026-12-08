@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+resultados/construccion_indice_ejecutado.ipynb
+
+# Originales extraídos localmente; los paquetes se distribuyen en la raíz y Releases
+/fuentes_originales/
+/fuentes_no_coincidentes/
+
+# Archivos auxiliares de compilación
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.Rhistory
+.RData
+
+# Sistema
+.DS_Store
+Thumbs.db

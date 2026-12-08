@@ -4,7 +4,7 @@ Verificación realizada el 29 de noviembre de 2026 desde la carpeta `Entregables
 
 ## Resultado
 
-- **20 de 20 archivos originales** del [registro de fuentes](datos_preparados/registro_fuentes.csv) están en `fuentes_originales/` y coinciden en tamaño y SHA-256 con el registro.
+- **20 de 20 archivos originales** del [registro de fuentes](datos_preparados/registro_fuentes.csv) coincidieron en tamaño y SHA-256 en la verificación local. En GitHub se distribuyen mediante los cuatro ZIP de la raíz y los adjuntos de Releases; deben extraerse en `fuentes_originales/` conforme al README para repetir esa comprobación.
 - **540 de 540 valores** de las 18 columnas numéricas de `datos_preparados/base_analitica.csv` se reconstruyeron desde esas fuentes para las 30 comunas del Maule. La comparación por comuna, variable, valor y regla está en [conciliacion_trazabilidad.csv](datos_preparados/conciliacion_trazabilidad.csv).
 - **3.780 de 3.780 conteos** de `datos_preparados/censo_por_edad.csv` coinciden con el microdato de personas del Censo 2024: 30 comunas × 18 tramos quinquenales × 7 conteos. El detalle está en [conciliacion_censo_por_edad.csv](datos_preparados/conciliacion_censo_por_edad.csv).
 - El [estado de descarga](datos_preparados/estado_descarga_fuentes.csv) guarda la comprobación de cada archivo.

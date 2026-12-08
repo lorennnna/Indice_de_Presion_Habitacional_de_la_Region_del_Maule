@@ -28,16 +28,16 @@ El índice combina necesidad habitacional, restricción económica, oferta resid
 ├── actualizar_explorador.bat Lanzador para Windows
 ├── actualizar_explorador.sh  Lanzador para macOS/Linux
 ├── explorador_indice_presion_maule.html
-├── fuentes_originales/       20 archivos públicos originales y sus diccionarios
+├── fuentes_originales/       Carpeta local que se crea al extraer las bases originales
 ├── datos_preparados/         Bases tratadas, cartografía y registros de trazabilidad
 ├── codigo/                   Notebook, programas y plantilla del explorador
 ├── resultados/               Resultados de índice, sensibilidad y simulaciones
-├── informe_fuente/           LaTeX editable, figuras y tablas del informe
+├── informe_fuente/           R Markdown editable, formato, figuras y tablas del informe
 ├── presentacion/             LaTeX Beamer editable, figuras y capturas
-└── docs/                     Diccionario y registros de depuración
+└── docs/                     Diccionario y registros de procedencia y conversión
 ```
 
-`fuentes_originales/` conserva los archivos descargados de las instituciones sin modificarlos. `datos_preparados/` contiene sus resúmenes y transformaciones para el análisis. El registro `datos_preparados/registro_fuentes.csv` relaciona cada original con su URL, tamaño y SHA-256.
+`fuentes_originales/` se crea localmente al extraer las bases comprimidas incluidas en la raíz y en Releases, siguiendo las instrucciones del final de este documento. Conserva los archivos descargados de las instituciones sin modificarlos. `datos_preparados/` contiene sus resúmenes y transformaciones para el análisis. El registro `datos_preparados/registro_fuentes.csv` relaciona cada original con su URL, tamaño y SHA-256.
 
 ## Preparar el entorno
 
@@ -76,7 +76,7 @@ python codigo/verificar_trazabilidad.py
 
 - Sin opciones: reproduce el índice, diagnósticos, sensibilidad, figuras, tablas y explorador.
 - `--pdf`: compila el informe desde R Markdown con `codigo/compilar_informe.R`, actualiza las figuras de la presentación y compila Beamer con `latexmk`. Informa un error si falta alguno de los programas requeridos.
-- `--verificar`: comprueba/recupera los originales registrados, concilia las bases y después reproduce los análisis. Los archivos originales ya incluidos y coincidentes no se descargan de nuevo.
+- `--verificar`: comprueba/recupera los originales registrados, concilia las bases y después reproduce los análisis. Los archivos originales ya extraídos y coincidentes no se descargan de nuevo.
 - `codigo/verificar_trazabilidad.py`: solo verifica originales y reconstruye la conciliación, sin ejecutar las simulaciones.
 
 La duración depende del equipo. Las simulaciones principales usan semilla 20261130. El notebook ejecutado se guarda en `resultados/construccion_indice_ejecutado.ipynb`; es un archivo generado y no es necesario distribuirlo junto al notebook fuente.
@@ -133,13 +133,13 @@ También hay lanzadores `.bat` y `.sh`; utilizan el Python disponible para el la
 
 Si se actualizan los datos, deben conservarse los formatos y denominadores y revisarse las fuentes, edades y variables complementarias correspondientes. Después se ejecuta el script maestro y se revisa el producto.
 
-**Importante:** compilar no actualiza automáticamente todas las frases, cifras escritas directamente en LaTeX ni capturas. Los cambios de datos requieren revisar también la interpretación, los límites y las recomendaciones. El script trabaja dentro del repositorio: las copias de PDF y HTML de la carpeta superior de distribución deben sincronizarse después.
+**Importante:** compilar no actualiza automáticamente todas las frases, cifras escritas directamente en las fuentes del informe y la presentación ni capturas. Los cambios de datos requieren revisar también la interpretación, los límites y las recomendaciones. El script trabaja dentro del repositorio: las copias de PDF y HTML de la carpeta superior de distribución deben sincronizarse después.
 
 ## Originales y confidencialidad
 
-Se incluyen las 20 fuentes públicas originales registradas, aproximadamente 486 MB, además de las bases preparadas. Entre ellas están los microdatos anonimizados publicados por INE; el análisis utiliza resúmenes comunales. No se incluyen datos internos de la empresa.
+Las 20 fuentes públicas originales registradas se distribuyen en cuatro ZIP incluidos en la raíz y dos archivos adjuntos en Releases, aproximadamente 486 MB antes del empaquetado adicional. Las instrucciones del final de este documento permiten reunirlas en `fuentes_originales/`. Entre ellas están los microdatos anonimizados publicados por INE; el análisis utiliza resúmenes comunales. No se incluyen datos internos de la empresa.
 
-Las fuentes de contexto del EDA se conservan aunque no todas entren al índice. Sus URLs y huellas están en `datos_preparados/registro_fuentes.csv`. Los ZIP tienen configuración de Git LFS en `.gitattributes`; se debe instalar Git LFS antes de incorporarlos a Git. Esta carpeta es el paquete local; su presencia no acredita por sí sola publicación ni historial de contribuciones en GitHub.
+Las fuentes de contexto del EDA se conservan aunque no todas entren al índice. Sus URLs, tamaños y huellas SHA-256 están en `datos_preparados/registro_fuentes.csv`. Las bases grandes se descargan desde Releases; esta forma de distribución no requiere Git LFS.
 
 ## Resultados de referencia
 
@@ -165,29 +165,43 @@ El comando utiliza `rmarkdown::render()` y genera `informe_fuente/informe_indice
 
 La conversión se verificó contra la referencia LaTeX en las 42 páginas, con igualdad de texto e imagen. Son 25 páginas computables: resumen, cuerpo y referencias; se excluyen portada, índice y anexos. El respaldo previo está fuera de la entrega.
 
-## Fuentes originales pesadas
+## Recuperar las fuentes originales
 
-Los microdatos del Censo 2024 y los permisos de edificación del INE superan el límite de
-100 MB por archivo de GitHub, por lo que no están en el historial del repositorio. Se publican
-como archivos adjuntos en la sección
-[Releases → datos-1](../../releases/tag/datos-1). y datos-2
+Las bases pequeñas están en cuatro ZIP en la raíz del repositorio. Las bases de demografía y permisos se distribuyen como adjuntos en Releases para facilitar su descarga.
 
-| Archivo | Contenido | Fuente | Se usa en |
-|---|---|---|---|
-| `demografia_presion__2026_11.7z` | Microdatos del Censo 2024 de personas y de viviendas, diccionario de variables y anuarios de estadísticas vitales 2021–2023 | INE | Edad de jefes de hogar, estado conyugal, caracterización de viviendas, natalidad y matrimonios |
-| `ine_permisos_2020_2024.7z` | Bases anuales de permisos de edificación 2020–2024 | INE | Oferta residencial (viviendas autorizadas 2022–2024) y sensibilidad al período de los permisos |
+| Ubicación | Archivo | Contenido |
+|---|---|---|
+| Raíz del repositorio | `investigacion_2026_10_26.zip` | Requerimientos habitacionales MINVU |
+| Raíz del repositorio | `mds_pobreza_comunal_2024.zip` | Estimaciones SAE de pobreza por ingresos y multidimensional |
+| Raíz del repositorio | `minvu_factibilidad_suelo_predios.zip` | Catastros prediales MINVU |
+| Raíz del repositorio | `minvu_subsidios_comuna.zip` | Subsidios DS01 y DS49 |
+| [Release Datos-1](https://github.com/lorennnna/Indice_de_Presion_Habitacional_de_la_Region_del_Maule/releases/tag/Datos-1) | `demografia_presion__2026_11.7z` | Microdatos de personas y viviendas del Censo 2024, diccionario y estadísticas vitales 2021–2023 |
+| [Release Datos-2](https://github.com/lorennnna/Indice_de_Presion_Habitacional_de_la_Region_del_Maule/releases/tag/Datos-2) | `ine_permisos_2020_2024.zip` | Bases anuales de permisos de edificación 2020–2024 |
 
 ### Cómo usarlas
 
-1. Descargue ambos archivos desde el Release `datos-v1`.
-2. Descomprímalos con 7-Zip dentro de `fuentes_originales/`, de modo que queden las carpetas
-   `fuentes_originales/demografia_presion_2026_11/` y `fuentes_originales/ine_permisos_2020_2024/`.
-3. Ejecute `python ejecutar_todo.py --verificar` para comprobar que los archivos coinciden
-   con las huellas SHA-256 de `datos/registro_fuentes.csv` y reconstruir la base analítica.
+1. Descargue los dos adjuntos desde **Datos-1** y **Datos-2**.
+2. Cree la carpeta `fuentes_originales/` en la raíz del repositorio y extraiga allí los cuatro ZIP de la raíz y los dos adjuntos. Para el `.7z`, utilice 7-Zip u otro programa compatible.
+3. Compruebe la estructura siguiente. El archivo demográfico publicado tiene dos guiones bajos en su nombre; la carpeta utilizada por los códigos lleva uno. Si la extracción crea una carpeta adicional, coloque su contenido en la ruta indicada, conservando los ZIP originales de personas, viviendas y permisos sin descomprimirlos.
 
-Estas bases solo son necesarias para verificar la trazabilidad desde los datos originales.
-Para reproducir el índice, las figuras y el explorador basta con `python ejecutar_todo.py`,
-que usa las bases procesadas de `datos/`.
+```text
+fuentes_originales/
+├── investigacion_2026_10_26/
+│   └── minvu_deficit_tablas_2024.xlsx
+├── demografia_presion_2026_11/
+│   ├── personas_censo2024.zip
+│   ├── viviendas_censo2024.zip
+│   ├── diccionario_variables_censo2024.xlsx
+│   └── vitales_*.xlsx
+├── ine_permisos_2020_2024/
+│   └── permisos_2020.zip … permisos_2024.zip
+├── mds_pobreza_comunal_2024/
+├── minvu_factibilidad_suelo_predios/
+└── minvu_subsidios_comuna/
+```
 
-Son datos públicos del INE. Los microdatos censales están anonimizados por el INE y en este
-proyecto solo se usan para obtener totales comunales.
+4. Con el entorno preparado, ejecute `python ejecutar_todo.py --verificar`. Comprueba los archivos con los tamaños y huellas SHA-256 de `datos_preparados/registro_fuentes.csv`, reconstruye la conciliación y reproduce los análisis. Si falta un original, intenta recuperarlo desde la URL oficial registrada.
+
+Para reproducir el índice, las figuras y el explorador desde las bases preparadas, basta con `python ejecutar_todo.py`, que utiliza `datos_preparados/`. Para consultar el informe, la presentación y el explorador entregados basta con abrir sus archivos.
+
+Son datos públicos. Los microdatos censales están anonimizados por el INE y en este proyecto se usan para obtener resúmenes comunales.
