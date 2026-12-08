@@ -28,7 +28,7 @@ El índice combina necesidad habitacional, restricción económica, oferta resid
 ├── actualizar_explorador.bat Lanzador para Windows
 ├── actualizar_explorador.sh  Lanzador para macOS/Linux
 ├── explorador_indice_presion_maule.html
-├── fuentes_originales/       Carpeta local que se crea al extraer las bases originales
+├── fuentes_originales/       Límites SAE de pobreza (incluidos); el resto se extrae de los ZIP y Releases
 ├── datos_preparados/         Bases tratadas, cartografía y registros de trazabilidad
 ├── codigo/                   Notebook, programas y plantilla del explorador
 ├── resultados/               Resultados de índice, sensibilidad y simulaciones
@@ -74,7 +74,7 @@ python ejecutar_todo.py --verificar
 python codigo/verificar_trazabilidad.py
 ```
 
-- Sin opciones: reproduce el índice, diagnósticos, sensibilidad, figuras, tablas y explorador.
+- Sin opciones: reproduce el índice, diagnósticos, sensibilidad, figuras, tablas y explorador a partir de `datos_preparados/` y de los límites SAE incluidos en `fuentes_originales/mds_pobreza_comunal_2024/`.
 - `--pdf`: compila el informe desde R Markdown con `codigo/compilar_informe.R`, actualiza las figuras de la presentación y compila Beamer con `latexmk`. Informa un error si falta alguno de los programas requeridos.
 - `--verificar`: comprueba/recupera los originales registrados, concilia las bases y después reproduce los análisis. Los archivos originales ya extraídos y coincidentes no se descargan de nuevo.
 - `codigo/verificar_trazabilidad.py`: solo verifica originales y reconstruye la conciliación, sin ejecutar las simulaciones.
@@ -181,7 +181,7 @@ Las bases pequeñas están en cuatro ZIP en la raíz del repositorio. Las bases 
 ### Cómo usarlas
 
 1. Descargue los dos adjuntos desde **Datos-1** y **Datos-2**.
-2. Cree la carpeta `fuentes_originales/` en la raíz del repositorio y extraiga allí los cuatro ZIP de la raíz y los dos adjuntos. Para el `.7z`, utilice 7-Zip u otro programa compatible.
+2. Cree la carpeta `fuentes_originales/` en la raíz del repositorio y extraiga allí los cuatro ZIP de la raíz y los dos adjuntos. Para el `.7z`, utilice 7-Zip u otro programa compatible. La carpeta `fuentes_originales/` ya existe en el repositorio con el archivo SAE; si al extraer `mds_pobreza_comunal_2024.zip` se pide reemplazarlo, puede aceptar, porque es el mismo archivo.
 3. Compruebe la estructura siguiente. El archivo demográfico publicado tiene dos guiones bajos en su nombre; la carpeta utilizada por los códigos lleva uno. Si la extracción crea una carpeta adicional, coloque su contenido en la ruta indicada, conservando los ZIP originales de personas, viviendas y permisos sin descomprimirlos.
 
 ```text
@@ -202,6 +202,6 @@ fuentes_originales/
 
 4. Con el entorno preparado, ejecute `python ejecutar_todo.py --verificar`. Comprueba los archivos con los tamaños y huellas SHA-256 de `datos_preparados/registro_fuentes.csv`, reconstruye la conciliación y reproduce los análisis. Si falta un original, intenta recuperarlo desde la URL oficial registrada.
 
-Para reproducir el índice, las figuras y el explorador desde las bases preparadas, basta con `python ejecutar_todo.py`, que utiliza `datos_preparados/`. Para consultar el informe, la presentación y el explorador entregados basta con abrir sus archivos.
+Para reproducir el índice, las figuras y el explorador no es necesario descargar ni extraer nada: basta con `python ejecutar_todo.py`, que utiliza `datos_preparados/` y el archivo de límites SAE ya incluido en `fuentes_originales/mds_pobreza_comunal_2024/`. Los demás originales solo se necesitan para `--verificar`. Para consultar el informe, la presentación y el explorador entregados basta con abrir sus archivos.
 
 Son datos públicos. Los microdatos censales están anonimizados por el INE y en este proyecto se usan para obtener resúmenes comunales.
