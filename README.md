@@ -164,3 +164,30 @@ Rscript codigo/compilar_informe.R
 El comando utiliza `rmarkdown::render()` y genera `informe_fuente/informe_indice_final_maule.pdf`. El texto y los encabezados están en Markdown; las tablas y fórmulas conservan composición LaTeX para reproducir el formato verificado. `formato_informe.latex` contiene la configuración de página y portada, y `encabezados_informe.lua` conserva las referencias y los espacios de los encabezados. Los fragmentos `.tex` de tablas y anexos son insumos generados por los análisis. El `.tex` principal es un intermedio temporal de R Markdown y se elimina al compilar. La presentación conserva su fuente Beamer.
 
 La conversión se verificó contra la referencia LaTeX en las 42 páginas, con igualdad de texto e imagen. Son 25 páginas computables: resumen, cuerpo y referencias; se excluyen portada, índice y anexos. El respaldo previo está fuera de la entrega.
+
+## Fuentes originales pesadas
+
+Los microdatos del Censo 2024 y los permisos de edificación del INE superan el límite de
+100 MB por archivo de GitHub, por lo que no están en el historial del repositorio. Se publican
+como archivos adjuntos en la sección
+[Releases → datos-1](../../releases/tag/datos-1). y datos-2
+
+| Archivo | Contenido | Fuente | Se usa en |
+|---|---|---|---|
+| `demografia_presion__2026_11.7z` | Microdatos del Censo 2024 de personas y de viviendas, diccionario de variables y anuarios de estadísticas vitales 2021–2023 | INE | Edad de jefes de hogar, estado conyugal, caracterización de viviendas, natalidad y matrimonios |
+| `ine_permisos_2020_2024.7z` | Bases anuales de permisos de edificación 2020–2024 | INE | Oferta residencial (viviendas autorizadas 2022–2024) y sensibilidad al período de los permisos |
+
+### Cómo usarlas
+
+1. Descargue ambos archivos desde el Release `datos-v1`.
+2. Descomprímalos con 7-Zip dentro de `fuentes_originales/`, de modo que queden las carpetas
+   `fuentes_originales/demografia_presion_2026_11/` y `fuentes_originales/ine_permisos_2020_2024/`.
+3. Ejecute `python ejecutar_todo.py --verificar` para comprobar que los archivos coinciden
+   con las huellas SHA-256 de `datos/registro_fuentes.csv` y reconstruir la base analítica.
+
+Estas bases solo son necesarias para verificar la trazabilidad desde los datos originales.
+Para reproducir el índice, las figuras y el explorador basta con `python ejecutar_todo.py`,
+que usa las bases procesadas de `datos/`.
+
+Son datos públicos del INE. Los microdatos censales están anonimizados por el INE y en este
+proyecto solo se usan para obtener totales comunales.
