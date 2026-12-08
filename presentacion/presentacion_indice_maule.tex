@@ -1,0 +1,660 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs,tabularx,array,colortbl,multirow}
+\usepackage{tikz}
+\usetheme[progressbar=frametitle,numbering=fraction,block=fill,sectionpage=none]{metropolis}
+
+% ---------------------------------------------------------------- colores Independencia
+\definecolor{verde}{HTML}{007A63}
+\definecolor{verdeclaro}{HTML}{52AC32}
+\definecolor{lima}{HTML}{B9C606}
+\definecolor{verdeosc}{HTML}{0B3B31}
+\definecolor{gris}{HTML}{5C6F6D}
+\definecolor{fondo}{HTML}{F4F8F6}
+\definecolor{ocre}{HTML}{B07A2A}
+\setbeamercolor{frametitle}{bg=verdeosc,fg=white}
+\setbeamercolor{progress bar}{fg=lima,bg=verdeclaro!35}
+\setbeamercolor{title separator}{fg=lima}
+\setbeamercolor{alerted text}{fg=verde}
+\setbeamercolor{normal text}{fg=verdeosc,bg=white}
+\setbeamercolor{block title}{bg=verde,fg=white}
+\setbeamercolor{block body}{bg=fondo,fg=verdeosc}
+\setbeamercolor{block title alerted}{bg=ocre,fg=white}
+\setbeamercolor{block body alerted}{bg=ocre!8,fg=verdeosc}
+\setbeamercolor{block title example}{bg=verdeclaro,fg=white}
+\setbeamercolor{block body example}{bg=verdeclaro!8,fg=verdeosc}
+\setbeamercolor{itemize item}{fg=verde}
+\setbeamercolor{enumerate item}{fg=verde}
+\setbeamercolor{caption name}{fg=verde}
+\setbeamertemplate{caption}[numbered]
+\setbeamerfont{caption}{size=\scriptsize}
+\setbeamertemplate{itemize items}{\color{verde}$\blacktriangleright$}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamerfont{title}{size=\LARGE,series=\bfseries}\setbeamerfont{subtitle}{size=\normalsize}
+\renewcommand{\arraystretch}{1.12}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\fuente}[1]{\par\vspace{1pt}{\fontsize{6}{7}\selectfont\color{gris}#1\par}}
+\newcommand{\destaca}[1]{\textcolor{verde}{\textbf{#1}}}
+\setbeamertemplate{footline}{%
+  \hfill\usebeamerfont{page number in head/foot}\color{gris}\insertframenumber/\inserttotalframenumber\hspace{10pt}\vspace{6pt}}
+
+\title{Índice comunal de presión habitacional\\en la Región del Maule}
+
+\author{Jenny Álvarez Moraga \quad·\quad Lorena González Rojas}
+\institute{Consultoría Estadística II · Universidad Católica del Maule\\Constructora e Inmobiliaria Independencia}
+\date{Diciembre 2026}
+\titlegraphic{\vspace*{-1cm}\includegraphics[height=.75cm]{figuras/logo_independencia.png}\hfill\includegraphics[height=.75cm]{figuras/logo_ucm.png}}
+
+\makeatletter
+\providecommand{\insert@pcolumn}{\insert@column}
+\makeatother
+\begin{document}
+
+% ================================================================ 1
+\begin{frame}[plain]
+\vspace*{2pt}
+\includegraphics[height=.85cm]{figuras/logo_independencia.png}\hfill\includegraphics[height=.85cm]{figuras/logo_ucm.png}
+\vfill
+{\usebeamercolor[fg]{normal text}\fontsize{22}{27}\selectfont\bfseries Índice comunal de presión habitacional\\en la Región del Maule\par}
+\vspace{8pt}
+{\color{lima}\rule{\linewidth}{1.2pt}}
+\vspace{6pt}
+
+{\small Jenny Álvarez Moraga \quad·\quad Lorena González Rojas\par}
+\vspace{3pt}
+{\footnotesize\color{gris} Consultoría Estadística II · Universidad Católica del Maule\\Constructora e Inmobiliaria Independencia · Diciembre 2026\par}
+\vfill
+\end{frame}
+
+% ================================================================ 3
+\section{Contexto}
+\begin{frame}{Contexto y objetivo}
+\begin{columns}[c]
+\column{.56\textwidth}
+\begin{itemize}
+\item Independencia necesita \destaca{comparar las 30 comunas del Maule} para decidir dónde iniciar estudios de vivienda nueva.
+\item El MINVU informa \destaca{20.814 requerimientos} de vivienda para 406.964 hogares (2024): dice \emph{cuántas} viviendas faltan.
+\item El índice incorpora \destaca{condiciones que pueden intensificar} esa necesidad o dificultar resolverla.
+\end{itemize}
+\medskip
+\begin{block}{Objetivo}
+Construir un índice de presión habitacional, con datos públicos y comparable entre comunas, que complemente el conteo del MINVU.
+\end{block}
+\column{.4\textwidth}
+\begin{exampleblock}{¿Qué es presión habitacional?}
+La combinación, en cada comuna, de una \textbf{necesidad habitacional observada} y de condiciones que pueden \textbf{intensificarla o dificultar su resolución}.
+\end{exampleblock}
+\medskip
+{\small\textbf{Lectura conjunta:}\\
+\textcolor{verde}{Índice} $\rightarrow$ \emph{dónde} estudiar primero.\\
+\textcolor{verde}{Requerimientos MINVU} $\rightarrow$ \emph{cuántas} viviendas.}
+\end{columns}
+\end{frame}
+
+% ================================================================ 4
+
+
+% ================================================================ 5
+\section{Dimensiones y datos}
+\begin{frame}{Cinco dimensiones, un indicador cada una}
+\begin{table}
+\centering\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\bfseries}p{.17\linewidth}>{\raggedright\arraybackslash}p{.29\linewidth}>{\raggedright\arraybackslash}p{.27\linewidth}Y@{}}
+\toprule
+Dimensión & Indicador & Base de datos & Eleva el índice si…\\
+\midrule
+Necesidad habitacional & Requerimientos cuantitativos por 100 hogares (2024) & MINVU, déficit habitacional con base en Censo 2024 & hay más requerimientos por hogar\\
+Restricción económica & \% de personas en pobreza por ingresos (2024) & MDSF, pobreza comunal SAE 2024 & hay más pobreza por ingresos\\
+Oferta residencial (invertida) & Viviendas autorizadas por año por 100 hogares (2022–2024) & INE, permisos de edificación (obra nueva habitacional) & se autorizan \emph{menos} viviendas\\
+Dinámica de hogares & Tasa media anual de crecimiento de hogares, 2017–2024 & MINVU, tabulados de hogares Censos 2017 y 2024 & los hogares crecen más rápido\\
+Estructura etaria & Jefes de hogar esperados según edad por 100 residentes & INE, Censo 2024 (edades quinquenales y jefaturas) & hay más jefes de hogar esperados\\
+\bottomrule
+\end{tabularx}
+\caption{Dimensiones, indicadores y bases de datos del índice}
+\end{table}
+\fuente{Orientaciones adoptadas: demografía como condición contextual y permisos como oferta potencial autorizada.}
+\end{frame}
+
+% ================================================================ 6
+\begin{frame}{Bases de datos y calidad}
+\begin{columns}[T]
+\column{.5\textwidth}
+\textbf{Construcción de la base}
+\begin{itemize}\small
+\item Diez fuentes públicas revisadas en el EDA; cinco indicadores finales.
+\item Comunas unidas por el Código Único Territorial; \destaca{30 comunas sin datos faltantes}.
+\item Los 540 valores de la base se reconstruyeron desde los archivos oficiales y se verificaron.
+\item La pobreza SAE es una \destaca{estimación con intervalo}: se usa en las simulaciones.
+\end{itemize}
+\column{.46\textwidth}
+\textbf{Consideraciones éticas}
+\begin{itemize}\small
+\item Solo datos públicos y agregados por comuna.
+\item Interpretación a escala comunal, con resguardo frente a la falacia ecológica.
+\item Asociaciones territoriales en el período estudiado.
+\item Lenguaje respetuoso: la presión describe condiciones habitacionales del territorio.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 7
+\begin{frame}{Preparación de los indicadores}
+\begin{columns}[c]
+\column{.52\textwidth}
+\textbf{Normalización mínimo–máximo (0 a 100)}
+\[ z_{ij}=100\,\frac{x_{ij}-\min_i x_{ij}}{\max_i x_{ij}-\min_i x_{ij}} \]
+\begin{itemize}\small
+\item Se requiere $\max_i x_{ij}>\min_i x_{ij}$ en cada indicador. Extremos: 0 y 100, con sentido orientado a presión.
+\item La oferta se invierte: $z^{\text{oferta}}=100-z$.
+\item Valores atípicos: regla de 1,5 RIC ($RIC=Q_3-Q_1$). Se conservan por ser datos oficiales verificados.
+\item \destaca{Pencahue} autoriza 4,95 viviendas por 100 hogares: \emph{cinco veces} la mediana (0,95).
+\end{itemize}
+\column{.44\textwidth}
+\begin{figure}
+\centering
+\includegraphics[width=.92\linewidth]{figuras/fig_dist_3_permisos_por100.pdf}
+\caption{Distribución de la oferta residencial invertida (0–100)}
+\end{figure}
+\fuente{permisos de edificación INE 2022–2024.}
+\end{columns}
+\end{frame}
+
+% ================================================================ 8
+\section{Método}
+\begin{frame}{¿Por qué Spearman? Diagnóstico complementario}
+\begin{columns}[c]
+\column{.55\textwidth}
+\begin{table}
+\centering\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Dimensión & $W$ & Valor $p$ & Atípicos & Normalidad\\
+\midrule
+Necesidad habitacional & 0,970 & 0,542 & 0 & No se rechaza\\
+Restricción económica & 0,973 & 0,624 & 0 & No se rechaza\\
+\rowcolor{lima!25}Oferta residencial & 0,757 & $<$0,001 & 2 & \textbf{Se rechaza}\\
+Dinámica de hogares & 0,957 & 0,261 & 4 & No se rechaza\\
+Estructura etaria & 0,958 & 0,274 & 2 & No se rechaza\\
+\bottomrule
+\end{tabular}}
+\caption{Prueba de Shapiro–Wilk y valores atípicos por indicador}
+\end{table}
+\fuente{Diagnóstico de distribuciones bajo un modelo de observaciones independientes.}
+\column{.41\textwidth}
+\begin{alertblock}{Decisión}
+Interesa comparar asociaciones monotónicas y reducir la influencia de la magnitud de los extremos sobre la correlación. Shapiro--Wilk complementa el diagnóstico.
+\end{alertblock}
+\begin{block}{CRITIC no paramétrico}
+Spearman compara el \textbf{orden de las comunas}. Pearson se conserva como contraste. La desviación estándar y el mínimo--máximo mantienen sensibilidad a los extremos.
+\end{block}
+\end{columns}
+\end{frame}
+
+% ================================================================ 9
+\begin{frame}{Cómo funciona CRITIC no paramétrico}
+\begin{columns}[T]
+\column{.47\textwidth}
+\begin{enumerate}\small
+\item \textbf{Dispersión} $s_j$: cuánto diferencia el indicador a las comunas.
+\item \textbf{Correlación de Spearman} $r_{jk}$ entre cada par de indicadores.
+\item \textbf{Contraste}: \[C_j=s_j\sum_k(1-r_{jk})\]
+\item \textbf{Peso}: $w_j=C_j/\sum_h C_h$, si $\sum_h C_h>0$; entonces $w_j\ge 0$ y $\sum_j w_j=1$.
+\item \textbf{Índice}: $I_i=\sum_j w_j z_{ij}$, una \destaca{combinación convexa}: queda entre 0 y 100; con pesos y normalización fijos, subir una dimensión eleva el puntaje.
+\end{enumerate}
+\column{.5\textwidth}
+\begin{table}
+\centering\footnotesize
+\resizebox{.86\linewidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Dimensión & $s_j$ & $\sum(1-r_{jk})$ & $C_j$ & $w_j$\\
+\midrule
+Necesidad & 25,63 & 4,06 & 103,93 & 22,30\,\%\\
+Pobreza & 25,50 & 4,13 & 105,43 & 22,62\,\%\\
+Oferta & 20,86 & 4,18 & 87,24 & 18,72\,\%\\
+Dinámica & 21,39 & 4,58 & 98,01 & 21,03\,\%\\
+Estructura etaria & 18,61 & 3,84 & 71,49 & 15,34\,\%\\
+\midrule
+Total & & & 466,10 & 100\,\%\\
+\bottomrule
+\end{tabular}}
+\caption{Cálculo de los pesos con las 30 comunas}
+\end{table}
+\fuente{fórmula de Diakoulaki et al. (1995) con correlación de Spearman.}
+\vspace{-4pt}
+\begin{itemize}\scriptsize\setlength{\itemsep}{0pt}
+\item Pesos \destaca{equilibrados} (15,3\,\% a 22,6\,\%); estructura etaria recibe el menor.
+\item \emph{Bootstrap} (5.000 réplicas): bandas percentiles de sensibilidad al remuestreo. Pesos iguales: $\rho=0{,}991$.
+\item Con Pearson, el orden es casi idéntico ($\rho=0{,}996$).
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 11
+\section{Resultados}
+\begin{frame}{El índice en el territorio}
+\begin{columns}[c]
+\column{.56\textwidth}
+\begin{figure}
+\centering
+\includegraphics[width=.92\linewidth]{figuras/fig_mapa_indice.pdf}
+\caption{Índice de presión habitacional por comuna}
+\end{figure}
+\fuente{datos MINVU, INE y MDSF; cartografía MINVU 2024.}
+\column{.4\textwidth}
+\begin{itemize}\small
+\item Dos zonas de alta presión:
+  \begin{itemize}\footnotesize
+  \item \destaca{secano costero del sur}: Chanco, Pelluhue, Cauquenes;
+  \item \destaca{valle del Mataquito}: Curepto, Licantén, Hualañé, Rauco.
+  \end{itemize}
+\item Talca, Curicó y comunas vecinas quedan bajo la mediana (54,29 puntos).
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 12
+\begin{frame}[shrink=6]{Ordenamiento de las 30 comunas}
+\begin{columns}[c]
+\column{.55\textwidth}
+\begin{figure}
+\centering
+\includegraphics[height=.66\textheight]{figuras/fig_ranking_indice.pdf}
+\caption{Índice de las 30 comunas, coloreado según su grupo}
+\end{figure}
+\fuente{línea discontinua: mediana regional.}
+\column{.42\textwidth}
+\begin{table}
+\centering\footnotesize
+\begin{tabular}{@{}rlrr@{}}
+\toprule
+Puesto & Comuna & Índice & Req.\\
+\midrule
+1 & Chanco & 83,07 & 236\\
+2 & Curepto & 75,45 & 263\\
+3 & Pelluhue & 65,92 & 120\\
+4 & Licantén & 65,66 & 177\\
+5 & Hualañé & 64,72 & 216\\
+\bottomrule
+\end{tabular}
+\caption{Cinco comunas con mayor puntaje}
+\end{table}
+\fuente{Req.: requerimientos MINVU.}
+\small Pelluhue supera a Licantén por 0,26 puntos; los puestos 4 a 8 se separan por 3,38. Conviene leer esos puestos considerando la proximidad de sus puntajes.
+\end{columns}
+\end{frame}
+
+% ================================================================ 13
+\begin{frame}{Lectura conjunta: presión y volumen}
+\begin{table}
+\centering\small
+\begin{tabular}{|>{\bfseries}p{.15\linewidth}|p{.36\linewidth}|p{.36\linewidth}|}
+\hline
+& \textbf{Pocos requerimientos} & \textbf{Muchos requerimientos}\\
+\hline
+Presión alta & Chanco, Curepto, Pelluhue, Licantén, Hualañé, Rauco, Pelarco y Retiro & \cellcolor{verde!15}\textbf{Romeral, Longaví, Cauquenes, Parral, San Clemente, Colbún y Linares}\\
+\hline
+Presión baja & San Rafael, Villa Alegre, Vichuquén, Río Claro, Pencahue, Sagrada Familia y Empedrado & Curicó, Maule, Yerbas Buenas, Molina, Teno, Talca, Constitución y San Javier\\
+\hline
+\end{tabular}
+\caption{Comunas según índice y requerimientos MINVU (ejemplo con la mediana como umbral)}
+\end{table}
+\fuente{medianas: 54,29 puntos y 324,5 requerimientos.}
+\begin{itemize}\small
+\item La mediana es \emph{un} umbral posible: la empresa puede usar otro según el tipo de proyecto.
+\item Las cinco primeras tienen menos requerimientos que la mediana y puntaje alto en la combinación adoptada.
+\item Talca (4.549) y Curicó (3.223) registran muchos requerimientos y menor puntaje del índice.
+\end{itemize}
+\end{frame}
+
+% ================================================================ 14
+\begin{frame}{Presión relativa y volumen de necesidad}
+\begin{columns}[c]
+\column{.56\textwidth}
+\begin{figure}
+\centering
+\includegraphics[width=.96\linewidth]{figuras/fig_niveles_percentiles.pdf}
+\caption{Posición percentil en el índice y en los requerimientos MINVU}
+\end{figure}
+\fuente{percentil $=100(\text{rango}-1)/29$, sin umbrales.}
+\column{.41\textwidth}
+\begin{itemize}\small
+\item \textbf{Eje vertical, prioridad}: más arriba, más presión.
+\item \textbf{Eje horizontal, necesidad}: más a la derecha, más requerimientos MINVU. La factibilidad requiere antecedentes locales.
+\end{itemize}
+\vspace{2pt}
+{\footnotesize
+\destaca{Cauquenes} (79 / 76): alta presión y 809 requerimientos.\\
+\destaca{Pelluhue} (93 / 7): puntaje alto y menor necesidad registrada.\\
+\destaca{Talca} (24 / 100): mucho volumen, menos presión.}
+\end{columns}
+\end{frame}
+
+% ================================================================ 15
+\section{Comparación con PCA}
+\begin{frame}{Comparación con PCA (primer componente)}
+\begin{columns}[c]
+\column{.42\textwidth}
+\begin{figure}
+\centering
+\includegraphics[width=.95\linewidth]{figuras/fig_critic_pc1.pdf}
+\caption{Puesto de cada comuna según CRITIC y según PC1}
+\end{figure}
+\fuente{diagonal: mismo puesto.}
+\column{.55\textwidth}
+\begin{table}
+\centering\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Dimensión & Coef. PC1 & Varianza recogida\\
+\midrule
+Necesidad & $+0{,}420$ & 30,0\,\%\\
+Pobreza & $+0{,}270$ & 12,4\,\%\\
+Oferta (inv.) & $+0{,}136$ & 3,2\,\%\\
+\rowcolor{ocre!20}Dinámica de hogares & $\mathbf{-0{,}556}$ & 52,7\,\%\\
+Estructura etaria & $+0{,}651$ & 72,1\,\%\\
+\bottomrule
+\end{tabular}
+\caption{Coeficientes de PC1 (explica el 34,08\,\% de la varianza)}
+\end{table}
+\begin{itemize}\footnotesize
+\item Más crecimiento de hogares \emph{baja} el puntaje: contradice la definición.
+\item PC1 maximiza varianza en un eje; CRITIC \destaca{conserva las cinco dimensiones} y considera correlaciones al ponderar.
+\item Spearman CRITIC–PC1 = 0,382; Pelluhue baja del 3.º al 19.º.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 16
+\section{Sensibilidad y robustez}
+\begin{frame}{¿Cambia el resultado con otras decisiones?}
+\begin{columns}[c]
+\column{.52\textwidth}
+\begin{table}
+\centering\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrcc@{}}
+\toprule
+Escenario & $\rho$ & Top 5 & Grupo prior.\\
+\midrule
+Pesos iguales & 0,991 & 5/5 & 7/7\\
+CRITIC con Pearson & 0,996 & 5/5 & 7/7\\
+Extremos recortados 5–95\,\% & 0,940 & 5/5 & 6/7\\
+Normalización por percentiles & 0,869 & 4/5 & 6/7\\
+Puntajes $z$ & 0,984 & 5/5 & 6/7\\
+Agregación geométrica & 0,791 & 4/5 & 6/7\\
+Sin pobreza SAE & 0,788 & 4/5 & 4/7\\
+Sacar una comuna (mínimo) & 0,986 & 5/5 & 7/7\\
+Otros períodos de permisos & 0,946–0,968 & 4–5/5 & --\\
+\bottomrule
+\end{tabular}}
+\caption{Sensibilidad del ordenamiento a decisiones metodológicas}
+\end{table}
+\fuente{$\rho$: Spearman con el índice principal.}
+\column{.44\textwidth}
+\begin{itemize}\small
+\item Pesos, correlación y período de permisos: \destaca{mantienen un orden global parecido}.
+\item Lo que más influye es \emph{qué} dimensiones se incluyen (sobre todo la pobreza) y cómo se agregan.
+\item Cortes P40–P60: Cauquenes, Longaví, Parral y San Clemente son prioritarias en los \destaca{9 cortes}.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 17
+\begin{frame}{¿Qué cambia al retirar una dimensión?}
+\begin{table}\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Se retira & $\rho$ & Top 5 común & Grupo común & Recom.\\
+\midrule
+Necesidad habitacional & 0,875 & 4/5 & 6/7 & 3/4\\
+Restricción económica & 0,788 & 4/5 & 4/7 & 3/4\\
+Oferta residencial & 0,843 & 4/5 & 6/7 & 4/4\\
+Dinámica de hogares & 0,915 & 4/5 & 7/7 & 4/4\\
+Estructura etaria & 0,951 & 4/5 & 7/7 & 4/4\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{itemize}\small
+\item Cauquenes y Longaví permanecen en las cinco exclusiones.
+\item San Clemente sale al retirar necesidad habitacional; Parral, al retirar restricción económica.
+\item Al retirar estructura etaria permanecen las siete originales y entra Maule.
+\end{itemize}
+\fuente{se recalcula CRITIC con cuatro criterios. Recom.: permanencia de las cuatro candidatas. Detalle de las 30 comunas en el informe.}
+\end{frame}
+
+\begin{frame}{Qué representa el índice y qué decisiones incorpora}
+\begin{itemize}\small
+\item Combina condiciones habitacionales, económicas, de oferta y demográficas para orientar estudios. Las pruebas evalúan su estabilidad interna.
+\item Estructura etaria: aproxima jefaturas esperadas según la composición por edad. Su aporte positivo se adopta como hipótesis de planificación.
+\item El promedio ponderado permite que dimensiones altas compensen otras bajas, para resumir el perfil conjunto de cada comuna.
+\item Pelluhue ocupa el tercer puesto con necesidad normalizada de 0,8 y otras dimensiones altas: muestra el efecto de esa compensación.
+\item La agregación geométrica cambia hasta 22 puestos: las conclusiones dependen de cómo se combinan los criterios.
+\end{itemize}
+\fuente{OECD et al. (2008); Paciorek (2013). La orientación demográfica en el Maule se declara como hipótesis del índice.}
+\end{frame}
+
+\begin{frame}{Sensibilidad a los pesos mediante bootstrap}
+\begin{enumerate}\small
+\item Remuestrear comunas completas y recalcular los cinco pesos juntos: 5.000 réplicas, suma uno.
+\item Aplicar cada vector a las 30 comunas originales con su matriz normalizada fija.
+\item Comparar puestos, top 5 y pertenencia al grupo prioritario.
+\end{enumerate}
+\small Spearman mediano: 0,989; P5: 0,970.\\
+Top 5 idéntico: 81,1\,\%. Grupo prioritario idéntico: 61,3\,\%.
+\vspace{5pt}
+\small Las bandas describen sensibilidad al remuestreo de comunas bajo un diseño de filas independientes. Las correlaciones se recalculan en cada réplica.
+\fuente{Efron y Tibshirani (1993); Davison y Hinkley (1997); OECD et al. (2008); Lahiri (2003). Referencias completas en el informe.}
+\end{frame}
+
+\begin{frame}{Pruebas de estrés mediante perturbaciones}
+\begin{columns}[c]
+\column{.5\textwidth}
+\begin{table}
+\centering\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Estrés complementario (10.000 corridas) & $\rho$ mediano & Top 5 idéntico\\
+\midrule
+Pobreza SAE (entre sus límites) & 0,936 & 15,3\,\%\\
+Ruido 5\,\% del RIC & 0,995 & 97,2\,\%\\
+Ruido 10\,\% del RIC & 0,986 & 68,6\,\%\\
+Conjunto SAE y ruido & 0,934 & 14,3\,\%\\
+\bottomrule
+\end{tabular}}
+\caption{Resultados por régimen de simulación}
+\end{table}
+\fuente{semilla 20261130. Cuatro regímenes de perturbación. Conjunto: pobreza SAE y ruido del 5\,\% del RIC; pesos CRITIC recalculados.}
+\begin{itemize}\footnotesize
+\item En los escenarios evaluados, el escenario triangular SAE mueve más el orden: el índice varía con DE de 2,1 a 3,7 puntos.
+\item Chanco: 1.º en el 93,3\,\%; Curepto en el top 5 en el 99,9\,\%.
+\end{itemize}
+\column{.47\textwidth}
+\begin{figure}
+\centering
+\includegraphics[height=.62\textheight,keepaspectratio]{figuras/fig_bandas_puestos.pdf}
+\caption{Bandas de puestos (percentil 5 a 95) en el régimen conjunto}
+\end{figure}
+\fuente{Bandas centrales de puestos bajo los supuestos del escenario conjunto.}
+\end{columns}
+\end{frame}
+
+% ================================================================ 18
+\begin{frame}[shrink=7]{Implicancias para la decisión}
+\begin{table}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Comuna & Puesto & Presencia en el grupo (\%) & Cortes (de 9) & Períodos (de 4)\\
+\midrule
+\rowcolor{verde!12}Cauquenes & 7 & 99,8 & 9 & 4\\
+\rowcolor{verde!12}Longaví & 8 & 99,8 & 9 & 4\\
+\rowcolor{verde!12}San Clemente & 11 & 91,4 & 9 & 4\\
+\rowcolor{verde!12}Parral & 10 & 83,4 & 9 & 4\\
+Romeral & 6 & 99,9 & 6 & 4\\
+Colbún & 12 & 57,9 & 6 & 2\\
+Linares & 14 & 45,2 & 6 & 2\\
+Curicó & 18 & 39,6 & 3 & 0\\
+\bottomrule
+\end{tabular}
+\caption{Presencia en el grupo prioritario: simulaciones, cortes y períodos de permisos}
+\end{table}
+\fuente{Presencia: porcentaje de corridas en que la comuna integra el grupo. Cortes P40–P60 y cuatro períodos de permisos.}
+\begin{itemize}\small
+\item \destaca{Iniciar estudios}: Cauquenes y Longaví permanecen prioritarias al retirar cualquiera de las dimensiones. San Clemente depende de mantener necesidad habitacional y Parral, restricción económica.
+\item \destaca{Confirmar con información local} Romeral, Colbún y Linares.
+\end{itemize}
+\end{frame}
+
+% ================================================================ 19
+\section{Caracterización}
+\begin{frame}{¿Cómo son los grupos de comunas?}
+\begin{columns}[c]
+\column{.58\textwidth}
+\begin{table}
+\centering\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Presión alta} & \multicolumn{2}{c}{Presión baja} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Variable (mediana) & Muchos & Pocos & Muchos & Pocos & Región\\
+\midrule
+Personas separadas (\%) & \textbf{3,2} & 2,6 & 2,9 & 2,5 & 2,8\\
+Personas divorciadas (\%) & \textbf{3,4} & 2,7 & 3,3 & 2,4 & 2,8\\
+Nacidos vivos (por 1.000) & 9,8 & 8,4 & \textbf{10,0} & 9,4 & 9,7\\
+Viviendas rurales (\%) & 56,7 & \textbf{60,7} & 25,8 & 54,0 & 55,4\\
+Viviendas de temporada (\%) & 8,7 & \textbf{13,7} & 4,4 & 10,1 & 9,0\\
+Hacinamiento (\%) & 5,8 & 5,4 & \textbf{6,1} & 5,8 & 5,7\\
+Paredes de adobe o precarias (\%) & 4,8 & 6,6 & 2,4 & \textbf{7,3} & 6,2\\
+\bottomrule
+\end{tabular}}
+\caption{Medianas de variables de caracterización por grupo (fuera del índice)}
+\end{table}
+\fuente{Censo 2024 de personas y viviendas (INE); estadísticas vitales INE 2021–2023.}
+\column{.38\textwidth}
+\begin{itemize}\footnotesize
+\item \textbf{Grupo prioritario}: medianas cercanas a las comunales; más separaciones y divorcios.
+\item \textbf{Alta presión y poco volumen}: rurales y costeras; Pelluhue tiene 45,5\,\% de viviendas de temporada.
+\item \textbf{Ciudades}: más jóvenes y natalidad; menor proporción del indicador de paredes de adobe o precarias. La materialidad se interpreta junto con conservación y condiciones estructurales.
+\item Caracterización descriptiva de los grupos.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 20
+\section{Explorador interactivo}
+\begin{frame}{Explorador interactivo: una herramienta para la empresa}
+\begin{columns}[c]
+\column{.6\textwidth}
+\begin{figure}
+\centering
+\includegraphics[height=.65\textheight,keepaspectratio]{capturas/cap_ficha_resumen.png}
+\caption{Ficha comunal: puntaje, requerimientos, perfil y sensibilidad}
+\end{figure}
+\fuente{captura del explorador interactivo.}
+\column{.37\textwidth}
+\begin{itemize}\footnotesize
+\item HTML autónomo, consultable sin conexión.
+\item \textbf{Índice CRITIC}: mapa, ranking e indicadores; pesos fijos.
+\item \textbf{Ficha comunal}: perfil sociodemográfico, vivienda, DS01/DS49, predios, fotografías y sensibilidad.
+\item \textbf{Comparación CRITIC–PCA}: ambos mapas lado a lado y cambios de puesto.
+\item \textbf{Comparar escenarios}: probar otros pesos.
+\item Actualización desde datos, plantilla y código.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 23
+
+
+% ================================================================ 24
+\begin{frame}{¿Qué cambia con el escenario elegido?}
+\begin{columns}[T]
+\column{.6\textwidth}
+\begin{figure}
+\centering
+\includegraphics[width=.92\linewidth]{capturas/cap_esc_mapas.png}\\[3pt]
+\includegraphics[width=.92\linewidth]{capturas/cap_esc_kpis.png}
+\caption{CRITIC frente a «Vivienda con subsidio», con Linares seleccionada, y resumen del cambio}
+\end{figure}
+\fuente{capturas del explorador.}
+\column{.37\textwidth}
+\begin{itemize}\footnotesize
+\item Con más peso a necesidad y pobreza, \destaca{Linares sube 7 puestos} (14.º $\rightarrow$ 7.º) y Talca sube 8.
+\item El orden general se mantiene: Spearman 0,917; coinciden 3 de las 5 primeras y el mayor cambio es de 9 puestos.
+\item Recalcula el escenario en el navegador: \emph{¿qué pasa si priorizamos proyectos con subsidio?}
+\item Incluye además el gráfico presión–necesidad y la tabla de cambios de puesto de las 30 comunas.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% ================================================================ 25
+\section{Conclusiones}
+\begin{frame}{Conclusiones y recomendaciones}
+\begin{columns}[T]
+\column{.49\textwidth}
+\begin{block}{Conclusiones}
+\footnotesize
+\begin{itemize}
+\item El índice combina cinco dimensiones y compara las 30 comunas del Maule en el período estudiado.
+\item Chanco y Curepto encabezan el ranking y permanecen en el top 5 en más del 99\,\% de las simulaciones conjuntas.
+\item Pearson y pesos iguales generan rankings muy parecidos. La inclusión de dimensiones y la forma de agregarlas producen cambios mayores.
+\item El bootstrap describe sensibilidad de los pesos al remuestreo: top 5 idéntico en 81,1\,\% y grupo prioritario idéntico en 61,3\,\%.
+\end{itemize}
+\end{block}
+\column{.47\textwidth}
+\begin{exampleblock}{Recomendaciones}
+\footnotesize
+\begin{itemize}
+\item Iniciar estudios en Cauquenes y Longaví. San Clemente y Parral: prioridad vinculada a necesidad y pobreza, respectivamente.
+\item Revisar Romeral según el corte de requerimientos, y Colbún y Linares por su sensibilidad a los escenarios.
+\item Complementar con suelo, normativa, costos, oferta efectiva y posibilidades de acceso de los hogares.
+\item Actualizar con una referencia común para comparar años y contrastar con evidencia habitacional independiente.
+\end{itemize}
+\end{exampleblock}
+\end{columns}
+\smallskip
+{\scriptsize\color{gris}Alcance: puntajes relativos al período estudiado; oferta autorizada; orientación etaria como hipótesis de planificación.}
+\end{frame}
+
+% ================================================================ 26
+\begin{frame}{Bibliografía}
+\scriptsize
+\begin{itemize}
+\item Allik, M., Leyland, A., Travassos Ichihara, M. Y. y Dundas, R. (2020). Creating small-area deprivation indices: a guide for stages and options. \emph{Journal of Epidemiology and Community Health}, 74(1), 20–25.
+\item Altıntaş, F. F. (2024). A new approach for the measurement of criterion weights in the scope of multi-criteria decision making: Spearman rank correlation-based expanded CRITIC method (SRCBECM). \emph{Journal of Statistics and Applied Sciences}, 10, 10–34.
+\item Diakoulaki, D., Mavrotas, G. y Papayannakis, L. (1995). Determining objective weights in multiple criteria problems: The CRITIC method. \emph{Computers \& Operations Research}, 22(7), 763–770.
+\item Hick, R., Pomati, M. y Stephens, M. (2022). Severe housing deprivation in the European Union: a joint analysis of measurement and theory. \emph{Social Indicators Research}.
+\item Jolliffe, I. T. y Cadima, J. (2016). Principal component analysis: a review and recent developments. \emph{Philosophical Transactions of the Royal Society A}, 374, 20150202.
+\item OECD, European Union y JRC (2008). \emph{Handbook on Constructing Composite Indicators: Methodology and User Guide}. OECD Publishing.
+\item Paciorek, A. (2013). \emph{The long and the short of household formation}. FEDS 2013-26, Federal Reserve Board.
+\item Efron, B. y Tibshirani, R. J. (1993). \emph{An Introduction to the Bootstrap}. Chapman \& Hall.
+\item Davison, A. C. y Hinkley, D. V. (1997). \emph{Bootstrap Methods and Their Application}. Cambridge University Press.
+\item Lahiri, S. N. (2003). \emph{Resampling Methods for Dependent Data}. Springer.
+\item Instituto Nacional de Estadísticas. Resultados Censo 2024; Permisos de edificación; Estadísticas vitales.
+\item Ministerio de Desarrollo Social y Familia. Pobreza comunal 2024 (SAE).
+\item Ministerio de Vivienda y Urbanismo. Déficit habitacional con base en Censo 2024.
+\end{itemize}
+\end{frame}
+
+% ================================================================ 27
+{\setbeamercolor{background canvas}{bg=verdeosc}
+\begin{frame}[plain]
+\centering
+\vfill
+{\color{white}\Huge\bfseries ¡Gracias por su atención!}\\[14pt]
+{\color{lima}\large Índice comunal de presión habitacional · Región del Maule}\\[24pt]
+{\color{white}\small Jenny Álvarez Moraga \quad·\quad Lorena González Rojas}\\[30pt]
+\colorbox{white}{\includegraphics[height=.8cm]{figuras/logo_independencia.png}\hspace{14pt}\includegraphics[height=.8cm]{figuras/logo_ucm.png}}
+\vfill
+\end{frame}}
+
+\end{document}
+
+

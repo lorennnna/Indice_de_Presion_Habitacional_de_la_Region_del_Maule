@@ -1,0 +1,155 @@
+\section*{Anexo técnico: hallazgos de sensibilidad y robustez}
+\label{anexo:robustez}
+Los cuadros siguientes detallan los resultados resumidos en la Sección~\ref{sec:sensibilidad}. En todos ellos, la base y el índice principal se mantienen como referencia.
+
+\subsection*{Distribuciones antes de la normalización}
+\cuadro{tab:diagnostico}{Estadísticos descriptivos de los cinco indicadores originales}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Indicador & Mínimo & Mediana & Máximo & Asimetría\\
+\midrule
+Déficit por 100 hogares & 3,42 & 4,91 & 6,94 & 0,42\\
+Pobreza SAE (\%) & 19,33 & 24,42 & 32,13 & 0,41\\
+Permisos por 100 hogares & 0,44 & 0,95 & 4,95 & 2,39\\
+Crecimiento hogares (\%) & 0,07 & 2,10 & 3,68 & -0,10\\
+Jefaturas esperadas por 100 & 32,16 & 37,55 & 42,12 & -0,14\\
+\bottomrule
+\end{tabularx}}
+\nota{La oferta aparece en viviendas autorizadas por año por 100 hogares; se invierte solo al construir el índice. La asimetría positiva de permisos justifica probar la influencia de los extremos manteniendo la especificación principal como referencia.}
+
+\cuadro{tab:correlaciones}{Correlaciones entre indicadores orientados}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}YYrr@{}}
+\toprule
+Indicador 1 & Indicador 2 & Pearson & Spearman\\
+\midrule
+Déficit & Pobreza SAE & -0,027 & -0,182\\
+Déficit & Oferta invertida & 0,181 & 0,237\\
+Déficit & Crecimiento hogares & -0,182 & -0,245\\
+Déficit & Jefaturas esperadas & 0,272 & 0,135\\
+Pobreza SAE & Oferta invertida & -0,141 & -0,343\\
+Pobreza SAE & Crecimiento hogares & -0,018 & 0,085\\
+Pobreza SAE & Jefaturas esperadas & 0,324 & 0,306\\
+Oferta invertida & Crecimiento hogares & -0,090 & -0,107\\
+Oferta invertida & Jefaturas esperadas & 0,012 & 0,031\\
+Crecimiento hogares & Jefaturas esperadas & -0,458 & -0,313\\
+\bottomrule
+\end{tabularx}}
+\nota{La oferta se orienta hacia mayor presión antes de calcular las correlaciones. La correlación de Pearson más negativa es Crecimiento hogares con Jefaturas esperadas (-0,458).}
+
+\subsection*{Exclusión de una dimensión}
+Cada fila elimina un indicador, recalcula sus pesos CRITIC con los cuatro restantes y compara el resultado con el ordenamiento original de cinco dimensiones.
+\cuadro{tab:exclusion}{Sensibilidad al retirar una dimensión}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Dimensión retirada & Spearman & Top 5 común & Grupo prioritario común\\
+\midrule
+Déficit & 0,875 & 4/5 & 6/7\\
+Pobreza SAE & 0,788 & 4/5 & 4/7\\
+Oferta invertida & 0,843 & 4/5 & 6/7\\
+Crecimiento hogares & 0,915 & 4/5 & 7/7\\
+Jefaturas esperadas & 0,951 & 4/5 & 7/7\\
+\bottomrule
+\end{tabularx}}
+\nota{Al excluir pobreza SAE, 4 de las siete comunas del grupo prioritario original permanecen en él. En las 30 recalibraciones de pesos al excluir una comuna, el mínimo de coincidencias del top 5 es 5 y la correlación de puestos mínima es 0,986.}
+
+\newpage
+\subsection*{Bandas de puestos por comuna}
+El Cuadro~\ref{tab:bandas-conjunto} muestra las 30 comunas bajo la perturbación conjunta. La columna «Grupo prioritario» indica en qué porcentaje de corridas la comuna queda por encima de las medianas del índice y de los requerimientos MINVU; es una frecuencia de pertenencia al grupo bajo el diseño de perturbación utilizado.
+{\small
+\begin{longtable}{@{}L{.28\linewidth}rrrr@{}}
+\caption{Puestos y frecuencias simuladas: régimen conjunto}\label{tab:bandas-conjunto}\\
+\toprule
+Comuna & Puesto base & Banda 5--95 & Top 5 & Grupo prioritario\\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\small Cuadro \thetable\ (continuación)}\\
+\toprule
+Comuna & Puesto base & Banda 5--95 & Top 5 & Grupo prioritario\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Chanco & 1 & 1--2 & 100,0\,\% & 0,0\,\%\\
+Curepto & 2 & 1--3 & 99,9\,\% & 0,0\,\%\\
+Pelluhue & 3 & 3--10 & 53,5\,\% & 0,0\,\%\\
+Licantén & 4 & 3--8 & 78,0\,\% & 0,0\,\%\\
+Hualañé & 5 & 3--9 & 62,1\,\% & 0,0\,\%\\
+Romeral & 6 & 3--10 & 57,0\,\% & 99,9\,\%\\
+Cauquenes & 7 & 4--12 & 18,9\,\% & 99,8\,\%\\
+Longaví & 8 & 4--11 & 23,6\,\% & 99,8\,\%\\
+Rauco & 9 & 6--17 & 3,2\,\% & 0,0\,\%\\
+Parral & 10 & 7--19 & 2,0\,\% & 83,4\,\%\\
+San Clemente & 11 & 7--17 & 0,7\,\% & 91,4\,\%\\
+Colbún & 12 & 8--22 & 0,5\,\% & 57,9\,\%\\
+Pelarco & 13 & 8--20 & 0,2\,\% & 0,0\,\%\\
+Linares & 14 & 10--23 & 0,1\,\% & 45,2\,\%\\
+Retiro & 15 & 9--22 & 0,2\,\% & 0,0\,\%\\
+San Rafael & 16 & 10--22 & 0,0\,\% & 0,0\,\%\\
+Villa Alegre & 17 & 11--24 & 0,0\,\% & 0,0\,\%\\
+Curicó & 18 & 12--22 & 0,0\,\% & 39,6\,\%\\
+Molina & 19 & 13--24 & 0,0\,\% & 20,6\,\%\\
+Yerbas Buenas & 20 & 13--26 & 0,0\,\% & 15,8\,\%\\
+Maule & 21 & 14--25 & 0,0\,\% & 11,9\,\%\\
+Teno & 22 & 13--25 & 0,0\,\% & 19,2\,\%\\
+Talca & 23 & 18--26 & 0,0\,\% & 0,8\,\%\\
+Vichuquén & 24 & 16--27 & 0,0\,\% & 0,0\,\%\\
+Constitución & 25 & 19--28 & 0,0\,\% & 0,5\,\%\\
+San Javier & 26 & 22--29 & 0,0\,\% & 0,2\,\%\\
+Río Claro & 27 & 22--29 & 0,0\,\% & 0,0\,\%\\
+Pencahue & 28 & 25--29 & 0,0\,\% & 0,0\,\%\\
+Sagrada Familia & 29 & 26--29 & 0,0\,\% & 0,0\,\%\\
+Empedrado & 30 & 30--30 & 0,0\,\% & 0,0\,\%\\
+\end{longtable}}
+\nota{Bandas centrales de simulación del 5.º al 95.º percentil del puesto, redondeadas a puestos enteros. Se obtuvieron de 10.000 corridas con semilla 20261130; los requerimientos oficiales se mantuvieron fijos y la mediana del puntaje se recalculó en cada corrida. Las frecuencias dependen de las distribuciones y magnitudes de ruido supuestas.}
+
+Chanco conserva el primer puesto original y aparece en el top 5 del 100,0\,\% de las corridas conjuntas. Sus 236 requerimientos son inferiores a la mediana regional de 324,5; por la regla de clasificación pertenece al grupo de presión alta y pocos requerimientos, a la vez que encabeza el ranking. El cuadro separa estas dos preguntas para evitar interpretar su 0,0\,\% en el grupo prioritario como falta de presión habitacional.
+
+\needspace{16\baselineskip}
+\subsection*{Esperanza del índice bajo la incertidumbre de la pobreza SAE}
+El Cuadro~\ref{tab:esperanza-sae} resume, para cada comuna, el índice obtenido en las 10.000 corridas del régimen de pobreza SAE. La esperanza estimada es el promedio de las corridas, $\hat{E}[I_i]=\frac{1}{N}\sum_{k=1}^{N} I_i^{(k)}$, y la desviación estándar $\mathrm{DE}_i$ mide cuánto varía el índice de la comuna bajo el escenario triangular de pobreza. El error de Monte Carlo de la esperanza, $\mathrm{DE}_i/\sqrt{N}$, es a lo más 0,04 puntos bajo este diseño de simulación. La desviación estándar va de 2,1 a 3,7 puntos.
+{\small
+\begin{longtable}{@{}L{.28\linewidth}rrrr@{}}
+\caption{Esperanza y variación del índice en el régimen de pobreza SAE}\label{tab:esperanza-sae}\\
+\toprule
+Comuna & Índice & $\hat{E}[I]$ & DE & Intervalo 2,5--97,5\\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\small Cuadro \thetable\ (continuación)}\\
+\toprule
+Comuna & Índice & $\hat{E}[I]$ & DE & Intervalo 2,5--97,5\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Chanco & 83,07 & 81,07 & 2,28 & 75,5--83,4\\
+Curepto & 75,45 & 74,19 & 3,53 & 67,3--79,3\\
+Pelluhue & 65,92 & 64,58 & 3,42 & 57,2--68,9\\
+Licantén & 65,66 & 66,34 & 3,30 & 59,5--72,5\\
+Hualañé & 64,72 & 65,01 & 3,21 & 58,7--71,2\\
+Romeral & 62,81 & 64,56 & 3,09 & 59,4--70,5\\
+Cauquenes & 62,29 & 61,66 & 3,35 & 55,7--68,8\\
+Longaví & 62,28 & 62,20 & 3,33 & 56,0--69,0\\
+Rauco & 58,05 & 58,54 & 3,43 & 51,7--65,0\\
+Parral & 57,72 & 57,30 & 3,31 & 51,5--64,4\\
+San Clemente & 57,28 & 58,13 & 2,94 & 52,1--63,6\\
+Colbún & 55,56 & 55,24 & 3,40 & 49,2--62,7\\
+Pelarco & 55,48 & 56,55 & 3,37 & 49,7--62,8\\
+Linares & 55,21 & 54,30 & 3,11 & 48,8--60,7\\
+Retiro & 54,85 & 54,73 & 3,35 & 48,7--61,7\\
+San Rafael & 53,72 & 54,72 & 3,01 & 48,6--60,4\\
+Villa Alegre & 52,62 & 53,15 & 3,22 & 46,8--59,6\\
+Curicó & 51,98 & 53,56 & 2,45 & 48,9--58,1\\
+Molina & 51,09 & 52,27 & 2,82 & 46,5--57,6\\
+Yerbas Buenas & 51,02 & 51,48 & 3,18 & 45,4--57,8\\
+Maule & 50,99 & 51,50 & 2,75 & 46,3--57,0\\
+Teno & 50,09 & 51,72 & 2,93 & 46,8--57,5\\
+Talca & 49,41 & 49,87 & 2,13 & 45,7--54,2\\
+Vichuquén & 48,43 & 49,32 & 3,32 & 42,7--55,7\\
+Constitución & 46,86 & 47,96 & 2,95 & 42,0--53,4\\
+San Javier & 45,71 & 45,82 & 2,92 & 40,5--52,0\\
+Río Claro & 44,14 & 45,92 & 2,83 & 41,6--51,7\\
+Pencahue & 41,77 & 42,29 & 3,39 & 35,8--49,2\\
+Sagrada Familia & 40,57 & 42,68 & 2,21 & 39,6--47,8\\
+Empedrado & 33,09 & 33,08 & 3,66 & 26,5--40,9\\
+\end{longtable}}
+\nota{Índice: valor del índice principal. Régimen de pobreza SAE: en cada corrida la pobreza de cada comuna se sorteó con distribución triangular entre los límites publicados por el Ministerio de Desarrollo Social y Familia, con moda en la estimación puntual, y se recalcularon la normalización, los pesos CRITIC y el índice; los demás indicadores se mantuvieron fijos. 10.000 corridas con semilla 20261130. Como la escala y los pesos se recalculan en cada corrida, la esperanza puede diferir del índice principal. El intervalo corresponde a los percentiles de los resultados generados bajo el supuesto triangular.}

@@ -1,0 +1,57 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot,es-noshorthands]{babel}
+\usepackage{lmodern,microtype}
+\usepackage[left=23mm,right=23mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,longtable,array,ragged2e}
+\usepackage{graphicx,float,needspace}
+\usepackage{tocloft}
+\setlength{\cftsecnumwidth}{2.2em}
+\setlength{\cftsubsecnumwidth}{2.6em}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{subcaption}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\Urlmuskip=0mu plus 1mu
+\makeatletter\g@addto@macro\UrlBreaks{\do\_}\makeatother
+\hypersetup{pdftitle={Índice comunal de presión habitacional del Maule},pdfsubject={Metodología y resultados}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.14}
+\newcommand{\nota}[1]{\par\smallskip{\footnotesize\noindent #1\par}\smallskip}
+\newcommand{\figura}[4]{\begin{figure}[H]\centering\includegraphics[width=#2\linewidth]{figuras/#1.pdf}\caption{#3}\label{fig:#1}\par\smallskip{\footnotesize\raggedright #4\par}\end{figure}}
+\newcommand{\cuadro}[2]{\par\needspace{7\baselineskip}\medskip\refstepcounter{table}\label{#1}\noindent\textbf{Cuadro~\thetable. #2}\par\smallskip}
+\newlength{\sangria}\AtBeginDocument{\setlength{\sangria}{\parindent}}
+% Mantiene juntos el texto que presenta un cuadro o figura y el objeto, para que no queden en páginas distintas.
+\newenvironment{bloque}{\par\addvspace{\medskipamount}\noindent\begin{minipage}{\linewidth}\setlength{\parindent}{\sangria}}{\end{minipage}\par\medskip}
+\pagestyle{plain}
+\title{
+	\vspace*{-2.5cm}
+	\noindent
+	\begin{minipage}[c]{.48\linewidth}
+		\raggedright
+		\includegraphics[height=1.7cm]{logo_independencia.png}
+	\end{minipage}
+	\hfill
+	\begin{minipage}[c]{.48\linewidth}
+		\raggedleft
+		\includegraphics[height=1.7cm]{logo_ucm.png}
+	\end{minipage}
+	\\[6.5cm]
+	{\fontsize{24}{34}\selectfont\bfseries
+		Índice comunal de presión habitacional
+		en la Región del Maule\par}
+	\vspace{10.5cm}
+}
+\author{Jenny Álvarez Moraga -- Lorena González Rojas\\[.45em]\textit{Universidad Católica del Maule}}
+\date{Diciembre 2026}
+\providecommand{\UseTaggingSocket}[1]{}
+\providecommand{\SuspendTagging}[1]{}
+\providecommand{\ResumeTagging}[1]{}
+\usepackage{longtable}
+\begin{document}
+$body$
+\end{document}
