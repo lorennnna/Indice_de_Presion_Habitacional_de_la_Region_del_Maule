@@ -1,0 +1,227 @@
+{
+  "fuente": "informe_fuente/informe_indice_final_maule.Rmd",
+  "compilacion": "R 4.4.3, rmarkdown 2.29, Pandoc de RStudio y MiKTeX pdfLaTeX. Comando Rscript codigo/compilar_informe.R ejecutado correctamente.",
+  "paginas_totales": 42,
+  "paginas_computables": 25,
+  "cuerpo": 23,
+  "resumen": 1,
+  "referencias": 1,
+  "excluidas": "Portada, índice y anexos",
+  "comparacion": [
+    {
+      "pagina": 1,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 2,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 3,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 4,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 5,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 6,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 7,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 8,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 9,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 10,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 11,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 12,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 13,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 14,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 15,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 16,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 17,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 18,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 19,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 20,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 21,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 22,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 23,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 24,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 25,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 26,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 27,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 28,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 29,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 30,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 31,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 32,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 33,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 34,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 35,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 36,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 37,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 38,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 39,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 40,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 41,
+      "texto_igual": true,
+      "imagen_igual": true
+    },
+    {
+      "pagina": 42,
+      "texto_igual": true,
+      "imagen_igual": true
+    }
+  ],
+  "tex_principal_eliminado_despues_de_verificacion": true,
+  "fragmentos": "Se conservan las tablas y anexos TeX generados por los análisis y la plantilla de formato .latex.",
+  "respaldo": "Original LaTeX y PDF de referencia conservados fuera de la entrega.",
+  "copias_pdf_sincronizadas": true,
+  "sha_pdf": "5c924b6e81699fd3ace0a7ab44b8d12aeb35d87ca2c5470d65f731a2b9d19a95"
+}

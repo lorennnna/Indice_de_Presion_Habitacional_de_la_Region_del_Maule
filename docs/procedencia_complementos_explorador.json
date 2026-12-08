@@ -1,0 +1,26 @@
+{
+  "referencia": "Explorador_indice_presion_habitacional_Maule.html",
+  "sha256_referencia": "94b501b8983c96abaadf7690423af6b5af062446599a65685b8dd4a2ec968f92",
+  "base_analitica_igual": true,
+  "simulaciones": "Resultados actuales del proyecto, según instrucción explícita de Jenny.",
+  "complementos": {
+    "predios": 30,
+    "subsidios": 510,
+    "fotos": 24
+  },
+  "procedencia_complementos": "Extraídos del HTML proporcionado por la compañera; se conservan las atribuciones de fotografías y las fuentes declaradas en ese archivo.",
+  "regeneracion_identica_verificada": true,
+  "copias_sincronizadas": 3,
+  "verificacion": {
+    "fichas_verificadas": 30,
+    "pestanas": 4,
+    "ranking_comunas": 30,
+    "mapas_comparacion": 30,
+    "tabla_comparacion": 30,
+    "escenario_subsidio_verificado": true,
+    "errores_javascript": 0
+  },
+  "revision_visual": "Escritorio y móvil comprobados",
+  "coincidencia_fuera_de_datos_al_importar": true,
+  "ajuste_posterior": "Revisión final de textos e interpretaciones para conservar coherencia con el informe; diseño y complementos de la referencia conservados."
+}

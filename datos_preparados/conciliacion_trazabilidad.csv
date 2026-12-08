@@ -1,0 +1,541 @@
+﻿CUT;COMUNA;variable;valor_base;valor_fuente;diferencia_absoluta;coincide;origen_y_regla
+7101;Talca;hogares;84927;84927;0;si;MINVU: 2024 2002 Completa, columna G
+7101;Talca;requerimientos;4549;4549;0;si;MINVU: 2024 2002 Completa, columna U
+7101;Talca;tasa_deficit;5.3563649;5.35636487807;2.19282441094e-08;si;MINVU: U/G x 100
+7101;Talca;pobreza_ingresos;24.3755;24.3755324736;3.2473643973e-05;si;SAE ingresos: Sheet1, columna F x 100
+7101;Talca;permisos_por100;2.1865838;2.18658377195;2.80546825771e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7101;Talca;crecimiento_hogares;2.1271743;2.12717428188;1.81232797658e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7101;Talca;jefaturas_esperadas_por100;35.2543695;35.2543694893;1.07380344616e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7101;Talca;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7101;Talca;separadas_pct;2.8452478;2.84524780853;8.53155901481e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7101;Talca;divorciadas_pct;3.7260194;3.72601937279;2.72097744336e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7101;Talca;cobertura_estado_pct;99.7235638;99.7235638359;3.5890806771e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7101;Talca;segmento_30_44_pct;21.7872667;21.7872666727;2.73022564556e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7101;Talca;nacidos_por1000_ref2024;10.3662731;10.3662730671;3.29243690089e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7101;Talca;contrayentes_por1000_15mas_ref2024;7.0082653;7.00826526745;3.25523572542e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7101;Talca;sin_llave_interior;3.2091573;3.20915727892;2.10752792995e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7101;Talca;declaradas_sin_llave_interior;82732;82732;0;si;Censo viviendas 2024: p7 códigos 1-3
+7101;Talca;sin_servicio_higienico;0.068903;0.0689029918404;8.15956482936e-09;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7101;Talca;declaradas_sin_servicio_higienico;82725;82725;0;si;Censo viviendas 2024: p8 códigos 1-9
+7102;Constitución;hogares;17554;17554;0;si;MINVU: 2024 2002 Completa, columna G
+7102;Constitución;requerimientos;802;802;0;si;MINVU: 2024 2002 Completa, columna U
+7102;Constitución;tasa_deficit;4.5687593;4.56875925715;4.28506323757e-08;si;MINVU: U/G x 100
+7102;Constitución;pobreza_ingresos;22.0608;22.0608296632;2.96631551215e-05;si;SAE ingresos: Sheet1, columna F x 100
+7102;Constitución;permisos_por100;0.4633322;0.463332193992;6.00812732898e-09;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7102;Constitución;crecimiento_hogares;1.8387491;1.83874914389;4.38930813917e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7102;Constitución;jefaturas_esperadas_por100;35.936478;35.9364779811;1.88629556419e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7102;Constitución;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7102;Constitución;separadas_pct;2.6638857;2.66388573541;3.54067113406e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7102;Constitución;divorciadas_pct;3.2684743;3.26847427199;2.80143619413e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7102;Constitución;cobertura_estado_pct;99.6186418;99.6186418389;3.89353402852e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7102;Constitución;segmento_30_44_pct;21.7577227;21.757722747;4.70002561315e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7102;Constitución;nacidos_por1000_ref2024;10.1267977;10.1267977193;1.93430356177e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7102;Constitución;contrayentes_por1000_15mas_ref2024;7.101152;7.10115196465;3.53479565618e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7102;Constitución;sin_llave_interior;2.4352332;2.43523316062;3.93782380037e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7102;Constitución;declaradas_sin_llave_interior;17370;17370;0;si;Censo viviendas 2024: p7 códigos 1-3
+7102;Constitución;sin_servicio_higienico;0.397168;0.39716801934;1.93403557058e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7102;Constitución;declaradas_sin_servicio_higienico;17373;17373;0;si;Censo viviendas 2024: p8 códigos 1-9
+7103;Curepto;hogares;3788;3788;0;si;MINVU: 2024 2002 Completa, columna G
+7103;Curepto;requerimientos;263;263;0;si;MINVU: 2024 2002 Completa, columna U
+7103;Curepto;tasa_deficit;6.9429778;6.94297782471;2.47096085815e-08;si;MINVU: U/G x 100
+7103;Curepto;pobreza_ingresos;30.1564;30.156390713;9.28696578129e-06;si;SAE ingresos: Sheet1, columna F x 100
+7103;Curepto;permisos_por100;1.2759592;1.27595916931;3.06934178074e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7103;Curepto;crecimiento_hogares;0.6581102;0.658110210073;1.00732039376e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7103;Curepto;jefaturas_esperadas_por100;42.1177461;42.1177460988;1.16344978096e-09;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7103;Curepto;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7103;Curepto;separadas_pct;2.1258606;2.12586061118;1.11849254303e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7103;Curepto;divorciadas_pct;2.596932;2.59693199662;3.38205063954e-09;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7103;Curepto;cobertura_estado_pct;100;100;0;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7103;Curepto;segmento_30_44_pct;16.903036;16.9030360332;3.31967626721e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7103;Curepto;nacidos_por1000_ref2024;7.2136429;7.21364288966;1.03407211682e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7103;Curepto;contrayentes_por1000_15mas_ref2024;3.462576;3.46257599549;4.50940085273e-09;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7103;Curepto;sin_llave_interior;9.0957589;9.09575886903;3.09682572919e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7103;Curepto;declaradas_sin_llave_interior;3749;3749;0;si;Censo viviendas 2024: p7 códigos 1-3
+7103;Curepto;sin_servicio_higienico;0.4535752;0.453575240128;4.01280683127e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7103;Curepto;declaradas_sin_servicio_higienico;3748;3748;0;si;Censo viviendas 2024: p8 códigos 1-9
+7104;Empedrado;hogares;1463;1463;0;si;MINVU: 2024 2002 Completa, columna G
+7104;Empedrado;requerimientos;50;50;0;si;MINVU: 2024 2002 Completa, columna U
+7104;Empedrado;tasa_deficit;3.417635;3.41763499658;3.41763506384e-09;si;MINVU: U/G x 100
+7104;Empedrado;pobreza_ingresos;25.8266;25.8266090523;9.05233725135e-06;si;SAE ingresos: Sheet1, columna F x 100
+7104;Empedrado;permisos_por100;1.5037594;1.5037593985;1.50375956132e-09;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7104;Empedrado;crecimiento_hogares;0.0685402;0.068540224706;2.47059929737e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7104;Empedrado;jefaturas_esperadas_por100;36.9038313;36.903831276;2.40039526034e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7104;Empedrado;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7104;Empedrado;separadas_pct;1.7052375;1.70523751523;1.52253349928e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7104;Empedrado;divorciadas_pct;1.7965895;1.79658952497;2.49695493171e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7104;Empedrado;cobertura_estado_pct;99.9695586;99.9695585997;3.04410718854e-10;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7104;Empedrado;segmento_30_44_pct;20.952381;20.9523809524;4.76190464838e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7104;Empedrado;nacidos_por1000_ref2024;10.7769424;10.7769423559;4.41102745441e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7104;Empedrado;contrayentes_por1000_15mas_ref2024;7.3059361;7.30593607306;2.69406399411e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7104;Empedrado;sin_llave_interior;3.9780521;3.9780521262;2.62002739504e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7104;Empedrado;declaradas_sin_llave_interior;1458;1458;0;si;Censo viviendas 2024: p7 códigos 1-3
+7104;Empedrado;sin_servicio_higienico;0.6177076;0.617707618394;1.83939601328e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7104;Empedrado;declaradas_sin_servicio_higienico;1457;1457;0;si;Censo viviendas 2024: p8 códigos 1-9
+7105;Maule;hogares;20399;20399;0;si;MINVU: 2024 2002 Completa, columna G
+7105;Maule;requerimientos;909;909;0;si;MINVU: 2024 2002 Completa, columna U
+7105;Maule;tasa_deficit;4.4561008;4.45610078925;1.07456248344e-08;si;MINVU: U/G x 100
+7105;Maule;pobreza_ingresos;24.3446;24.3446493314;4.93313738197e-05;si;SAE ingresos: Sheet1, columna F x 100
+7105;Maule;permisos_por100;1.4265405;1.42654051669;1.66919946754e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7105;Maule;crecimiento_hogares;3.6618634;3.66186338092;1.90792621702e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7105;Maule;jefaturas_esperadas_por100;32.1569034;32.1569033597;4.02614901418e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7105;Maule;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7105;Maule;separadas_pct;2.5206708;2.5206707691;3.08993635123e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7105;Maule;divorciadas_pct;3.2502273;3.25022732559;2.55936898341e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7105;Maule;cobertura_estado_pct;99.7510916;99.7510916109;1.09435376316e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7105;Maule;segmento_30_44_pct;25.2468034;25.246803425;2.49602969404e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7105;Maule;nacidos_por1000_ref2024;10.4124032;10.4124032023;2.30513563793e-09;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7105;Maule;contrayentes_por1000_15mas_ref2024;7.0945922;7.09459221915;1.91518827464e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7105;Maule;sin_llave_interior;1.8254874;1.82548737537;2.46341584909e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7105;Maule;declaradas_sin_llave_interior;20159;20159;0;si;Censo viviendas 2024: p7 códigos 1-3
+7105;Maule;sin_servicio_higienico;0.2530264;0.253026394126;5.87418136355e-09;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7105;Maule;declaradas_sin_servicio_higienico;20156;20156;0;si;Censo viviendas 2024: p8 códigos 1-9
+7106;Pelarco;hogares;3247;3247;0;si;MINVU: 2024 2002 Completa, columna G
+7106;Pelarco;requerimientos;166;166;0;si;MINVU: 2024 2002 Completa, columna U
+7106;Pelarco;tasa_deficit;5.1124115;5.11241145673;4.32707114584e-08;si;MINVU: U/G x 100
+7106;Pelarco;pobreza_ingresos;22.6632;22.6631790588;2.09411543395e-05;si;SAE ingresos: Sheet1, columna F x 100
+7106;Pelarco;permisos_por100;0.8007391;0.800739143825;4.38250692403e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7106;Pelarco;crecimiento_hogares;2.2851822;2.28518223148;3.1477933593e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7106;Pelarco;jefaturas_esperadas_por100;37.8317952;37.8317952086;8.64562110792e-09;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7106;Pelarco;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7106;Pelarco;separadas_pct;2.3172669;2.31726694915;4.91525424806e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7106;Pelarco;divorciadas_pct;2.8866525;2.88665254237;4.23728816479e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7106;Pelarco;cobertura_estado_pct;99.6306069;99.6306068602;3.98416943881e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7106;Pelarco;segmento_30_44_pct;19.6120923;19.6120923177;1.76942229757e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7106;Pelarco;nacidos_por1000_ref2024;11.3410626;11.3410625926;7.44753947401e-09;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7106;Pelarco;contrayentes_por1000_15mas_ref2024;8.4872471;8.4872471416;4.1600705103e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7106;Pelarco;sin_llave_interior;7.4027604;7.40276035132;4.86825593171e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7106;Pelarco;declaradas_sin_llave_interior;3188;3188;0;si;Censo viviendas 2024: p7 códigos 1-3
+7106;Pelarco;sin_servicio_higienico;0.5330825;0.533082470994;2.90059579688e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7106;Pelarco;declaradas_sin_servicio_higienico;3189;3189;0;si;Censo viviendas 2024: p8 códigos 1-9
+7107;Pencahue;hogares;3421;3421;0;si;MINVU: 2024 2002 Completa, columna G
+7107;Pencahue;requerimientos;155;155;0;si;MINVU: 2024 2002 Completa, columna U
+7107;Pencahue;tasa_deficit;4.5308389;4.53083893598;3.59836302977e-08;si;MINVU: U/G x 100
+7107;Pencahue;pobreza_ingresos;24.9323;24.9323341718;3.41718168286e-05;si;SAE ingresos: Sheet1, columna F x 100
+7107;Pencahue;permisos_por100;4.9498197;4.94981974082;4.08165252708e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7107;Pencahue;crecimiento_hogares;2.5968746;2.59687463783;3.78319806593e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7107;Pencahue;jefaturas_esperadas_por100;38.7059379;38.7059378694;3.06370253611e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7107;Pencahue;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7107;Pencahue;separadas_pct;2.8575123;2.85751228342;1.65761568915e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7107;Pencahue;divorciadas_pct;2.2885958;2.28859581071;1.07059738852e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7107;Pencahue;cobertura_estado_pct;99.9870718;99.9870717518;4.82223612153e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7107;Pencahue;segmento_30_44_pct;18.9303997;18.9303997386;3.85905671862e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7107;Pencahue;nacidos_por1000_ref2024;7.6244418;7.62444178194;1.8059034268e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7107;Pencahue;contrayentes_por1000_15mas_ref2024;5.2143934;5.21439344969;4.9687567838e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7107;Pencahue;sin_llave_interior;6.3773251;6.37732506643;3.35695311549e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7107;Pencahue;declaradas_sin_llave_interior;3387;3387;0;si;Censo viviendas 2024: p7 códigos 1-3
+7107;Pencahue;sin_servicio_higienico;0.679067;0.679067020963;2.09625037328e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7107;Pencahue;declaradas_sin_servicio_higienico;3387;3387;0;si;Censo viviendas 2024: p8 códigos 1-9
+7108;Río Claro;hogares;5130;5130;0;si;MINVU: 2024 2002 Completa, columna G
+7108;Río Claro;requerimientos;251;251;0;si;MINVU: 2024 2002 Completa, columna U
+7108;Río Claro;tasa_deficit;4.8927875;4.89278752437;2.43664715072e-08;si;MINVU: U/G x 100
+7108;Río Claro;pobreza_ingresos;20.2451;20.2450725098;2.74902240314e-05;si;SAE ingresos: Sheet1, columna F x 100
+7108;Río Claro;permisos_por100;0.7277453;0.727745289149;1.0851202048e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7108;Río Claro;crecimiento_hogares;1.0994295;1.09942946332;3.66845955835e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7108;Río Claro;jefaturas_esperadas_por100;38.4396639;38.4396638986;1.35071331897e-09;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7108;Río Claro;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7108;Río Claro;separadas_pct;2.6654256;2.66542562193;2.19326454776e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7108;Río Claro;divorciadas_pct;2.3946522;2.39465222542;2.54188528004e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7108;Río Claro;cobertura_estado_pct;99.8310525;99.8310525427;4.26592379199e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7108;Río Claro;segmento_30_44_pct;18.9969179;18.9969179042;4.17484002924e-09;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7108;Río Claro;nacidos_por1000_ref2024;9.4330812;9.43308116186;3.81432716523e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7108;Río Claro;contrayentes_por1000_15mas_ref2024;7.5463198;7.54631976122;3.87790732859e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7108;Río Claro;sin_llave_interior;2.7305105;2.73051048674;1.32568263034e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7108;Río Claro;declaradas_sin_llave_interior;5054;5054;0;si;Censo viviendas 2024: p7 códigos 1-3
+7108;Río Claro;sin_servicio_higienico;0.277118;0.27711797308;2.69200316483e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7108;Río Claro;declaradas_sin_servicio_higienico;5052;5052;0;si;Censo viviendas 2024: p8 códigos 1-9
+7109;San Clemente;hogares;16654;16654;0;si;MINVU: 2024 2002 Completa, columna G
+7109;San Clemente;requerimientos;911;911;0;si;MINVU: 2024 2002 Completa, columna U
+7109;San Clemente;tasa_deficit;5.4701573;5.47015731956;1.95628677702e-08;si;MINVU: U/G x 100
+7109;San Clemente;pobreza_ingresos;23.1681;23.1681334077;3.34077090294e-05;si;SAE ingresos: Sheet1, columna F x 100
+7109;San Clemente;permisos_por100;0.5324046;0.532404627517;2.75169128594e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7109;San Clemente;crecimiento_hogares;2.2941318;2.29413183654;3.65378602929e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7109;San Clemente;jefaturas_esperadas_por100;36.1923945;36.1923944529;4.7140375159e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7109;San Clemente;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7109;San Clemente;separadas_pct;3.1523324;3.15233236152;3.84839653478e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7109;San Clemente;divorciadas_pct;2.5119742;2.51197417743;2.25739276161e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7109;San Clemente;cobertura_estado_pct;99.776635;99.77663498;1.99989642624e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7109;San Clemente;segmento_30_44_pct;19.9873364;19.9873364289;2.88729431475e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7109;San Clemente;nacidos_por1000_ref2024;10.3841283;10.3841283242;2.41874200668e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7109;San Clemente;contrayentes_por1000_15mas_ref2024;6.2334424;6.23344241858;1.85756583448e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7109;San Clemente;sin_llave_interior;3.3227462;3.32274615197;4.80332276176e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7109;San Clemente;declaradas_sin_llave_interior;16372;16372;0;si;Censo viviendas 2024: p7 códigos 1-3
+7109;San Clemente;sin_servicio_higienico;0.4459105;0.445910451408;4.85920224613e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7109;San Clemente;declaradas_sin_servicio_higienico;16371;16371;0;si;Censo viviendas 2024: p8 códigos 1-9
+7110;San Rafael;hogares;3923;3923;0;si;MINVU: 2024 2002 Completa, columna G
+7110;San Rafael;requerimientos;164;164;0;si;MINVU: 2024 2002 Completa, columna U
+7110;San Rafael;tasa_deficit;4.1804741;4.18047412694;2.6943665965e-08;si;MINVU: U/G x 100
+7110;San Rafael;pobreza_ingresos;23.2283;23.2283300985;3.00984791188e-05;si;SAE ingresos: Sheet1, columna F x 100
+7110;San Rafael;permisos_por100;1.3170193;1.31701928796;1.20401051351e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7110;San Rafael;crecimiento_hogares;3.6759394;3.67593939178;8.21971912757e-09;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7110;San Rafael;jefaturas_esperadas_por100;35.9919785;35.9919785413;4.13190051063e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7110;San Rafael;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7110;San Rafael;separadas_pct;2.2887324;2.28873239437;5.63380275764e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7110;San Rafael;divorciadas_pct;2.3547535;2.35475352113;2.11267603412e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7110;San Rafael;cobertura_estado_pct;99.8571586;99.857158554;4.59949518472e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7110;San Rafael;segmento_30_44_pct;19.3143366;19.3143365984;1.60284940875e-09;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7110;San Rafael;nacidos_por1000_ref2024;9.9436034;9.94360344316;4.31582076743e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7110;San Rafael;contrayentes_por1000_15mas_ref2024;5.9700399;5.97003992235;2.23528555665e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7110;San Rafael;sin_llave_interior;2.7298481;2.72984805563;4.43729075705e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7110;San Rafael;declaradas_sin_llave_interior;3883;3883;0;si;Censo viviendas 2024: p7 códigos 1-3
+7110;San Rafael;sin_servicio_higienico;0.2575328;0.257532835437;3.54365181643e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7110;San Rafael;declaradas_sin_servicio_higienico;3883;3883;0;si;Censo viviendas 2024: p8 códigos 1-9
+7201;Cauquenes;hogares;16190;16190;0;si;MINVU: 2024 2002 Completa, columna G
+7201;Cauquenes;requerimientos;809;809;0;si;MINVU: 2024 2002 Completa, columna U
+7201;Cauquenes;tasa_deficit;4.9969117;4.99691167387;2.61272390389e-08;si;MINVU: U/G x 100
+7201;Cauquenes;pobreza_ingresos;28.3795;28.3794794826;2.05173550896e-05;si;SAE ingresos: Sheet1, columna F x 100
+7201;Cauquenes;permisos_por100;0.7720815;0.77208153181;3.18097591601e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7201;Cauquenes;crecimiento_hogares;1.7657966;1.76579664243;4.24288406631e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7201;Cauquenes;jefaturas_esperadas_por100;38.0540214;38.0540213623;3.77084816705e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7201;Cauquenes;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7201;Cauquenes;separadas_pct;2.6567512;2.65675115665;4.3348187706e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7201;Cauquenes;divorciadas_pct;3.4770515;3.47705146036;3.96383867951e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7201;Cauquenes;cobertura_estado_pct;99.9234216;99.9234216348;3.48062911826e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7201;Cauquenes;segmento_30_44_pct;19.6854993;19.6854993224;2.23982432601e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7201;Cauquenes;nacidos_por1000_ref2024;9.8213312;9.82133121485;1.48542760314e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7201;Cauquenes;contrayentes_por1000_15mas_ref2024;5.9750033;5.97500330894;8.94170604226e-09;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7201;Cauquenes;sin_llave_interior;3.9678083;3.96780834737;4.73703911652e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7201;Cauquenes;declaradas_sin_llave_interior;16029;16029;0;si;Censo viviendas 2024: p7 códigos 1-3
+7201;Cauquenes;sin_servicio_higienico;0.1435347;0.143534697953;2.04692959804e-09;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7201;Cauquenes;declaradas_sin_servicio_higienico;16024;16024;0;si;Censo viviendas 2024: p8 códigos 1-9
+7202;Chanco;hogares;3485;3485;0;si;MINVU: 2024 2002 Completa, columna G
+7202;Chanco;requerimientos;236;236;0;si;MINVU: 2024 2002 Completa, columna U
+7202;Chanco;tasa_deficit;6.7718795;6.7718794835;1.64992828289e-08;si;MINVU: U/G x 100
+7202;Chanco;pobreza_ingresos;32.1261;32.1261473225;4.73224628124e-05;si;SAE ingresos: Sheet1, columna F x 100
+7202;Chanco;permisos_por100;0.6982305;0.698230511717;1.17168819092e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7202;Chanco;crecimiento_hogares;1.9611667;1.96116665829;4.17102630212e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7202;Chanco;jefaturas_esperadas_por100;39.0242551;39.0242551224;2.24315570563e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7202;Chanco;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7202;Chanco;separadas_pct;2.6793651;2.67936507937;2.06349208831e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7202;Chanco;divorciadas_pct;2.552381;2.55238095238;4.7619047816e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7202;Chanco;cobertura_estado_pct;99.9746096;99.974609623;2.29529035778e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7202;Chanco;segmento_30_44_pct;19.5426636;19.5426635613;3.87042149441e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7202;Chanco;nacidos_por1000_ref2024;7.3752558;7.37525584021;4.0214553465e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7202;Chanco;contrayentes_por1000_15mas_ref2024;4.8664889;4.86648893403;3.40273373922e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7202;Chanco;sin_llave_interior;9.3212933;9.32129332945;2.94494597597e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7202;Chanco;declaradas_sin_llave_interior;3433;3433;0;si;Censo viviendas 2024: p7 códigos 1-3
+7202;Chanco;sin_servicio_higienico;0.262085;0.262085032033;3.2032615005e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7202;Chanco;declaradas_sin_servicio_higienico;3434;3434;0;si;Censo viviendas 2024: p8 códigos 1-9
+7203;Pelluhue;hogares;3484;3484;0;si;MINVU: 2024 2002 Completa, columna G
+7203;Pelluhue;requerimientos;120;120;0;si;MINVU: 2024 2002 Completa, columna U
+7203;Pelluhue;tasa_deficit;3.4443169;3.44431687715;2.28473018282e-08;si;MINVU: U/G x 100
+7203;Pelluhue;pobreza_ingresos;30.8466;30.8465899318;1.0068190516e-05;si;SAE ingresos: Sheet1, columna F x 100
+7203;Pelluhue;permisos_por100;0.9758898;0.97588978186;1.81400688914e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7203;Pelluhue;crecimiento_hogares;3.1610411;3.16104112398;2.39752835363e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7203;Pelluhue;jefaturas_esperadas_por100;39.2260745;39.2260745439;4.38729941266e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7203;Pelluhue;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7203;Pelluhue;separadas_pct;2.1776018;2.17760180995;9.95475080146e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7203;Pelluhue;divorciadas_pct;3.1957014;3.19570135747;4.2533936373e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7203;Pelluhue;cobertura_estado_pct;99.8728993;99.872899308;8.00734767381e-09;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7203;Pelluhue;segmento_30_44_pct;21.1471205;21.1471205409;4.09186284855e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7203;Pelluhue;nacidos_por1000_ref2024;9.8313515;9.83135151939;1.93906881663e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7203;Pelluhue;contrayentes_por1000_15mas_ref2024;8.6616768;8.66167678765;1.23523040685e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7203;Pelluhue;sin_llave_interior;3.1930334;3.19303338171;1.82873729493e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7203;Pelluhue;declaradas_sin_llave_interior;3445;3445;0;si;Censo viviendas 2024: p7 códigos 1-3
+7203;Pelluhue;sin_servicio_higienico;0.8408234;0.84082342708;2.70803131031e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7203;Pelluhue;declaradas_sin_servicio_higienico;3449;3449;0;si;Censo viviendas 2024: p8 códigos 1-9
+7301;Curicó;hogares;57321;57321;0;si;MINVU: 2024 2002 Completa, columna G
+7301;Curicó;requerimientos;3223;3223;0;si;MINVU: 2024 2002 Completa, columna U
+7301;Curicó;tasa_deficit;5.6227212;5.62272116676;3.3237382624e-08;si;MINVU: U/G x 100
+7301;Curicó;pobreza_ingresos;20.5512;20.5512271531;2.71530948304e-05;si;SAE ingresos: Sheet1, columna F x 100
+7301;Curicó;permisos_por100;0.5443031;0.544303134977;3.49767100838e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7301;Curicó;crecimiento_hogares;2.0797852;2.07978524102;4.10224139102e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7301;Curicó;jefaturas_esperadas_por100;35.97305;35.973050004;3.98237176569e-09;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7301;Curicó;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7301;Curicó;separadas_pct;3.012488;3.01248799232;7.68491803527e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7301;Curicó;divorciadas_pct;3.7694524;3.76945244957;4.95677232593e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7301;Curicó;cobertura_estado_pct;99.7982943;99.7982943216;2.1563337782e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7301;Curicó;segmento_30_44_pct;22.9539658;22.9539657932;6.84136836071e-09;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7301;Curicó;nacidos_por1000_ref2024;10.3145629;10.3145629126;1.25825163622e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7301;Curicó;contrayentes_por1000_15mas_ref2024;7.7461116;7.74611160536;5.362457145e-09;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7301;Curicó;sin_llave_interior;1.8072181;1.8072181366;3.65970618255e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7301;Curicó;declaradas_sin_llave_interior;55887;55887;0;si;Censo viviendas 2024: p7 códigos 1-3
+7301;Curicó;sin_servicio_higienico;0.1342138;0.134213775702;2.42980619514e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7301;Curicó;declaradas_sin_servicio_higienico;55881;55881;0;si;Censo viviendas 2024: p8 códigos 1-9
+7302;Hualañé;hogares;4066;4066;0;si;MINVU: 2024 2002 Completa, columna G
+7302;Hualañé;requerimientos;216;216;0;si;MINVU: 2024 2002 Completa, columna U
+7302;Hualañé;tasa_deficit;5.3123463;5.31234628628;1.37235609543e-08;si;MINVU: U/G x 100
+7302;Hualañé;pobreza_ingresos;25.2173;25.2173033441;3.34410650993e-06;si;SAE ingresos: Sheet1, columna F x 100
+7302;Hualañé;permisos_por100;0.500082;0.500081980653;1.93474340993e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7302;Hualañé;crecimiento_hogares;2.1686449;2.16864487739;2.26050125285e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7302;Hualañé;jefaturas_esperadas_por100;39.7083072;39.7083072298;2.97922895243e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7302;Hualañé;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7302;Hualañé;separadas_pct;2.7179317;2.71793172025;2.025190593e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7302;Hualañé;divorciadas_pct;2.1876036;2.18760357971;2.02850514164e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7302;Hualañé;cobertura_estado_pct;99.7685185;99.7685185185;1.85185200507e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7302;Hualañé;segmento_30_44_pct;18.7285383;18.7285382831;1.69373564063e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7302;Hualañé;nacidos_por1000_ref2024;7.9814385;7.98143851508;1.50812065058e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7302;Hualañé;contrayentes_por1000_15mas_ref2024;5.1440329;5.14403292181;2.18106990246e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7302;Hualañé;sin_llave_interior;5.625;5.625;0;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7302;Hualañé;declaradas_sin_llave_interior;4000;4000;0;si;Censo viviendas 2024: p7 códigos 1-3
+7302;Hualañé;sin_servicio_higienico;0.6501625;0.650162540635;4.06351587934e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7302;Hualañé;declaradas_sin_servicio_higienico;3999;3999;0;si;Censo viviendas 2024: p8 códigos 1-9
+7303;Licantén;hogares;2666;2666;0;si;MINVU: 2024 2002 Completa, columna G
+7303;Licantén;requerimientos;177;177;0;si;MINVU: 2024 2002 Completa, columna U
+7303;Licantén;tasa_deficit;6.6391598;6.63915978995;1.00525126001e-08;si;MINVU: U/G x 100
+7303;Licantén;pobreza_ingresos;23.6894;23.6893951571;4.84287605929e-06;si;SAE ingresos: Sheet1, columna F x 100
+7303;Licantén;permisos_por100;0.8752188;0.875218804701;4.70117533791e-09;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7303;Licantén;crecimiento_hogares;1.6954882;1.69548821074;1.07395707882e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7303;Licantén;jefaturas_esperadas_por100;39.423355;39.4233550234;2.33501964431e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7303;Licantén;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7303;Licantén;separadas_pct;2.7974443;2.79744431014;1.01364183713e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7303;Licantén;divorciadas_pct;3.1428078;3.14280780521;5.21498888517e-09;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7303;Licantén;cobertura_estado_pct;99.8964982;99.8964981887;1.12816991304e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7303;Licantén;segmento_30_44_pct;19.7620429;19.7620429483;4.83459068334e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7303;Licantén;nacidos_por1000_ref2024;8.2220932;8.22209324821;4.82104862698e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7303;Licantén;contrayentes_por1000_15mas_ref2024;5.0600886;5.06008855155;4.8450348622e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7303;Licantén;sin_llave_interior;4.4741874;4.4741873805;1.95028677652e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7303;Licantén;declaradas_sin_llave_interior;2615;2615;0;si;Censo viviendas 2024: p7 códigos 1-3
+7303;Licantén;sin_servicio_higienico;0.5736138;0.57361376673;3.32695984095e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7303;Licantén;declaradas_sin_servicio_higienico;2615;2615;0;si;Censo viviendas 2024: p8 códigos 1-9
+7304;Molina;hogares;17300;17300;0;si;MINVU: 2024 2002 Completa, columna G
+7304;Molina;requerimientos;1040;1040;0;si;MINVU: 2024 2002 Completa, columna U
+7304;Molina;tasa_deficit;6.0115607;6.01156069364;6.35838226515e-09;si;MINVU: U/G x 100
+7304;Molina;pobreza_ingresos;22.0439;22.0438767763;2.32237064388e-05;si;SAE ingresos: Sheet1, columna F x 100
+7304;Molina;permisos_por100;1.7071291;1.70712909441;5.58766855008e-09;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7304;Molina;crecimiento_hogares;1.7695938;1.76959381135;1.13535758572e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7304;Molina;jefaturas_esperadas_por100;36.3936102;36.3936102032;3.17518811244e-09;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7304;Molina;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7304;Molina;separadas_pct;3.0896628;3.08966276393;3.60652459008e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7304;Molina;divorciadas_pct;3.6925848;3.69258480937;9.36655641937e-09;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7304;Molina;cobertura_estado_pct;99.5913893;99.5913892765;2.35399681969e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7304;Molina;segmento_30_44_pct;20.9912358;20.991235776;2.39882318454e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7304;Molina;nacidos_por1000_ref2024;9.4996833;9.49968334389;4.38885372489e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7304;Molina;contrayentes_por1000_15mas_ref2024;7.3001794;7.30017939007;9.92625093232e-09;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7304;Molina;sin_llave_interior;1.2928744;1.29287443178;3.17846389208e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7304;Molina;declaradas_sin_llave_interior;16939;16939;0;si;Censo viviendas 2024: p7 códigos 1-3
+7304;Molina;sin_servicio_higienico;0.1593673;0.159367252981;4.70192421109e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7304;Molina;declaradas_sin_servicio_higienico;16942;16942;0;si;Censo viviendas 2024: p8 códigos 1-9
+7305;Rauco;hogares;4072;4072;0;si;MINVU: 2024 2002 Completa, columna G
+7305;Rauco;requerimientos;232;232;0;si;MINVU: 2024 2002 Completa, columna U
+7305;Rauco;tasa_deficit;5.697446;5.6974459725;2.75049121257e-08;si;MINVU: U/G x 100
+7305;Rauco;pobreza_ingresos;24.2028;24.202751313;4.86870096097e-05;si;SAE ingresos: Sheet1, columna F x 100
+7305;Rauco;permisos_por100;0.7121807;0.712180746562;4.65618860135e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7305;Rauco;crecimiento_hogares;1.5593446;1.55934458253;1.74676928477e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7305;Rauco;jefaturas_esperadas_por100;37.8363424;37.8363424296;2.96108666475e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7305;Rauco;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7305;Rauco;separadas_pct;3.0134644;3.01346441547;1.5473391457e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7305;Rauco;divorciadas_pct;2.7142552;2.71425518273;1.72686474009e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7305;Rauco;cobertura_estado_pct;99.9572741;99.9572740867;1.32664013108e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7305;Rauco;segmento_30_44_pct;19.4301438;19.4301437955;4.50914328098e-09;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7305;Rauco;nacidos_por1000_ref2024;8.6395645;8.63956447127;2.87295112145e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7305;Rauco;contrayentes_por1000_15mas_ref2024;5.6611835;5.6611835078;7.79747910684e-09;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7305;Rauco;sin_llave_interior;3.7259315;3.72593148287;1.71292824369e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7305;Rauco;declaradas_sin_llave_interior;3999;3999;0;si;Censo viviendas 2024: p7 códigos 1-3
+7305;Rauco;sin_servicio_higienico;0.4251063;0.425106276569;2.34308576985e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7305;Rauco;declaradas_sin_servicio_higienico;3999;3999;0;si;Censo viviendas 2024: p8 códigos 1-9
+7306;Romeral;hogares;6113;6113;0;si;MINVU: 2024 2002 Completa, columna G
+7306;Romeral;requerimientos;375;375;0;si;MINVU: 2024 2002 Completa, columna U
+7306;Romeral;tasa_deficit;6.1344675;6.13446752822;2.82185501632e-08;si;MINVU: U/G x 100
+7306;Romeral;pobreza_ingresos;20.4849;20.4849163512;1.63511742919e-05;si;SAE ingresos: Sheet1, columna F x 100
+7306;Romeral;permisos_por100;0.4362288;0.436228802007;2.00665245531e-09;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7306;Romeral;crecimiento_hogares;3.1921576;3.19215762571;2.57100127854e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7306;Romeral;jefaturas_esperadas_por100;36.4792621;36.4792620832;1.67515139537e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7306;Romeral;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7306;Romeral;separadas_pct;3.151679;3.15167899829;1.7074559544e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7306;Romeral;divorciadas_pct;3.3579966;3.35799658509;1.49117811432e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7306;Romeral;cobertura_estado_pct;99.9289066;99.9289065833;1.67496096992e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7306;Romeral;segmento_30_44_pct;21.911449;21.9114489642;3.58034029091e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7306;Romeral;nacidos_por1000_ref2024;10.0775644;10.0775643629;3.70529420479e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7306;Romeral;contrayentes_por1000_15mas_ref2024;6.3273141;6.32731409072;9.28479959583e-09;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7306;Romeral;sin_llave_interior;6.5043362;6.50433622415;2.41494326758e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7306;Romeral;declaradas_sin_llave_interior;5996;5996;0;si;Censo viviendas 2024: p7 códigos 1-3
+7306;Romeral;sin_servicio_higienico;0.4002001;0.40020010005;5.00249841551e-11;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7306;Romeral;declaradas_sin_servicio_higienico;5997;5997;0;si;Censo viviendas 2024: p8 códigos 1-9
+7307;Sagrada Familia;hogares;6730;6730;0;si;MINVU: 2024 2002 Completa, columna G
+7307;Sagrada Familia;requerimientos;295;295;0;si;MINVU: 2024 2002 Completa, columna U
+7307;Sagrada Familia;tasa_deficit;4.3833581;4.38335809807;1.93164861884e-09;si;MINVU: U/G x 100
+7307;Sagrada Familia;pobreza_ingresos;19.327;19.3270420496;4.20496103573e-05;si;SAE ingresos: Sheet1, columna F x 100
+7307;Sagrada Familia;permisos_por100;0.658742;0.658741951461;4.85388806926e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7307;Sagrada Familia;crecimiento_hogares;1.4163699;1.41636994891;4.89147862215e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7307;Sagrada Familia;jefaturas_esperadas_por100;37.8763636;37.8763636476;4.75593395777e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7307;Sagrada Familia;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7307;Sagrada Familia;separadas_pct;2.5196558;2.51965579149;8.50615977654e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7307;Sagrada Familia;divorciadas_pct;2.142017;2.14201696279;3.72067110455e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7307;Sagrada Familia;cobertura_estado_pct;99.9010452;99.90104521;9.96969617972e-09;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7307;Sagrada Familia;segmento_30_44_pct;20.8369795;20.8369794616;3.84259024599e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7307;Sagrada Familia;nacidos_por1000_ref2024;9.6600951;9.66009505671;4.32919815552e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7307;Sagrada Familia;contrayentes_por1000_15mas_ref2024;5.6692848;5.66928484549;4.54862192356e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7307;Sagrada Familia;sin_llave_interior;2.0444979;2.04449789537;4.63018645647e-09;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7307;Sagrada Familia;declaradas_sin_llave_interior;6652;6652;0;si;Censo viviendas 2024: p7 códigos 1-3
+7307;Sagrada Familia;sin_servicio_higienico;0.4358936;0.435893581843;1.81572222813e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7307;Sagrada Familia;declaradas_sin_servicio_higienico;6653;6653;0;si;Censo viviendas 2024: p8 códigos 1-9
+7308;Teno;hogares;10735;10735;0;si;MINVU: 2024 2002 Completa, columna G
+7308;Teno;requerimientos;568;568;0;si;MINVU: 2024 2002 Completa, columna U
+7308;Teno;tasa_deficit;5.2911039;5.29110386586;3.41406618531e-08;si;MINVU: U/G x 100
+7308;Teno;pobreza_ingresos;20.6571;20.6571154208;1.54208157817e-05;si;SAE ingresos: Sheet1, columna F x 100
+7308;Teno;permisos_por100;0.6210216;0.6210215805;1.95000775527e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7308;Teno;crecimiento_hogares;1.7139479;1.71394791873;1.87287421127e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7308;Teno;jefaturas_esperadas_por100;37.580366;37.5803660183;1.82760828693e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7308;Teno;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7308;Teno;separadas_pct;3.0148739;3.01487391252;1.25205468215e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7308;Teno;divorciadas_pct;2.7061701;2.70617006775;3.22455195878e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7308;Teno;cobertura_estado_pct;99.9278875;99.9278875045;4.50702941635e-09;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7308;Teno;segmento_30_44_pct;20.1507655;20.1507654501;4.98621837153e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7308;Teno;nacidos_por1000_ref2024;8.7116306;8.71163063572;3.57165781395e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7308;Teno;contrayentes_por1000_15mas_ref2024;5.4618538;5.4618538253;2.53008032303e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7308;Teno;sin_llave_interior;2.8725825;2.87258248009;1.99089873476e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7308;Teno;declaradas_sin_llave_interior;10548;10548;0;si;Censo viviendas 2024: p7 códigos 1-3
+7308;Teno;sin_servicio_higienico;0.4931247;0.493124703651;3.65101943123e-09;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7308;Teno;declaradas_sin_servicio_higienico;10545;10545;0;si;Censo viviendas 2024: p8 códigos 1-9
+7309;Vichuquén;hogares;1892;1892;0;si;MINVU: 2024 2002 Completa, columna G
+7309;Vichuquén;requerimientos;89;89;0;si;MINVU: 2024 2002 Completa, columna U
+7309;Vichuquén;tasa_deficit;4.7040169;4.70401691332;1.3319239045e-08;si;MINVU: U/G x 100
+7309;Vichuquén;pobreza_ingresos;23.4628;23.4627784269;2.15730644619e-05;si;SAE ingresos: Sheet1, columna F x 100
+7309;Vichuquén;permisos_por100;2.1141649;2.11416490486;4.86257922816e-09;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7309;Vichuquén;crecimiento_hogares;1.3961694;1.39616936188;3.81158191676e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7309;Vichuquén;jefaturas_esperadas_por100;40.9179639;40.9179639145;1.44912775113e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7309;Vichuquén;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7309;Vichuquén;separadas_pct;2.5385764;2.53857640617;6.17222495336e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7309;Vichuquén;divorciadas_pct;2.6132404;2.61324041812;1.81184667269e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7309;Vichuquén;cobertura_estado_pct;99.9502488;99.9502487562;4.37810854237e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7309;Vichuquén;segmento_30_44_pct;19.3384224;19.3384223919;8.14249290215e-09;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7309;Vichuquén;nacidos_por1000_ref2024;6.8560927;6.85609273396;3.3955329215e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7309;Vichuquén;contrayentes_por1000_15mas_ref2024;5.3067993;5.30679933665;3.66500829685e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7309;Vichuquén;sin_llave_interior;5.9733333;5.97333333333;3.33333334268e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7309;Vichuquén;declaradas_sin_llave_interior;1875;1875;0;si;Censo viviendas 2024: p7 códigos 1-3
+7309;Vichuquén;sin_servicio_higienico;0.8537887;0.8537886873;1.2700106633e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7309;Vichuquén;declaradas_sin_servicio_higienico;1874;1874;0;si;Censo viviendas 2024: p8 códigos 1-9
+7401;Linares;hogares;35110;35110;0;si;MINVU: 2024 2002 Completa, columna G
+7401;Linares;requerimientos;1730;1730;0;si;MINVU: 2024 2002 Completa, columna U
+7401;Linares;tasa_deficit;4.9273711;4.92737111934;1.9339219115e-08;si;MINVU: U/G x 100
+7401;Linares;pobreza_ingresos;29.1273;29.1273337068;3.37067946781e-05;si;SAE ingresos: Sheet1, columna F x 100
+7401;Linares;permisos_por100;1.9927846;1.99278458179;1.82094368473e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7401;Linares;crecimiento_hogares;1.5887951;1.58879511496;1.49648804459e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7401;Linares;jefaturas_esperadas_por100;36.8444179;36.844417859;4.10312210875e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7401;Linares;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7401;Linares;separadas_pct;3.2938611;3.29386109491;5.08912956221e-09;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7401;Linares;divorciadas_pct;3.8884804;3.88848036108;3.89177676752e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7401;Linares;cobertura_estado_pct;99.8114473;99.8114473002;1.53121959556e-10;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7401;Linares;segmento_30_44_pct;21.594104;21.5941040271;2.7123128632e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7401;Linares;nacidos_por1000_ref2024;9.8231759;9.82317594201;4.20050163541e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7401;Linares;contrayentes_por1000_15mas_ref2024;7.1962171;7.1962171351;3.50956890216e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7401;Linares;sin_llave_interior;1.9783965;1.97839648799;1.20147873872e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7401;Linares;declaradas_sin_llave_interior;34624;34624;0;si;Censo viviendas 2024: p7 códigos 1-3
+7401;Linares;sin_servicio_higienico;0.2656886;0.265688624484;2.44837843333e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7401;Linares;declaradas_sin_servicio_higienico;34627;34627;0;si;Censo viviendas 2024: p8 códigos 1-9
+7402;Colbún;hogares;8220;8220;0;si;MINVU: 2024 2002 Completa, columna G
+7402;Colbún;requerimientos;334;334;0;si;MINVU: 2024 2002 Completa, columna U
+7402;Colbún;tasa_deficit;4.0632603;4.06326034063;4.06326039482e-08;si;MINVU: U/G x 100
+7402;Colbún;pobreza_ingresos;27.4408;27.4407802466;1.97534338291e-05;si;SAE ingresos: Sheet1, columna F x 100
+7402;Colbún;permisos_por100;0.5474453;0.547445255474;4.45255474713e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7402;Colbún;crecimiento_hogares;2.0653367;2.06533665435;4.56463999932e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7402;Colbún;jefaturas_esperadas_por100;36.861737;36.8617370154;1.53781485324e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7402;Colbún;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7402;Colbún;separadas_pct;3.4520132;3.45201322278;2.2782203235e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7402;Colbún;divorciadas_pct;2.975126;2.97512599577;4.22695478619e-09;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7402;Colbún;cobertura_estado_pct;99.810688;99.8106880138;1.384681525e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7402;Colbún;segmento_30_44_pct;20.0998366;20.0998365508;4.92203042768e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7402;Colbún;nacidos_por1000_ref2024;9.7038771;9.70387713331;3.33068275182e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7402;Colbún;contrayentes_por1000_15mas_ref2024;6.8873504;6.88735035338;4.66176262037e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7402;Colbún;sin_llave_interior;3.1591887;3.15918869084;9.15795972389e-09;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7402;Colbún;declaradas_sin_llave_interior;8135;8135;0;si;Censo viviendas 2024: p7 códigos 1-3
+7402;Colbún;sin_servicio_higienico;0.5899705;0.589970501475;1.47492629221e-09;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7402;Colbún;declaradas_sin_servicio_higienico;8136;8136;0;si;Censo viviendas 2024: p8 códigos 1-9
+7403;Longaví;hogares;11995;11995;0;si;MINVU: 2024 2002 Completa, columna G
+7403;Longaví;requerimientos;651;651;0;si;MINVU: 2024 2002 Completa, columna U
+7403;Longaví;tasa_deficit;5.4272614;5.4272613589;4.1100458148e-08;si;MINVU: U/G x 100
+7403;Longaví;pobreza_ingresos;26.4971;26.4971495569;4.95569126429e-05;si;SAE ingresos: Sheet1, columna F x 100
+7403;Longaví;permisos_por100;1.5089621;1.50896206753;3.24718631983e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7403;Longaví;crecimiento_hogares;2.4074318;2.40743180248;2.48166331929e-09;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7403;Longaví;jefaturas_esperadas_por100;38.0001093;38.0001093153;1.53317998297e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7403;Longaví;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7403;Longaví;separadas_pct;2.6975795;2.69757946923;3.07669871802e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7403;Longaví;divorciadas_pct;2.3986585;2.39865850102;1.02070574215e-09;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7403;Longaví;cobertura_estado_pct;99.8871209;99.8871208535;4.64879974515e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7403;Longaví;segmento_30_44_pct;19.979579;19.9795789663;3.36646763799e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7403;Longaví;nacidos_por1000_ref2024;10.3806921;10.3806921129;1.28762636109e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7403;Longaví;contrayentes_por1000_15mas_ref2024;6.7363362;6.73633616138;3.86192331447e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7403;Longaví;sin_llave_interior;3.9688584;3.9688584243;2.43039690595e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7403;Longaví;declaradas_sin_llave_interior;11817;11817;0;si;Censo viviendas 2024: p7 códigos 1-3
+7403;Longaví;sin_servicio_higienico;0.8631632;0.863163239401;3.94008631277e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7403;Longaví;declaradas_sin_servicio_higienico;11817;11817;0;si;Censo viviendas 2024: p8 códigos 1-9
+7404;Parral;hogares;17034;17034;0;si;MINVU: 2024 2002 Completa, columna G
+7404;Parral;requerimientos;735;735;0;si;MINVU: 2024 2002 Completa, columna U
+7404;Parral;tasa_deficit;4.3148996;4.31489961254;1.25396262263e-08;si;MINVU: U/G x 100
+7404;Parral;pobreza_ingresos;27.6856;27.6856455918;4.55917831914e-05;si;SAE ingresos: Sheet1, columna F x 100
+7404;Parral;permisos_por100;0.9608235;0.960823451137;4.88630582662e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7404;Parral;crecimiento_hogares;2.2201505;2.2201505466;4.66006966349e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7404;Parral;jefaturas_esperadas_por100;37.4767687;37.4767687433;4.32649045479e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7404;Parral;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7404;Parral;separadas_pct;2.9858805;2.98588051079;1.07853459497e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7404;Parral;divorciadas_pct;3.5285224;3.5285224481;4.809805354e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7404;Parral;cobertura_estado_pct;99.9136838;99.913683813;1.30175550339e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7404;Parral;segmento_30_44_pct;20.5061448;20.506144783;1.69979941234e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7404;Parral;nacidos_por1000_ref2024;9.1344351;9.13443505505;4.49506867284e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7404;Parral;contrayentes_por1000_15mas_ref2024;6.5186704;6.51867037107;2.89303097034e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7404;Parral;sin_llave_interior;1.7918595;1.79185949923;7.71330110894e-10;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7404;Parral;declaradas_sin_llave_interior;16854;16854;0;si;Censo viviendas 2024: p7 códigos 1-3
+7404;Parral;sin_servicio_higienico;0.2076535;0.207653515277;1.52773657891e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7404;Parral;declaradas_sin_servicio_higienico;16855;16855;0;si;Censo viviendas 2024: p8 códigos 1-9
+7405;Retiro;hogares;8218;8218;0;si;MINVU: 2024 2002 Completa, columna G
+7405;Retiro;requerimientos;315;315;0;si;MINVU: 2024 2002 Completa, columna U
+7405;Retiro;tasa_deficit;3.8330494;3.83304940375;3.74787045843e-09;si;MINVU: U/G x 100
+7405;Retiro;pobreza_ingresos;26.9776;26.97763272;3.27200252812e-05;si;SAE ingresos: Sheet1, columna F x 100
+7405;Retiro;permisos_por100;1.1925043;1.19250425894;4.10562179809e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7405;Retiro;crecimiento_hogares;2.4271738;2.42717377375;2.62519406213e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7405;Retiro;jefaturas_esperadas_por100;38.2455192;38.2455191826;1.74112599893e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7405;Retiro;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7405;Retiro;separadas_pct;2.4951076;2.49510763209;3.20939337328e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7405;Retiro;divorciadas_pct;2.6473146;2.64731463362;3.36160033143e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7405;Retiro;cobertura_estado_pct;99.8913988;99.8913987837;1.633362956e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7405;Retiro;segmento_30_44_pct;18.8435679;18.8435679068;6.76826417134e-09;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7405;Retiro;nacidos_por1000_ref2024;9.2185866;9.218586583;1.70028400248e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7405;Retiro;contrayentes_por1000_15mas_ref2024;4.7241529;4.72415291051;1.05125979033e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7405;Retiro;sin_llave_interior;2.6629034;2.66290342373;2.37329733643e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7405;Retiro;declaradas_sin_llave_interior;8149;8149;0;si;Censo viviendas 2024: p7 códigos 1-3
+7405;Retiro;sin_servicio_higienico;0.4783515;0.478351527045;2.70452594209e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7405;Retiro;declaradas_sin_servicio_higienico;8153;8153;0;si;Censo viviendas 2024: p8 códigos 1-9
+7406;San Javier;hogares;18058;18058;0;si;MINVU: 2024 2002 Completa, columna G
+7406;San Javier;requerimientos;823;823;0;si;MINVU: 2024 2002 Completa, columna U
+7406;San Javier;tasa_deficit;4.5575368;4.55753682578;2.5783585933e-08;si;MINVU: U/G x 100
+7406;San Javier;pobreza_ingresos;25.8348;25.8347957503;4.24966921031e-06;si;SAE ingresos: Sheet1, columna F x 100
+7406;San Javier;permisos_por100;3.0512792;3.05127921143;1.14298370768e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7406;San Javier;crecimiento_hogares;2.3853957;2.38539571843;1.84285067206e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7406;San Javier;jefaturas_esperadas_por100;35.8052353;35.8052353002;2.17177387185e-10;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7406;San Javier;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7406;San Javier;separadas_pct;2.8525713;2.85257131428;1.42828571192e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7406;San Javier;divorciadas_pct;3.2250806;3.22508062702;2.70156754745e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7406;San Javier;cobertura_estado_pct;99.7730107;99.7730107259;2.58667967046e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7406;San Javier;segmento_30_44_pct;20.5815291;20.5815290865;1.34566882082e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7406;San Javier;nacidos_por1000_ref2024;9.9006571;9.90065712921;2.92129929136e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7406;San Javier;contrayentes_por1000_15mas_ref2024;6.5602395;6.56023946121;3.87877276964e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7406;San Javier;sin_llave_interior;3.037776;3.03777603408;3.40768973039e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7406;San Javier;declaradas_sin_llave_interior;17842;17842;0;si;Censo viviendas 2024: p7 códigos 1-3
+7406;San Javier;sin_servicio_higienico;0.2746329;0.27463288869;1.13103912347e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7406;San Javier;declaradas_sin_servicio_higienico;17842;17842;0;si;Censo viviendas 2024: p8 códigos 1-9
+7407;Villa Alegre;hogares;6674;6674;0;si;MINVU: 2024 2002 Completa, columna G
+7407;Villa Alegre;requerimientos;292;292;0;si;MINVU: 2024 2002 Completa, columna U
+7407;Villa Alegre;tasa_deficit;4.3751873;4.37518729398;6.02337468791e-09;si;MINVU: U/G x 100
+7407;Villa Alegre;pobreza_ingresos;24.4637;24.4636675512;3.24488224415e-05;si;SAE ingresos: Sheet1, columna F x 100
+7407;Villa Alegre;permisos_por100;0.9339726;0.933972630107;3.01068823205e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7407;Villa Alegre;crecimiento_hogares;2.2229325;2.22293250368;3.67797658996e-09;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7407;Villa Alegre;jefaturas_esperadas_por100;37.5273733;37.5273732636;3.63940699799e-08;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7407;Villa Alegre;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7407;Villa Alegre;separadas_pct;2.8969664;2.89696638426;1.57420063651e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7407;Villa Alegre;divorciadas_pct;3.3137469;3.31374692539;2.5389450542e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7407;Villa Alegre;cobertura_estado_pct;99.6866912;99.6866911865;1.35131443812e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7407;Villa Alegre;segmento_30_44_pct;19.2477259;19.2477258776;2.24398668536e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7407;Villa Alegre;nacidos_por1000_ref2024;8.8360586;8.83605855982;4.01845330344e-08;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7407;Villa Alegre;contrayentes_por1000_15mas_ref2024;5.6758843;5.67588430277;2.77437184337e-09;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7407;Villa Alegre;sin_llave_interior;2.7247956;2.72479564033;4.03269750926e-08;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7407;Villa Alegre;declaradas_sin_llave_interior;6606;6606;0;si;Censo viviendas 2024: p7 códigos 1-3
+7407;Villa Alegre;sin_servicio_higienico;0.5748865;0.574886535552;3.55521936335e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7407;Villa Alegre;declaradas_sin_servicio_higienico;6610;6610;0;si;Censo viviendas 2024: p8 códigos 1-9
+7408;Yerbas Buenas;hogares;7095;7095;0;si;MINVU: 2024 2002 Completa, columna G
+7408;Yerbas Buenas;requerimientos;334;334;0;si;MINVU: 2024 2002 Completa, columna U
+7408;Yerbas Buenas;tasa_deficit;4.7075405;4.70754052149;2.14940092391e-08;si;MINVU: U/G x 100
+7408;Yerbas Buenas;pobreza_ingresos;24.5994;24.5994058508;5.85082941029e-06;si;SAE ingresos: Sheet1, columna F x 100
+7408;Yerbas Buenas;permisos_por100;1.9074466;1.90744655861;4.13906506846e-08;si;INE permisos 2022-2024: Cod_comuna, cod_permiso, cod_destino, cantidad_unidad
+7408;Yerbas Buenas;crecimiento_hogares;2.396833;2.39683296668;3.33184830836e-08;si;MINVU: 2024 2017 2002 Abreviada, columnas H-I
+7408;Yerbas Buenas;jefaturas_esperadas_por100;36.932598;36.9325979949;5.1263029377e-09;si;Censo personas 2024: comuna, edad_quinquenal, tipo_operativo, parentesco
+7408;Yerbas Buenas;cobertura_edad_pct;100;100;0;si;Censo personas 2024: comuna, edad_quinquenal
+7408;Yerbas Buenas;separadas_pct;2.8665729;2.86657294786;4.78638226831e-08;si;Censo personas 2024: p23_est_civil = 5 / códigos 1-8
+7408;Yerbas Buenas;divorciadas_pct;2.426502;2.42650204755;4.75521053644e-08;si;Censo personas 2024: p23_est_civil = 6 / códigos 1-8
+7408;Yerbas Buenas;cobertura_estado_pct;99.8779073;99.8779073317;3.16647259524e-08;si;Censo personas 2024: códigos p23 1-8 / edad_quinquenal >= 15
+7408;Yerbas Buenas;segmento_30_44_pct;19.8352882;19.8352882456;4.55702497959e-08;si;Censo personas 2024: tramos 30, 35 y 40 / población total
+7408;Yerbas Buenas;nacidos_por1000_ref2024;9.5000416;9.50004159388;6.12261708e-09;si;"INE vitales 2021-2023: 122-04, nacidos vivos; promedio / población censal 2024 x 1000"
+7408;Yerbas Buenas;contrayentes_por1000_15mas_ref2024;6.511609;6.51160897788;2.21191216454e-08;si;"INE vitales 2021-2023: 122-04, personas contrayentes; promedio / población 15+ x 1000"
+7408;Yerbas Buenas;sin_llave_interior;3.7730456;3.77304559097;9.03244279371e-09;si;Censo viviendas 2024: p7 códigos 2-3 / códigos 1-3 x 100
+7408;Yerbas Buenas;declaradas_sin_llave_interior;6997;6997;0;si;Censo viviendas 2024: p7 códigos 1-3
+7408;Yerbas Buenas;sin_servicio_higienico;0.8728001;0.872800114466;1.44655888379e-08;si;Censo viviendas 2024: p8 código 9 / códigos 1-9 x 100
+7408;Yerbas Buenas;declaradas_sin_servicio_higienico;6989;6989;0;si;Censo viviendas 2024: p8 códigos 1-9
