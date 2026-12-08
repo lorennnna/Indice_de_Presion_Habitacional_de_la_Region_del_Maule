@@ -1,0 +1,1231 @@
+﻿escenario,tipo,CUT,COMUNA,puesto_base,puesto_escenario,cambio_puestos,prioritaria_base,prioritaria_escenario,puntaje_escenario
+Pesos iguales,ponderación,7101,Talca,23,24,1,False,False,48.76440419938455
+Pesos iguales,ponderación,7102,Constitución,25,25,0,False,False,48.08551997465784
+Pesos iguales,ponderación,7103,Curepto,2,2,0,False,False,76.46990076094589
+Pesos iguales,ponderación,7104,Empedrado,30,30,0,False,False,34.957222424075525
+Pesos iguales,ponderación,7105,Maule,21,23,2,False,False,49.265810997715654
+Pesos iguales,ponderación,7106,Pelarco,13,12,-1,False,False,56.89664949390853
+Pesos iguales,ponderación,7107,Pencahue,28,29,1,False,False,42.241384169044395
+Pesos iguales,ponderación,7108,Río Claro,27,26,-1,False,False,46.84208353320731
+Pesos iguales,ponderación,7109,San Clemente,11,11,0,True,True,57.66211123608461
+Pesos iguales,ponderación,7110,San Rafael,16,16,0,False,False,54.221419540369155
+Pesos iguales,ponderación,7201,Cauquenes,7,7,0,True,True,62.867368094231594
+Pesos iguales,ponderación,7202,Chanco,1,1,0,False,False,82.15009940234165
+Pesos iguales,ponderación,7203,Pelluhue,3,3,0,False,False,67.09998437069906
+Pesos iguales,ponderación,7301,Curicó,18,18,0,False,False,52.756935601119594
+Pesos iguales,ponderación,7302,Hualañé,5,5,0,False,False,66.47588918898819
+Pesos iguales,ponderación,7303,Licantén,4,4,0,False,False,66.75800965280278
+Pesos iguales,ponderación,7304,Molina,19,22,3,False,False,51.26753263065625
+Pesos iguales,ponderación,7305,Rauco,9,9,0,False,False,58.99884333273117
+Pesos iguales,ponderación,7306,Romeral,6,6,0,True,True,63.219036473582506
+Pesos iguales,ponderación,7307,Sagrada Familia,29,28,-1,False,False,43.4492498038706
+Pesos iguales,ponderación,7308,Teno,22,19,-3,False,False,51.90014635792973
+Pesos iguales,ponderación,7309,Vichuquén,24,21,-3,False,False,51.27710636013224
+Pesos iguales,ponderación,7401,Linares,14,15,1,True,True,54.822316791512094
+Pesos iguales,ponderación,7402,Colbún,12,13,1,True,True,56.365880822749254
+Pesos iguales,ponderación,7403,Longaví,8,8,0,True,True,62.55129126230432
+Pesos iguales,ponderación,7404,Parral,10,10,0,True,True,58.43751674468229
+Pesos iguales,ponderación,7405,Retiro,15,14,-1,False,False,56.26227652137217
+Pesos iguales,ponderación,7406,San Javier,26,27,1,False,False,45.218968294933944
+Pesos iguales,ponderación,7407,Villa Alegre,17,17,0,False,False,53.980977528558945
+Pesos iguales,ponderación,7408,Yerbas Buenas,20,20,0,False,False,51.534914238572725
+CRITIC con Pearson,correlación,7101,Talca,23,23,0,False,False,49.445982544994955
+CRITIC con Pearson,correlación,7102,Constitución,25,25,0,False,False,47.152805595198004
+CRITIC con Pearson,correlación,7103,Curepto,2,2,0,False,False,74.39143666349413
+CRITIC con Pearson,correlación,7104,Empedrado,30,30,0,False,False,32.83392750731252
+CRITIC con Pearson,correlación,7105,Maule,21,19,-2,False,False,51.723585907504
+CRITIC con Pearson,correlación,7106,Pelarco,13,12,-1,False,False,55.86245112140941
+CRITIC con Pearson,correlación,7107,Pencahue,28,28,0,False,False,42.42065099857411
+CRITIC con Pearson,correlación,7108,Río Claro,27,27,0,False,False,44.30635166933144
+CRITIC con Pearson,correlación,7109,San Clemente,11,11,0,True,True,57.43686158668448
+CRITIC con Pearson,correlación,7110,San Rafael,16,16,0,False,False,54.80001485748288
+CRITIC con Pearson,correlación,7201,Cauquenes,7,8,1,True,True,62.13071327484009
+CRITIC con Pearson,correlación,7202,Chanco,1,1,0,False,False,82.28751584960848
+CRITIC con Pearson,correlación,7203,Pelluhue,3,3,0,False,False,66.66644994931625
+CRITIC con Pearson,correlación,7301,Curicó,18,18,0,False,False,52.17190127426406
+CRITIC con Pearson,correlación,7302,Hualañé,5,5,0,False,False,64.91624955635739
+CRITIC con Pearson,correlación,7303,Licantén,4,4,0,False,False,65.3790069318134
+CRITIC con Pearson,correlación,7304,Molina,19,21,2,False,False,50.99825315399881
+CRITIC con Pearson,correlación,7305,Rauco,9,10,1,False,False,57.867792773902856
+CRITIC con Pearson,correlación,7306,Romeral,6,6,0,True,True,63.32634551391431
+CRITIC con Pearson,correlación,7307,Sagrada Familia,29,29,0,False,False,41.03050156134552
+CRITIC con Pearson,correlación,7308,Teno,22,22,0,False,False,50.31223504526846
+CRITIC con Pearson,correlación,7309,Vichuquén,24,24,0,False,False,48.71064786855476
+CRITIC con Pearson,correlación,7401,Linares,14,15,1,True,True,54.919290671168845
+CRITIC con Pearson,correlación,7402,Colbún,12,13,1,True,True,55.79200426785953
+CRITIC con Pearson,correlación,7403,Longaví,8,7,-1,True,True,62.39385672846688
+CRITIC con Pearson,correlación,7404,Parral,10,9,-1,True,True,57.96414998682629
+CRITIC con Pearson,correlación,7405,Retiro,15,14,-1,False,False,55.405929140617616
+CRITIC con Pearson,correlación,7406,San Javier,26,26,0,False,False,46.02200274493836
+CRITIC con Pearson,correlación,7407,Villa Alegre,17,17,0,False,False,53.053824315004704
+CRITIC con Pearson,correlación,7408,Yerbas Buenas,20,20,0,False,False,51.41045098744388
+Extremos recortados 5–95 %,normalización,7101,Talca,23,28,5,False,False,33.419538312834234
+Extremos recortados 5–95 %,normalización,7102,Constitución,25,25,0,False,False,39.79964838111117
+Extremos recortados 5–95 %,normalización,7103,Curepto,2,2,0,False,False,71.60364242253733
+Extremos recortados 5–95 %,normalización,7104,Empedrado,30,30,0,False,False,27.95183895045534
+Extremos recortados 5–95 %,normalización,7105,Maule,21,17,-4,False,False,45.307777445054484
+Extremos recortados 5–95 %,normalización,7106,Pelarco,13,12,-1,False,False,52.006065841784775
+Extremos recortados 5–95 %,normalización,7107,Pencahue,28,22,-6,False,False,40.76571053286648
+Extremos recortados 5–95 %,normalización,7108,Río Claro,27,24,-3,False,False,39.83354347712741
+Extremos recortados 5–95 %,normalización,7109,San Clemente,11,14,3,True,True,51.63137957985044
+Extremos recortados 5–95 %,normalización,7110,San Rafael,16,19,3,False,False,44.24331340662645
+Extremos recortados 5–95 %,normalización,7201,Cauquenes,7,6,-1,True,True,60.2531114048356
+Extremos recortados 5–95 %,normalización,7202,Chanco,1,1,0,False,False,81.27304187083828
+Extremos recortados 5–95 %,normalización,7203,Pelluhue,3,3,0,False,False,69.40371229945875
+Extremos recortados 5–95 %,normalización,7301,Curicó,18,18,0,False,False,44.56718238556947
+Extremos recortados 5–95 %,normalización,7302,Hualañé,5,4,-1,False,False,67.76672016465773
+Extremos recortados 5–95 %,normalización,7303,Licantén,4,5,1,False,False,64.45673817696905
+Extremos recortados 5–95 %,normalización,7304,Molina,19,26,7,False,False,38.00388669773875
+Extremos recortados 5–95 %,normalización,7305,Rauco,9,9,0,False,False,54.122728704616186
+Extremos recortados 5–95 %,normalización,7306,Romeral,6,7,1,True,True,58.696855505287296
+Extremos recortados 5–95 %,normalización,7307,Sagrada Familia,29,27,-2,False,False,37.61239993164946
+Extremos recortados 5–95 %,normalización,7308,Teno,22,16,-6,False,False,45.36790547960831
+Extremos recortados 5–95 %,normalización,7309,Vichuquén,24,21,-3,False,False,41.337940962048876
+Extremos recortados 5–95 %,normalización,7401,Linares,14,20,6,True,False,43.50057470320919
+Extremos recortados 5–95 %,normalización,7402,Colbún,12,11,-1,True,True,52.42522146779767
+Extremos recortados 5–95 %,normalización,7403,Longaví,8,8,0,True,True,56.58100804884882
+Extremos recortados 5–95 %,normalización,7404,Parral,10,10,0,True,True,54.02614961115002
+Extremos recortados 5–95 %,normalización,7405,Retiro,15,13,-2,False,False,51.874755349248204
+Extremos recortados 5–95 %,normalización,7406,San Javier,26,29,3,False,False,30.014949175946956
+Extremos recortados 5–95 %,normalización,7407,Villa Alegre,17,15,-2,False,False,48.219956759351085
+Extremos recortados 5–95 %,normalización,7408,Yerbas Buenas,20,23,3,False,False,40.14675017780274
+Rangos percentiles,normalización,7101,Talca,23,27,4,False,False,36.467579536717714
+Rangos percentiles,normalización,7102,Constitución,25,21,-4,False,False,41.19853669262429
+Rangos percentiles,normalización,7103,Curepto,2,3,1,False,False,64.87294932582496
+Rangos percentiles,normalización,7104,Empedrado,30,30,0,False,False,25.5813164158709
+Rangos percentiles,normalización,7105,Maule,21,20,-1,False,False,41.80637887501236
+Rangos percentiles,normalización,7106,Pelarco,13,12,-1,False,False,52.647042764405455
+Rangos percentiles,normalización,7107,Pencahue,28,13,-15,False,False,51.3490141564216
+Rangos percentiles,normalización,7108,Río Claro,27,24,-3,False,False,38.80981578795915
+Rangos percentiles,normalización,7109,San Clemente,11,9,-2,True,True,57.3278260086801
+Rangos percentiles,normalización,7110,San Rafael,16,22,6,False,False,41.011860227287826
+Rangos percentiles,normalización,7201,Cauquenes,7,7,0,True,True,59.95989038476013
+Rangos percentiles,normalización,7202,Chanco,1,1,0,False,False,77.67954512921996
+Rangos percentiles,normalización,7203,Pelluhue,3,5,2,False,False,64.56098565173698
+Rangos percentiles,normalización,7301,Curicó,18,16,-2,False,False,48.04668534907024
+Rangos percentiles,normalización,7302,Hualañé,5,2,-3,False,False,73.19650612490648
+Rangos percentiles,normalización,7303,Licantén,4,8,4,False,False,58.67351983271428
+Rangos percentiles,normalización,7304,Molina,19,28,9,False,False,36.45680690274968
+Rangos percentiles,normalización,7305,Rauco,9,11,2,False,False,52.8644138580344
+Rangos percentiles,normalización,7306,Romeral,6,4,-2,True,True,64.57648053621155
+Rangos percentiles,normalización,7307,Sagrada Familia,29,29,0,False,False,34.4693297208117
+Rangos percentiles,normalización,7308,Teno,22,19,-3,False,False,46.43064268353692
+Rangos percentiles,normalización,7309,Vichuquén,24,26,2,False,False,37.11925010661956
+Rangos percentiles,normalización,7401,Linares,14,23,9,True,False,40.977771481443774
+Rangos percentiles,normalización,7402,Colbún,12,15,3,True,True,50.67756916252363
+Rangos percentiles,normalización,7403,Longaví,8,6,-2,True,True,62.9492225257252
+Rangos percentiles,normalización,7404,Parral,10,14,4,True,True,50.72184026102241
+Rangos percentiles,normalización,7405,Retiro,15,10,-5,False,False,56.35917437352706
+Rangos percentiles,normalización,7406,San Javier,26,25,-1,False,False,38.357955442615065
+Rangos percentiles,normalización,7407,Villa Alegre,17,18,1,False,False,47.313998668915644
+Rangos percentiles,normalización,7408,Yerbas Buenas,20,17,-3,False,False,47.53609201305112
+Puntajes z,normalización,7101,Talca,23,25,2,False,False,-0.35636311182035235
+Puntajes z,normalización,7102,Constitución,25,24,-1,False,False,-0.31361142862572305
+Puntajes z,normalización,7103,Curepto,2,2,0,False,False,0.7971424245799555
+Puntajes z,normalización,7104,Empedrado,30,30,0,False,False,-0.963920979479505
+Puntajes z,normalización,7105,Maule,21,23,2,False,False,-0.2606531363469952
+Puntajes z,normalización,7106,Pelarco,13,12,-1,False,False,0.08460134161271518
+Puntajes z,normalización,7107,Pencahue,28,29,1,False,False,-0.6130227172098391
+Puntajes z,normalización,7108,Río Claro,27,26,-1,False,False,-0.37245340652655423
+Puntajes z,normalización,7109,San Clemente,11,11,0,True,True,0.08914091591767911
+Puntajes z,normalización,7110,San Rafael,16,15,-1,False,False,0.02131401703489825
+Puntajes z,normalización,7201,Cauquenes,7,7,0,True,True,0.28788019597970327
+Puntajes z,normalización,7202,Chanco,1,1,0,False,False,1.0674335789830023
+Puntajes z,normalización,7203,Pelluhue,3,3,0,False,False,0.5745639025108067
+Puntajes z,normalización,7301,Curicó,18,18,0,False,False,-0.12292361844695875
+Puntajes z,normalización,7302,Hualañé,5,4,-1,False,False,0.5012420413707239
+Puntajes z,normalización,7303,Licantén,4,5,1,False,False,0.45095548479910014
+Puntajes z,normalización,7304,Molina,19,22,3,False,False,-0.2431359305905024
+Puntajes z,normalización,7305,Rauco,9,10,1,False,False,0.11683359903668539
+Puntajes z,normalización,7306,Romeral,6,6,0,True,True,0.3745611024774567
+Puntajes z,normalización,7307,Sagrada Familia,29,27,-2,False,False,-0.4892365979829782
+Puntajes z,normalización,7308,Teno,22,19,-3,False,False,-0.14875693123050182
+Puntajes z,normalización,7309,Vichuquén,24,21,-3,False,False,-0.1817764053017929
+Puntajes z,normalización,7401,Linares,14,17,3,True,False,-0.1133864367209742
+Puntajes z,normalización,7402,Colbún,12,14,2,True,True,0.04389768375959193
+Puntajes z,normalización,7403,Longaví,8,8,0,True,True,0.28647498532341376
+Puntajes z,normalización,7404,Parral,10,9,-1,True,True,0.13027777363625842
+Puntajes z,normalización,7405,Retiro,15,13,-2,False,False,0.0693294752706011
+Puntajes z,normalización,7406,San Javier,26,28,2,False,False,-0.496027905898358
+Puntajes z,normalización,7407,Villa Alegre,17,16,-1,False,False,-0.04140504088444213
+Puntajes z,normalización,7408,Yerbas Buenas,20,20,0,False,False,-0.17897487522712172
+Agregación geométrica +1,agregación,7101,Talca,23,15,-8,False,True,48.091216002817404
+Agregación geométrica +1,agregación,7102,Constitución,25,22,-3,False,False,40.85288746087586
+Agregación geométrica +1,agregación,7103,Curepto,2,2,0,False,False,63.66041298957019
+Agregación geométrica +1,agregación,7104,Empedrado,30,30,0,False,False,8.999870584334463
+Agregación geométrica +1,agregación,7105,Maule,21,27,6,False,False,28.515487325821045
+Agregación geométrica +1,agregación,7106,Pelarco,13,11,-2,False,False,51.16769327642129
+Agregación geométrica +1,agregación,7107,Pencahue,28,28,0,False,False,22.99127693700135
+Agregación geométrica +1,agregación,7108,Río Claro,27,26,-1,False,False,32.60860564040354
+Agregación geométrica +1,agregación,7109,San Clemente,11,10,-1,True,True,52.9669290137981
+Agregación geométrica +1,agregación,7110,San Rafael,16,19,3,False,False,45.23809140924962
+Agregación geométrica +1,agregación,7201,Cauquenes,7,6,-1,True,True,60.03624806178572
+Agregación geométrica +1,agregación,7202,Chanco,1,1,0,False,False,80.69189240622839
+Agregación geométrica +1,agregación,7203,Pelluhue,3,25,22,False,False,34.89286454066046
+Agregación geométrica +1,agregación,7301,Curicó,18,23,5,False,False,40.70948210937857
+Agregación geométrica +1,agregación,7302,Hualañé,5,3,-2,False,False,62.353660586632806
+Agregación geométrica +1,agregación,7303,Licantén,4,5,1,False,False,60.82921884399347
+Agregación geométrica +1,agregación,7304,Molina,19,17,-2,False,False,46.421711894835376
+Agregación geométrica +1,agregación,7305,Rauco,9,7,-2,False,False,54.971908520179376
+Agregación geométrica +1,agregación,7306,Romeral,6,16,10,True,False,47.40542831853548
+Agregación geométrica +1,agregación,7307,Sagrada Familia,29,29,0,False,False,18.91268741883086
+Agregación geométrica +1,agregación,7308,Teno,22,24,2,False,False,40.27140632446441
+Agregación geométrica +1,agregación,7309,Vichuquén,24,20,-4,False,False,45.118851750430046
+Agregación geométrica +1,agregación,7401,Linares,14,8,-6,True,True,53.50539796567634
+Agregación geométrica +1,agregación,7402,Colbún,12,14,2,True,True,48.58886282098452
+Agregación geométrica +1,agregación,7403,Longaví,8,4,-4,True,True,61.87778926483886
+Agregación geométrica +1,agregación,7404,Parral,10,9,-1,True,True,53.38904546896665
+Agregación geométrica +1,agregación,7405,Retiro,15,18,3,False,False,45.64688300909562
+Agregación geométrica +1,agregación,7406,San Javier,26,21,-5,False,False,44.33818072996612
+Agregación geométrica +1,agregación,7407,Villa Alegre,17,13,-4,False,False,48.65325712935629
+Agregación geométrica +1,agregación,7408,Yerbas Buenas,20,12,-8,False,True,49.51727510371516
+Sin Déficit,exclusión de dimensión,7101,Talca,23,25,2,False,False,48.03549780193773
+Sin Déficit,exclusión de dimensión,7102,Constitución,25,21,-4,False,False,52.31819218187306
+Sin Déficit,exclusión de dimensión,7103,Curepto,2,3,1,False,False,69.06905978821158
+Sin Déficit,exclusión de dimensión,7104,Empedrado,30,30,0,False,False,43.56362646460439
+Sin Déficit,exclusión de dimensión,7105,Maule,21,18,-3,False,False,57.16788721850171
+Sin Déficit,exclusión de dimensión,7106,Pelarco,13,14,1,False,False,58.74961229205615
+Sin Déficit,exclusión de dimensión,7107,Pencahue,28,29,1,False,False,43.678305312019866
+Sin Déficit,exclusión de dimensión,7108,Río Claro,27,26,-1,False,False,46.624724275396424
+Sin Déficit,exclusión de dimensión,7109,San Clemente,11,16,5,True,False,58.11725332725839
+Sin Déficit,exclusión de dimensión,7110,San Rafael,16,10,-6,False,False,63.30223853296263
+Sin Déficit,exclusión de dimensión,7201,Cauquenes,7,5,-2,True,True,67.90824410880171
+Sin Déficit,exclusión de dimensión,7202,Chanco,1,2,1,False,False,79.78388873674572
+Sin Déficit,exclusión de dimensión,7203,Pelluhue,3,1,-2,False,False,84.51889382364219
+Sin Déficit,exclusión de dimensión,7301,Curicó,18,23,5,False,False,50.420587387233
+Sin Déficit,exclusión de dimensión,7302,Hualañé,5,4,-1,False,False,68.95712516985621
+Sin Déficit,exclusión de dimensión,7303,Licantén,4,13,9,False,False,59.497281136016014
+Sin Déficit,exclusión de dimensión,7304,Molina,19,28,9,False,False,45.52046728231527
+Sin Déficit,exclusión de dimensión,7305,Rauco,9,17,8,False,False,57.33107591507687
+Sin Déficit,exclusión de dimensión,7306,Romeral,6,12,6,True,True,59.981997562532044
+Sin Déficit,exclusión de dimensión,7307,Sagrada Familia,29,27,-2,False,False,46.195892398101904
+Sin Déficit,exclusión de dimensión,7308,Teno,22,22,0,False,False,50.82712560651335
+Sin Déficit,exclusión de dimensión,7309,Vichuquén,24,20,-4,False,False,52.72125653909399
+Sin Déficit,exclusión de dimensión,7401,Linares,14,15,1,True,True,58.71855363432329
+Sin Déficit,exclusión de dimensión,7402,Colbún,12,8,-4,True,True,66.92948238420689
+Sin Déficit,exclusión de dimensión,7403,Longaví,8,9,1,True,True,64.13129500786167
+Sin Déficit,exclusión de dimensión,7404,Parral,10,7,-3,True,True,67.43768723297698
+Sin Déficit,exclusión de dimensión,7405,Retiro,15,6,-9,False,False,67.63676856607967
+Sin Déficit,exclusión de dimensión,7406,San Javier,26,24,-2,False,False,49.165411621693494
+Sin Déficit,exclusión de dimensión,7407,Villa Alegre,17,11,-6,False,False,60.7836502786239
+Sin Déficit,exclusión de dimensión,7408,Yerbas Buenas,20,19,-1,False,False,55.49617824889962
+Sin Pobreza SAE,exclusión de dimensión,7101,Talca,23,25,2,False,False,51.77536544873806
+Sin Pobreza SAE,exclusión de dimensión,7102,Constitución,25,23,-2,False,False,53.2213016414939
+Sin Pobreza SAE,exclusión de dimensión,7103,Curepto,2,4,2,False,False,71.60511180399632
+Sin Pobreza SAE,exclusión de dimensión,7104,Empedrado,30,30,0,False,False,27.100341815802686
+Sin Pobreza SAE,exclusión de dimensión,7105,Maule,21,18,-3,False,False,54.11650621195779
+Sin Pobreza SAE,exclusión de dimensión,7106,Pelarco,13,8,-5,False,False,63.515364347119444
+Sin Pobreza SAE,exclusión de dimensión,7107,Pencahue,28,29,1,False,False,43.25647023934077
+Sin Pobreza SAE,exclusión de dimensión,7108,Río Claro,27,19,-8,False,False,53.94262705799757
+Sin Pobreza SAE,exclusión de dimensión,7109,San Clemente,11,6,-5,True,True,64.08829857471551
+Sin Pobreza SAE,exclusión de dimensión,7110,San Rafael,16,11,-5,False,False,60.98683078118534
+Sin Pobreza SAE,exclusión de dimensión,7201,Cauquenes,7,14,7,True,True,59.06084226185198
+Sin Pobreza SAE,exclusión de dimensión,7202,Chanco,1,2,1,False,False,76.84590796415165
+Sin Pobreza SAE,exclusión de dimensión,7203,Pelluhue,3,13,10,False,False,59.847765191468184
+Sin Pobreza SAE,exclusión de dimensión,7301,Curicó,18,9,-9,False,True,63.006430436896686
+Sin Pobreza SAE,exclusión de dimensión,7302,Hualañé,5,5,0,False,False,69.67524683768278
+Sin Pobreza SAE,exclusión de dimensión,7303,Licantén,4,3,-1,False,False,73.68756011570053
+Sin Pobreza SAE,exclusión de dimensión,7304,Molina,19,15,-4,False,True,58.779587339908936
+Sin Pobreza SAE,exclusión de dimensión,7305,Rauco,9,10,1,False,False,62.63641641177827
+Sin Pobreza SAE,exclusión de dimensión,7306,Romeral,6,1,-5,True,True,77.5572155822266
+Sin Pobreza SAE,exclusión de dimensión,7307,Sagrada Familia,29,26,-3,False,False,51.66104098034876
+Sin Pobreza SAE,exclusión de dimensión,7308,Teno,22,12,-10,False,True,60.62235640033762
+Sin Pobreza SAE,exclusión de dimensión,7309,Vichuquén,24,22,-2,False,False,53.53198602851211
+Sin Pobreza SAE,exclusión de dimensión,7401,Linares,14,27,13,True,False,48.52529994519559
+Sin Pobreza SAE,exclusión de dimensión,7402,Colbún,12,24,12,True,False,52.74173395476288
+Sin Pobreza SAE,exclusión de dimensión,7403,Longaví,8,7,-1,True,True,63.860320690040126
+Sin Pobreza SAE,exclusión de dimensión,7404,Parral,10,17,7,True,False,55.26692038307138
+Sin Pobreza SAE,exclusión de dimensión,7405,Retiro,15,21,6,False,False,53.754193727565536
+Sin Pobreza SAE,exclusión de dimensión,7406,San Javier,26,28,2,False,False,44.66910704417278
+Sin Pobreza SAE,exclusión de dimensión,7407,Villa Alegre,17,16,-1,False,False,55.99677535740243
+Sin Pobreza SAE,exclusión de dimensión,7408,Yerbas Buenas,20,20,0,False,False,53.94061903197804
+Sin Oferta invertida,exclusión de dimensión,7101,Talca,23,19,-4,False,False,47.122823930949686
+Sin Oferta invertida,exclusión de dimensión,7102,Constitución,25,27,2,False,False,35.12045725419185
+Sin Oferta invertida,exclusión de dimensión,7103,Curepto,2,2,0,False,False,74.19179828372302
+Sin Oferta invertida,exclusión de dimensión,7104,Empedrado,30,30,0,False,False,21.748032829450665
+Sin Oferta invertida,exclusión de dimensión,7105,Maule,21,23,2,False,False,44.74819291212042
+Sin Oferta invertida,exclusión de dimensión,7106,Pelarco,13,14,1,False,False,47.731528540621966
+Sin Oferta invertida,exclusión de dimensión,7107,Pencahue,28,10,-18,False,False,51.19382364386711
+Sin Oferta invertida,exclusión de dimensión,7108,Río Claro,27,28,1,False,False,33.6597990565664
+Sin Oferta invertida,exclusión de dimensión,7109,San Clemente,11,13,2,True,True,48.70490095638574
+Sin Oferta invertida,exclusión de dimensión,7110,San Rafael,16,16,0,False,False,47.59463849950988
+Sin Oferta invertida,exclusión de dimensión,7201,Cauquenes,7,8,1,True,True,54.62006263537178
+Sin Oferta invertida,exclusión de dimensión,7202,Chanco,1,1,0,False,False,80.22751441052489
+Sin Oferta invertida,exclusión de dimensión,7203,Pelluhue,3,5,2,False,False,58.71000886489879
+Sin Oferta invertida,exclusión de dimensión,7301,Curicó,18,25,7,False,False,42.88352116683332
+Sin Oferta invertida,exclusión de dimensión,7302,Hualañé,5,6,1,False,False,57.14060494812129
+Sin Oferta invertida,exclusión de dimensión,7303,Licantén,4,3,-1,False,False,61.37114882258601
+Sin Oferta invertida,exclusión de dimensión,7304,Molina,19,15,-4,False,True,47.63961062627446
+Sin Oferta invertida,exclusión de dimensión,7305,Rauco,9,11,2,False,False,50.42716547255698
+Sin Oferta invertida,exclusión de dimensión,7306,Romeral,6,7,1,True,True,56.123465628516726
+Sin Oferta invertida,exclusión de dimensión,7307,Sagrada Familia,29,29,0,False,False,28.791446395519102
+Sin Oferta invertida,exclusión de dimensión,7308,Teno,22,26,4,False,False,40.674111638312475
+Sin Oferta invertida,exclusión de dimensión,7309,Vichuquén,24,21,-3,False,False,45.232115454777855
+Sin Oferta invertida,exclusión de dimensión,7401,Linares,14,9,-5,True,True,51.92234662921951
+Sin Oferta invertida,exclusión de dimensión,7402,Colbún,12,22,10,True,False,44.80946464886643
+Sin Oferta invertida,exclusión de dimensión,7403,Longaví,8,4,-4,True,True,59.12420928330226
+Sin Oferta invertida,exclusión de dimensión,7404,Parral,10,12,2,True,True,49.706404989766625
+Sin Oferta invertida,exclusión de dimensión,7405,Retiro,15,18,3,False,False,47.207181604353366
+Sin Oferta invertida,exclusión de dimensión,7406,San Javier,26,20,-6,False,False,46.159138891267766
+Sin Oferta invertida,exclusión de dimensión,7407,Villa Alegre,17,24,7,False,False,44.007962735442504
+Sin Oferta invertida,exclusión de dimensión,7408,Yerbas Buenas,20,17,-3,False,False,47.22003416100905
+Sin Crecimiento hogares,exclusión de dimensión,7101,Talca,23,22,-1,False,False,47.44950468913048
+Sin Crecimiento hogares,exclusión de dimensión,7102,Constitución,25,24,-1,False,False,46.23446754811359
+Sin Crecimiento hogares,exclusión de dimensión,7103,Curepto,2,2,0,False,False,90.73988291116152
+Sin Crecimiento hogares,exclusión de dimensión,7104,Empedrado,30,25,-5,False,False,42.62467813348022
+Sin Crecimiento hogares,exclusión de dimensión,7105,Maule,21,29,8,False,False,38.99938156450697
+Sin Crecimiento hogares,exclusión de dimensión,7106,Pelarco,13,14,1,False,False,53.443982065667896
+Sin Crecimiento hogares,exclusión de dimensión,7107,Pencahue,28,30,2,False,False,33.78320415498126
+Sin Crecimiento hogares,exclusión de dimensión,7108,Río Claro,27,23,-4,False,False,47.380206721168136
+Sin Crecimiento hogares,exclusión de dimensión,7109,San Clemente,11,12,1,True,True,55.93759653346355
+Sin Crecimiento hogares,exclusión de dimensión,7110,San Rafael,16,26,10,False,False,41.59331526421158
+Sin Crecimiento hogares,exclusión de dimensión,7201,Cauquenes,7,4,-3,True,True,66.9237049687243
+Sin Crecimiento hogares,exclusión de dimensión,7202,Chanco,1,1,0,False,False,91.77125070046611
+Sin Crecimiento hogares,exclusión de dimensión,7203,Pelluhue,3,7,4,False,False,61.92889810351181
+Sin Crecimiento hogares,exclusión de dimensión,7301,Curicó,18,20,2,False,False,50.331333742761146
+Sin Crecimiento hogares,exclusión de dimensión,7302,Hualañé,5,5,0,False,False,66.10986220824788
+Sin Crecimiento hogares,exclusión de dimensión,7303,Licantén,4,3,-1,False,False,70.11513700183558
+Sin Crecimiento hogares,exclusión de dimensión,7304,Molina,19,16,-3,False,False,51.45400870284176
+Sin Crecimiento hogares,exclusión de dimensión,7305,Rauco,9,6,-3,False,False,62.15317658022481
+Sin Crecimiento hogares,exclusión de dimensión,7306,Romeral,6,13,7,True,True,55.59152224596315
+Sin Crecimiento hogares,exclusión de dimensión,7307,Sagrada Familia,29,28,-1,False,False,40.60484580261502
+Sin Crecimiento hogares,exclusión de dimensión,7308,Teno,22,19,-3,False,False,50.48487291428399
+Sin Crecimiento hogares,exclusión de dimensión,7309,Vichuquén,24,18,-6,False,False,50.6919529204296
+Sin Crecimiento hogares,exclusión de dimensión,7401,Linares,14,9,-5,True,True,59.50362844658083
+Sin Crecimiento hogares,exclusión de dimensión,7402,Colbún,12,11,-1,True,True,56.54595875321092
+Sin Crecimiento hogares,exclusión de dimensión,7403,Longaví,8,8,0,True,True,61.643121593435396
+Sin Crecimiento hogares,exclusión de dimensión,7404,Parral,10,10,0,True,True,57.956061807339395
+Sin Crecimiento hogares,exclusión de dimensión,7405,Retiro,15,15,0,False,False,52.662032266513734
+Sin Crecimiento hogares,exclusión de dimensión,7406,San Javier,26,27,1,False,False,41.17580530959273
+Sin Crecimiento hogares,exclusión de dimensión,7407,Villa Alegre,17,17,0,False,False,50.864850709687246
+Sin Crecimiento hogares,exclusión de dimensión,7408,Yerbas Buenas,20,21,1,False,False,47.478390705756354
+Sin Jefaturas esperadas,exclusión de dimensión,7101,Talca,23,19,-4,False,False,52.37662237197222
+Sin Jefaturas esperadas,exclusión de dimensión,7102,Constitución,25,24,-1,False,False,47.764575707307756
+Sin Jefaturas esperadas,exclusión de dimensión,7103,Curepto,2,2,0,False,False,72.43830922321406
+Sin Jefaturas esperadas,exclusión de dimensión,7104,Empedrado,30,30,0,False,False,31.239411832160165
+Sin Jefaturas esperadas,exclusión de dimensión,7105,Maule,21,10,-11,False,True,58.883365690919575
+Sin Jefaturas esperadas,exclusión de dimensión,7106,Pelarco,13,16,3,False,False,54.41498021763086
+Sin Jefaturas esperadas,exclusión de dimensión,7107,Pencahue,28,28,0,False,False,36.95444772650775
+Sin Jefaturas esperadas,exclusión de dimensión,7108,Río Claro,27,27,0,False,False,40.197967260658956
+Sin Jefaturas esperadas,exclusión de dimensión,7109,San Clemente,11,9,-2,True,True,59.60888616777038
+Sin Jefaturas esperadas,exclusión de dimensión,7110,San Rafael,16,15,-1,False,False,54.91993976816896
+Sin Jefaturas esperadas,exclusión de dimensión,7201,Cauquenes,7,6,-1,True,True,63.18246163991537
+Sin Jefaturas esperadas,exclusión de dimensión,7202,Chanco,1,1,0,False,False,86.59046513866153
+Sin Jefaturas esperadas,exclusión de dimensión,7203,Pelluhue,3,3,0,False,False,64.7876375232554
+Sin Jefaturas esperadas,exclusión de dimensión,7301,Curicó,18,17,-1,False,False,53.49614143437069
+Sin Jefaturas esperadas,exclusión de dimensión,7302,Hualañé,5,8,3,False,False,62.36167521478131
+Sin Jefaturas esperadas,exclusión de dimensión,7303,Licantén,4,5,1,False,False,64.17489341928434
+Sin Jefaturas esperadas,exclusión de dimensión,7304,Molina,19,20,1,False,False,52.18132534864113
+Sin Jefaturas esperadas,exclusión de dimensión,7305,Rauco,9,12,3,False,False,58.12539116542593
+Sin Jefaturas esperadas,exclusión de dimensión,7306,Romeral,6,4,-2,True,True,64.77966552495431
+Sin Jefaturas esperadas,exclusión de dimensión,7307,Sagrada Familia,29,29,0,False,False,36.62756188751807
+Sin Jefaturas esperadas,exclusión de dimensión,7308,Teno,22,23,1,False,False,48.53781567022561
+Sin Jefaturas esperadas,exclusión de dimensión,7309,Vichuquén,24,26,2,False,False,41.12555114183031
+Sin Jefaturas esperadas,exclusión de dimensión,7401,Linares,14,13,-1,True,True,57.29406304431404
+Sin Jefaturas esperadas,exclusión de dimensión,7402,Colbún,12,14,2,True,True,56.999540732092726
+Sin Jefaturas esperadas,exclusión de dimensión,7403,Longaví,8,7,-1,True,True,62.71549096230686
+Sin Jefaturas esperadas,exclusión de dimensión,7404,Parral,10,11,1,True,True,58.42749551628128
+Sin Jefaturas esperadas,exclusión de dimensión,7405,Retiro,15,18,3,False,False,53.38353682768772
+Sin Jefaturas esperadas,exclusión de dimensión,7406,San Javier,26,25,-1,False,False,47.0382574363964
+Sin Jefaturas esperadas,exclusión de dimensión,7407,Villa Alegre,17,21,4,False,False,51.82398049633568
+Sin Jefaturas esperadas,exclusión de dimensión,7408,Yerbas Buenas,20,22,2,False,False,51.02522195920481
+Peso recalibrado sin Talca,exclusión de comuna,7101,Talca,23,23,0,False,False,49.41670779403351
+Peso recalibrado sin Talca,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.89839229094775
+Peso recalibrado sin Talca,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.20606018850177
+Peso recalibrado sin Talca,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.171707820659286
+Peso recalibrado sin Talca,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.23668363483606
+Peso recalibrado sin Talca,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.47874165196084
+Peso recalibrado sin Talca,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.830732130868384
+Peso recalibrado sin Talca,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.04355182725278
+Peso recalibrado sin Talca,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.26680178303782
+Peso recalibrado sin Talca,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.93135124931561
+Peso recalibrado sin Talca,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.350231124956316
+Peso recalibrado sin Talca,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.01036894169646
+Peso recalibrado sin Talca,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.26307808796557
+Peso recalibrado sin Talca,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.90105323348472
+Peso recalibrado sin Talca,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.70711718703457
+Peso recalibrado sin Talca,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.44927854860288
+Peso recalibrado sin Talca,exclusión de comuna,7304,Molina,19,21,2,False,False,50.96016969056405
+Peso recalibrado sin Talca,exclusión de comuna,7305,Rauco,9,9,0,False,False,57.958459688443654
+Peso recalibrado sin Talca,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.74571800143677
+Peso recalibrado sin Talca,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.5329195785031
+Peso recalibrado sin Talca,exclusión de comuna,7308,Teno,22,22,0,False,False,50.00837635338827
+Peso recalibrado sin Talca,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.37950828609768
+Peso recalibrado sin Talca,exclusión de comuna,7401,Linares,14,14,0,True,True,55.28384303511803
+Peso recalibrado sin Talca,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.74802689611992
+Peso recalibrado sin Talca,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.30627006193834
+Peso recalibrado sin Talca,exclusión de comuna,7404,Parral,10,10,0,True,True,57.88323603742417
+Peso recalibrado sin Talca,exclusión de comuna,7405,Retiro,15,15,0,False,False,55.05628144021765
+Peso recalibrado sin Talca,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.82003310790965
+Peso recalibrado sin Talca,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.71850974372941
+Peso recalibrado sin Talca,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.09604698871201
+Peso recalibrado sin Constitución,exclusión de comuna,7101,Talca,23,23,0,False,False,49.37164012397214
+Peso recalibrado sin Constitución,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.460458360259175
+Peso recalibrado sin Constitución,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.17780571251762
+Peso recalibrado sin Constitución,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.58713487037771
+Peso recalibrado sin Constitución,exclusión de comuna,7105,Maule,21,19,-2,False,False,50.99049492527271
+Peso recalibrado sin Constitución,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.22133818665269
+Peso recalibrado sin Constitución,exclusión de comuna,7107,Pencahue,28,28,0,False,False,42.168665419681595
+Peso recalibrado sin Constitución,exclusión de comuna,7108,Río Claro,27,27,0,False,False,43.69762057928919
+Peso recalibrado sin Constitución,exclusión de comuna,7109,San Clemente,11,11,0,True,True,56.999990932264176
+Peso recalibrado sin Constitución,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.67507857095065
+Peso recalibrado sin Constitución,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,61.98178012470595
+Peso recalibrado sin Constitución,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.88978960083023
+Peso recalibrado sin Constitución,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.75883402113405
+Peso recalibrado sin Constitución,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.67132132495622
+Peso recalibrado sin Constitución,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.41702230206963
+Peso recalibrado sin Constitución,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.41106137206302
+Peso recalibrado sin Constitución,exclusión de comuna,7304,Molina,19,20,1,False,False,50.95171797006063
+Peso recalibrado sin Constitución,exclusión de comuna,7305,Rauco,9,9,0,False,False,57.71714763431259
+Peso recalibrado sin Constitución,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.65240242578426
+Peso recalibrado sin Constitución,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.119591883808674
+Peso recalibrado sin Constitución,exclusión de comuna,7308,Teno,22,22,0,False,False,49.73206040075773
+Peso recalibrado sin Constitución,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.24205531416124
+Peso recalibrado sin Constitución,exclusión de comuna,7401,Linares,14,14,0,True,True,55.074222105145424
+Peso recalibrado sin Constitución,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.213350621821895
+Peso recalibrado sin Constitución,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.18417641178886
+Peso recalibrado sin Constitución,exclusión de comuna,7404,Parral,10,10,0,True,True,57.46886034250981
+Peso recalibrado sin Constitución,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.63262056218914
+Peso recalibrado sin Constitución,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.798998772695676
+Peso recalibrado sin Constitución,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.34278394383198
+Peso recalibrado sin Constitución,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,50.93528444143027
+Peso recalibrado sin Curepto,exclusión de comuna,7101,Talca,23,23,0,False,False,49.49701528037225
+Peso recalibrado sin Curepto,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.28504512504801
+Peso recalibrado sin Curepto,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.95717332209398
+Peso recalibrado sin Curepto,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.963109536923845
+Peso recalibrado sin Curepto,exclusión de comuna,7105,Maule,21,20,-1,False,False,51.077844893770234
+Peso recalibrado sin Curepto,exclusión de comuna,7106,Pelarco,13,14,1,False,False,55.59543842322946
+Peso recalibrado sin Curepto,exclusión de comuna,7107,Pencahue,28,28,0,False,False,40.927553045865025
+Peso recalibrado sin Curepto,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.43287959257225
+Peso recalibrado sin Curepto,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.568243231586855
+Peso recalibrado sin Curepto,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.528550654549306
+Peso recalibrado sin Curepto,exclusión de comuna,7201,Cauquenes,7,6,-1,True,True,62.867554051885875
+Peso recalibrado sin Curepto,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.68449623875492
+Peso recalibrado sin Curepto,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.21412141046044
+Peso recalibrado sin Curepto,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.184207176936795
+Peso recalibrado sin Curepto,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.94923751659195
+Peso recalibrado sin Curepto,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.79544326852282
+Peso recalibrado sin Curepto,exclusión de comuna,7304,Molina,19,19,0,False,False,51.149976746858776
+Peso recalibrado sin Curepto,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.43770812021787
+Peso recalibrado sin Curepto,exclusión de comuna,7306,Romeral,6,7,1,True,True,62.676901068376
+Peso recalibrado sin Curepto,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.79275927749363
+Peso recalibrado sin Curepto,exclusión de comuna,7308,Teno,22,22,0,False,False,50.29890557622232
+Peso recalibrado sin Curepto,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.350201123088844
+Peso recalibrado sin Curepto,exclusión de comuna,7401,Linares,14,13,-1,True,True,55.678271911827196
+Peso recalibrado sin Curepto,exclusión de comuna,7402,Colbún,12,12,0,True,True,56.18440356713121
+Peso recalibrado sin Curepto,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.39115690435464
+Peso recalibrado sin Curepto,exclusión de comuna,7404,Parral,10,10,0,True,True,58.16697234949211
+Peso recalibrado sin Curepto,exclusión de comuna,7405,Retiro,15,15,0,False,False,55.12064472934586
+Peso recalibrado sin Curepto,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.604928156770086
+Peso recalibrado sin Curepto,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.874624391160815
+Peso recalibrado sin Curepto,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.03137285660072
+Peso recalibrado sin Empedrado,exclusión de comuna,7101,Talca,23,23,0,False,False,49.29238678452878
+Peso recalibrado sin Empedrado,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.208874814253015
+Peso recalibrado sin Empedrado,exclusión de comuna,7103,Curepto,2,2,0,False,False,76.4906142988048
+Peso recalibrado sin Empedrado,exclusión de comuna,7104,Empedrado,30,30,0,False,False,34.03792755875296
+Peso recalibrado sin Empedrado,exclusión de comuna,7105,Maule,21,22,1,False,False,50.231894008485
+Peso recalibrado sin Empedrado,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.694879451510694
+Peso recalibrado sin Empedrado,exclusión de comuna,7107,Pencahue,28,29,1,False,False,41.13846818833046
+Peso recalibrado sin Empedrado,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.87269389348842
+Peso recalibrado sin Empedrado,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.44631859085344
+Peso recalibrado sin Empedrado,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.18208660110469
+Peso recalibrado sin Empedrado,exclusión de comuna,7201,Cauquenes,7,6,-1,True,True,62.758577260921086
+Peso recalibrado sin Empedrado,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.54182102050466
+Peso recalibrado sin Empedrado,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.88119094623512
+Peso recalibrado sin Empedrado,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.20652692426803
+Peso recalibrado sin Empedrado,exclusión de comuna,7302,Hualañé,5,5,0,False,False,65.15082773574005
+Peso recalibrado sin Empedrado,exclusión de comuna,7303,Licantén,4,3,-1,False,False,66.17558412506537
+Peso recalibrado sin Empedrado,exclusión de comuna,7304,Molina,19,19,0,False,False,51.25465663203437
+Peso recalibrado sin Empedrado,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.57241692921134
+Peso recalibrado sin Empedrado,exclusión de comuna,7306,Romeral,6,7,1,True,True,62.63467768094629
+Peso recalibrado sin Empedrado,exclusión de comuna,7307,Sagrada Familia,29,28,-1,False,False,41.147259267793814
+Peso recalibrado sin Empedrado,exclusión de comuna,7308,Teno,22,21,-1,False,False,50.545872479289066
+Peso recalibrado sin Empedrado,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.93687479097356
+Peso recalibrado sin Empedrado,exclusión de comuna,7401,Linares,14,14,0,True,True,55.461270322762374
+Peso recalibrado sin Empedrado,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.89345773964953
+Peso recalibrado sin Empedrado,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.34115966434108
+Peso recalibrado sin Empedrado,exclusión de comuna,7404,Parral,10,10,0,True,True,57.946103662923484
+Peso recalibrado sin Empedrado,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.992394416298374
+Peso recalibrado sin Empedrado,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.36342982173641
+Peso recalibrado sin Empedrado,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.82791028429462
+Peso recalibrado sin Empedrado,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,50.94172219799737
+Peso recalibrado sin Maule,exclusión de comuna,7101,Talca,23,23,0,False,False,49.724172977351465
+Peso recalibrado sin Maule,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.15109376238891
+Peso recalibrado sin Maule,exclusión de comuna,7103,Curepto,2,2,0,False,False,76.16659606275977
+Peso recalibrado sin Maule,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.58400538407388
+Peso recalibrado sin Maule,exclusión de comuna,7105,Maule,21,20,-1,False,False,51.248749925516435
+Peso recalibrado sin Maule,exclusión de comuna,7106,Pelarco,13,14,1,False,False,55.387811693136555
+Peso recalibrado sin Maule,exclusión de comuna,7107,Pencahue,28,28,0,False,False,40.43346559519235
+Peso recalibrado sin Maule,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.12445539432299
+Peso recalibrado sin Maule,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.68526886134958
+Peso recalibrado sin Maule,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.125523362415485
+Peso recalibrado sin Maule,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.786519803455626
+Peso recalibrado sin Maule,exclusión de comuna,7202,Chanco,1,1,0,False,False,84.14460892083144
+Peso recalibrado sin Maule,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.42765597772865
+Peso recalibrado sin Maule,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.32928271650876
+Peso recalibrado sin Maule,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.66063481581591
+Peso recalibrado sin Maule,exclusión de comuna,7303,Licantén,4,3,-1,False,False,65.97326202764152
+Peso recalibrado sin Maule,exclusión de comuna,7304,Molina,19,19,0,False,False,51.43014555687166
+Peso recalibrado sin Maule,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.52312662483308
+Peso recalibrado sin Maule,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.830096762598814
+Peso recalibrado sin Maule,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.33468452112306
+Peso recalibrado sin Maule,exclusión de comuna,7308,Teno,22,22,0,False,False,50.179461351554096
+Peso recalibrado sin Maule,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,47.7338572186311
+Peso recalibrado sin Maule,exclusión de comuna,7401,Linares,14,13,-1,True,True,55.74570537609908
+Peso recalibrado sin Maule,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.89212807909699
+Peso recalibrado sin Maule,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.34857674369052
+Peso recalibrado sin Maule,exclusión de comuna,7404,Parral,10,10,0,True,True,57.87393847553392
+Peso recalibrado sin Maule,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.54205438696889
+Peso recalibrado sin Maule,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.51605837247077
+Peso recalibrado sin Maule,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.51341957437823
+Peso recalibrado sin Maule,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,50.831689410949956
+Peso recalibrado sin Pelarco,exclusión de comuna,7101,Talca,23,23,0,False,False,49.44505465161253
+Peso recalibrado sin Pelarco,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.88114854190177
+Peso recalibrado sin Pelarco,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.43401626980989
+Peso recalibrado sin Pelarco,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.914280974437155
+Peso recalibrado sin Pelarco,exclusión de comuna,7105,Maule,21,21,0,False,False,50.97198781893577
+Peso recalibrado sin Pelarco,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.554221361830216
+Peso recalibrado sin Pelarco,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.804872314472306
+Peso recalibrado sin Pelarco,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.24529794908391
+Peso recalibrado sin Pelarco,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.34217375185384
+Peso recalibrado sin Pelarco,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.74162096557853
+Peso recalibrado sin Pelarco,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.187073274710926
+Peso recalibrado sin Pelarco,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.99656345005597
+Peso recalibrado sin Pelarco,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.70178790337779
+Peso recalibrado sin Pelarco,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.118952307326595
+Peso recalibrado sin Pelarco,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.74302202772255
+Peso recalibrado sin Pelarco,exclusión de comuna,7303,Licantén,4,3,-1,False,False,65.79684845649062
+Peso recalibrado sin Pelarco,exclusión de comuna,7304,Molina,19,19,0,False,False,51.22632179143976
+Peso recalibrado sin Pelarco,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.095319224171384
+Peso recalibrado sin Pelarco,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.01444456474132
+Peso recalibrado sin Pelarco,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.661908851561456
+Peso recalibrado sin Pelarco,exclusión de comuna,7308,Teno,22,22,0,False,False,50.21474190472036
+Peso recalibrado sin Pelarco,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.478837000701304
+Peso recalibrado sin Pelarco,exclusión de comuna,7401,Linares,14,14,0,True,True,55.08643489494621
+Peso recalibrado sin Pelarco,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.42608618443511
+Peso recalibrado sin Pelarco,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.2844890095361
+Peso recalibrado sin Pelarco,exclusión de comuna,7404,Parral,10,10,0,True,True,57.60812739621025
+Peso recalibrado sin Pelarco,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.741799671468875
+Peso recalibrado sin Pelarco,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.66988220320939
+Peso recalibrado sin Pelarco,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.591748591082265
+Peso recalibrado sin Pelarco,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.0215065883595
+Peso recalibrado sin Pencahue,exclusión de comuna,7101,Talca,23,22,-1,False,False,48.570920171510686
+Peso recalibrado sin Pencahue,exclusión de comuna,7102,Constitución,25,27,2,False,False,43.254070622250026
+Peso recalibrado sin Pencahue,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.12174492034679
+Peso recalibrado sin Pencahue,exclusión de comuna,7104,Empedrado,30,30,0,False,False,30.312097350564297
+Peso recalibrado sin Pencahue,exclusión de comuna,7105,Maule,21,20,-1,False,False,49.09687510374201
+Peso recalibrado sin Pencahue,exclusión de comuna,7106,Pelarco,13,14,1,False,False,52.93675306469093
+Peso recalibrado sin Pencahue,exclusión de comuna,7107,Pencahue,28,26,-2,False,False,44.56038795179159
+Peso recalibrado sin Pencahue,exclusión de comuna,7108,Río Claro,27,28,1,False,False,40.72749424678121
+Peso recalibrado sin Pencahue,exclusión de comuna,7109,San Clemente,11,12,1,True,True,54.45259842390243
+Peso recalibrado sin Pencahue,exclusión de comuna,7110,San Rafael,16,16,0,False,False,51.82092350882062
+Peso recalibrado sin Pencahue,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,60.315265428620414
+Peso recalibrado sin Pencahue,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.40318935920581
+Peso recalibrado sin Pencahue,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,64.55473188340345
+Peso recalibrado sin Pencahue,exclusión de comuna,7301,Curicó,18,21,3,False,False,48.75968974064548
+Peso recalibrado sin Pencahue,exclusión de comuna,7302,Hualañé,5,5,0,False,False,62.39902840867908
+Peso recalibrado sin Pencahue,exclusión de comuna,7303,Licantén,4,4,0,False,False,63.89609055106821
+Peso recalibrado sin Pencahue,exclusión de comuna,7304,Molina,19,19,0,False,False,49.58372557006813
+Peso recalibrado sin Pencahue,exclusión de comuna,7305,Rauco,9,10,1,False,False,55.584705145309854
+Peso recalibrado sin Pencahue,exclusión de comuna,7306,Romeral,6,8,2,True,True,60.09294178941946
+Peso recalibrado sin Pencahue,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,36.790790773504895
+Peso recalibrado sin Pencahue,exclusión de comuna,7308,Teno,22,24,2,False,False,46.88874557774197
+Peso recalibrado sin Pencahue,exclusión de comuna,7309,Vichuquén,24,23,-1,False,False,47.44294188652453
+Peso recalibrado sin Pencahue,exclusión de comuna,7401,Linares,14,11,-3,True,True,54.616144384711
+Peso recalibrado sin Pencahue,exclusión de comuna,7402,Colbún,12,15,3,True,True,52.80717096999119
+Peso recalibrado sin Pencahue,exclusión de comuna,7403,Longaví,8,6,-2,True,True,61.326670727270255
+Peso recalibrado sin Pencahue,exclusión de comuna,7404,Parral,10,9,-1,True,True,55.71872321524887
+Peso recalibrado sin Pencahue,exclusión de comuna,7405,Retiro,15,13,-2,False,False,52.99463109815168
+Peso recalibrado sin Pencahue,exclusión de comuna,7406,San Javier,26,25,-1,False,False,45.95972068194945
+Peso recalibrado sin Pencahue,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,50.150159994975276
+Peso recalibrado sin Pencahue,exclusión de comuna,7408,Yerbas Buenas,20,18,-2,False,False,49.88403235713497
+Peso recalibrado sin Río Claro,exclusión de comuna,7101,Talca,23,23,0,False,False,49.522080216896676
+Peso recalibrado sin Río Claro,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.923876430569635
+Peso recalibrado sin Río Claro,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.56528051757516
+Peso recalibrado sin Río Claro,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.841119580331785
+Peso recalibrado sin Río Claro,exclusión de comuna,7105,Maule,21,20,-1,False,False,50.978766780879454
+Peso recalibrado sin Río Claro,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.57412562498568
+Peso recalibrado sin Río Claro,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.605725043830645
+Peso recalibrado sin Río Claro,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.29607345601595
+Peso recalibrado sin Río Claro,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.447876943039525
+Peso recalibrado sin Río Claro,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.62596686701209
+Peso recalibrado sin Río Claro,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.1818520632258
+Peso recalibrado sin Río Claro,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.13266339990358
+Peso recalibrado sin Río Claro,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.41111345541452
+Peso recalibrado sin Río Claro,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.271427287070395
+Peso recalibrado sin Río Claro,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.73461397626703
+Peso recalibrado sin Río Claro,exclusión de comuna,7303,Licantén,4,3,-1,False,False,65.96272402779002
+Peso recalibrado sin Río Claro,exclusión de comuna,7304,Molina,19,19,0,False,False,51.38727648723721
+Peso recalibrado sin Río Claro,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.20707858520478
+Peso recalibrado sin Río Claro,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.16073827862931
+Peso recalibrado sin Río Claro,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.663497057189495
+Peso recalibrado sin Río Claro,exclusión de comuna,7308,Teno,22,22,0,False,False,50.30333664486766
+Peso recalibrado sin Río Claro,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.37705867383436
+Peso recalibrado sin Río Claro,exclusión de comuna,7401,Linares,14,14,0,True,True,55.078510685005796
+Peso recalibrado sin Río Claro,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.34646610586757
+Peso recalibrado sin Río Claro,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.28959244993949
+Peso recalibrado sin Río Claro,exclusión de comuna,7404,Parral,10,10,0,True,True,57.52092036555549
+Peso recalibrado sin Río Claro,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.56990565053148
+Peso recalibrado sin Río Claro,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.60267335445971
+Peso recalibrado sin Río Claro,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.52826197877781
+Peso recalibrado sin Río Claro,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,50.97651513870436
+Peso recalibrado sin San Clemente,exclusión de comuna,7101,Talca,23,23,0,False,False,49.50383721504562
+Peso recalibrado sin San Clemente,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.86504889760746
+Peso recalibrado sin San Clemente,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.20091837703735
+Peso recalibrado sin San Clemente,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.835878838907526
+Peso recalibrado sin San Clemente,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.26484063371112
+Peso recalibrado sin San Clemente,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.49748275429929
+Peso recalibrado sin San Clemente,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.802761435618066
+Peso recalibrado sin San Clemente,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.048909419107176
+Peso recalibrado sin San Clemente,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.34774228124447
+Peso recalibrado sin San Clemente,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.87786641725166
+Peso recalibrado sin San Clemente,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.188047254458354
+Peso recalibrado sin San Clemente,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.00197425127006
+Peso recalibrado sin San Clemente,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.82773461492192
+Peso recalibrado sin San Clemente,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.07014175102311
+Peso recalibrado sin San Clemente,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.64701211916255
+Peso recalibrado sin San Clemente,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.6274413283647
+Peso recalibrado sin San Clemente,exclusión de comuna,7304,Molina,19,20,1,False,False,51.162982346693894
+Peso recalibrado sin San Clemente,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.00390522916118
+Peso recalibrado sin San Clemente,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.00911572693438
+Peso recalibrado sin San Clemente,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.50228618244967
+Peso recalibrado sin San Clemente,exclusión de comuna,7308,Teno,22,22,0,False,False,50.09019228658205
+Peso recalibrado sin San Clemente,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.274045516499896
+Peso recalibrado sin San Clemente,exclusión de comuna,7401,Linares,14,14,0,True,True,55.13967770774678
+Peso recalibrado sin San Clemente,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.49404021423021
+Peso recalibrado sin San Clemente,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.29186073803798
+Peso recalibrado sin San Clemente,exclusión de comuna,7404,Parral,10,10,0,True,True,57.66398069196901
+Peso recalibrado sin San Clemente,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.78134319617294
+Peso recalibrado sin San Clemente,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.77019805345878
+Peso recalibrado sin San Clemente,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.58899738280654
+Peso recalibrado sin San Clemente,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.051752792955405
+Peso recalibrado sin San Rafael,exclusión de comuna,7101,Talca,23,23,0,False,False,49.22730758425197
+Peso recalibrado sin San Rafael,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.93657724316478
+Peso recalibrado sin San Rafael,exclusión de comuna,7103,Curepto,2,2,0,False,False,76.85153290976915
+Peso recalibrado sin San Rafael,exclusión de comuna,7104,Empedrado,30,30,0,False,False,34.06887724127941
+Peso recalibrado sin San Rafael,exclusión de comuna,7105,Maule,21,22,1,False,False,49.88905239959497
+Peso recalibrado sin San Rafael,exclusión de comuna,7106,Pelarco,13,14,1,False,False,55.42526886835806
+Peso recalibrado sin San Rafael,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.029749367866955
+Peso recalibrado sin San Rafael,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.63617471116704
+Peso recalibrado sin San Rafael,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.23850304565412
+Peso recalibrado sin San Rafael,exclusión de comuna,7110,San Rafael,16,16,0,False,False,52.71201702853325
+Peso recalibrado sin San Rafael,exclusión de comuna,7201,Cauquenes,7,6,-1,True,True,62.75991035924
+Peso recalibrado sin San Rafael,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.80678475342445
+Peso recalibrado sin San Rafael,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.64143276164427
+Peso recalibrado sin San Rafael,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.9452115672918
+Peso recalibrado sin San Rafael,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.97316114613989
+Peso recalibrado sin San Rafael,exclusión de comuna,7303,Licantén,4,3,-1,False,False,66.14508794823243
+Peso recalibrado sin San Rafael,exclusión de comuna,7304,Molina,19,19,0,False,False,51.17202378443248
+Peso recalibrado sin San Rafael,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.50729326512056
+Peso recalibrado sin San Rafael,exclusión de comuna,7306,Romeral,6,7,1,True,True,62.259255480294826
+Peso recalibrado sin San Rafael,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.79169928458637
+Peso recalibrado sin San Rafael,exclusión de comuna,7308,Teno,22,21,-1,False,False,50.28763001742123
+Peso recalibrado sin San Rafael,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.79256467211343
+Peso recalibrado sin San Rafael,exclusión de comuna,7401,Linares,14,13,-1,True,True,55.57805289067536
+Peso recalibrado sin San Rafael,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.739993462217114
+Peso recalibrado sin San Rafael,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.25877896476341
+Peso recalibrado sin San Rafael,exclusión de comuna,7404,Parral,10,10,0,True,True,57.814301582375016
+Peso recalibrado sin San Rafael,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.76144879931437
+Peso recalibrado sin San Rafael,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.276261547399116
+Peso recalibrado sin San Rafael,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.57699178399907
+Peso recalibrado sin San Rafael,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,50.75437981204582
+Peso recalibrado sin Cauquenes,exclusión de comuna,7101,Talca,23,23,0,False,False,49.42721352742635
+Peso recalibrado sin Cauquenes,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.90184820479535
+Peso recalibrado sin Cauquenes,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.67778489891181
+Peso recalibrado sin Cauquenes,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.083364576955994
+Peso recalibrado sin Cauquenes,exclusión de comuna,7105,Maule,21,21,0,False,False,50.80986493928487
+Peso recalibrado sin Cauquenes,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.54002843982635
+Peso recalibrado sin Cauquenes,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.64290796380623
+Peso recalibrado sin Cauquenes,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.317435727243755
+Peso recalibrado sin Cauquenes,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.34919329223741
+Peso recalibrado sin Cauquenes,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.56280646216358
+Peso recalibrado sin Cauquenes,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.27801172911492
+Peso recalibrado sin Cauquenes,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.1497325903319
+Peso recalibrado sin Cauquenes,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.64093752215852
+Peso recalibrado sin Cauquenes,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.1235617310269
+Peso recalibrado sin Cauquenes,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.77890575261888
+Peso recalibrado sin Cauquenes,exclusión de comuna,7303,Licantén,4,3,-1,False,False,65.882360884244
+Peso recalibrado sin Cauquenes,exclusión de comuna,7304,Molina,19,19,0,False,False,51.249024159919884
+Peso recalibrado sin Cauquenes,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.182458094422294
+Peso recalibrado sin Cauquenes,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.92691552374235
+Peso recalibrado sin Cauquenes,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.684855868491645
+Peso recalibrado sin Cauquenes,exclusión de comuna,7308,Teno,22,22,0,False,False,50.24492729640806
+Peso recalibrado sin Cauquenes,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.50729234537197
+Peso recalibrado sin Cauquenes,exclusión de comuna,7401,Linares,14,14,0,True,True,55.163229718086455
+Peso recalibrado sin Cauquenes,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.464322622237525
+Peso recalibrado sin Cauquenes,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.28263787684836
+Peso recalibrado sin Cauquenes,exclusión de comuna,7404,Parral,10,10,0,True,True,57.62705082943951
+Peso recalibrado sin Cauquenes,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.71524929917442
+Peso recalibrado sin Cauquenes,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.596680496375484
+Peso recalibrado sin Cauquenes,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.58035231600743
+Peso recalibrado sin Cauquenes,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,50.972981481820874
+Peso recalibrado sin Chanco,exclusión de comuna,7101,Talca,23,23,0,False,False,49.453971114162925
+Peso recalibrado sin Chanco,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.34047590404575
+Peso recalibrado sin Chanco,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.42295784997076
+Peso recalibrado sin Chanco,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.32665271353161
+Peso recalibrado sin Chanco,exclusión de comuna,7105,Maule,21,21,0,False,False,51.069180298608046
+Peso recalibrado sin Chanco,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.943475254516734
+Peso recalibrado sin Chanco,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.69038622294279
+Peso recalibrado sin Chanco,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.79749704778154
+Peso recalibrado sin Chanco,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.629653423500606
+Peso recalibrado sin Chanco,exclusión de comuna,7110,San Rafael,16,16,0,False,False,54.08938329415031
+Peso recalibrado sin Chanco,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.40789121196032
+Peso recalibrado sin Chanco,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.87643478172839
+Peso recalibrado sin Chanco,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.06705667079991
+Peso recalibrado sin Chanco,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.4687714189376
+Peso recalibrado sin Chanco,exclusión de comuna,7302,Hualañé,5,5,0,False,False,65.13000052685636
+Peso recalibrado sin Chanco,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.99093246952027
+Peso recalibrado sin Chanco,exclusión de comuna,7304,Molina,19,19,0,False,False,51.33603951974215
+Peso recalibrado sin Chanco,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.364243638451676
+Peso recalibrado sin Chanco,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.317292921425455
+Peso recalibrado sin Chanco,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,41.30294733654416
+Peso recalibrado sin Chanco,exclusión de comuna,7308,Teno,22,22,0,False,False,50.66787492595905
+Peso recalibrado sin Chanco,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.86244672747712
+Peso recalibrado sin Chanco,exclusión de comuna,7401,Linares,14,15,1,True,True,55.08399082897387
+Peso recalibrado sin Chanco,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.79219593627902
+Peso recalibrado sin Chanco,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.405999672336165
+Peso recalibrado sin Chanco,exclusión de comuna,7404,Parral,10,10,0,True,True,57.89928143513547
+Peso recalibrado sin Chanco,exclusión de comuna,7405,Retiro,15,14,-1,False,False,55.12686406480783
+Peso recalibrado sin Chanco,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.649689564133546
+Peso recalibrado sin Chanco,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.994056686154586
+Peso recalibrado sin Chanco,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.21846896364619
+Peso recalibrado sin Pelluhue,exclusión de comuna,7101,Talca,23,23,0,False,False,49.379387592669126
+Peso recalibrado sin Pelluhue,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.47346991799198
+Peso recalibrado sin Pelluhue,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.0355029313458
+Peso recalibrado sin Pelluhue,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.77141343011632
+Peso recalibrado sin Pelluhue,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.428265811731016
+Peso recalibrado sin Pelluhue,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.966656651800406
+Peso recalibrado sin Pelluhue,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.83292946345286
+Peso recalibrado sin Pelluhue,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.69195346872837
+Peso recalibrado sin Pelluhue,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.56533819422878
+Peso recalibrado sin Pelluhue,exclusión de comuna,7110,San Rafael,16,16,0,False,False,54.51699627894679
+Peso recalibrado sin Pelluhue,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.654527319856705
+Peso recalibrado sin Pelluhue,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.74725434006864
+Peso recalibrado sin Pelluhue,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,67.02008942688569
+Peso recalibrado sin Pelluhue,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.2300127524572
+Peso recalibrado sin Pelluhue,exclusión de comuna,7302,Hualañé,5,5,0,False,False,65.2078233019696
+Peso recalibrado sin Pelluhue,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.53221830834605
+Peso recalibrado sin Pelluhue,exclusión de comuna,7304,Molina,19,21,2,False,False,50.95868967520543
+Peso recalibrado sin Pelluhue,exclusión de comuna,7305,Rauco,9,10,1,False,False,58.206316915085466
+Peso recalibrado sin Pelluhue,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.02342433481039
+Peso recalibrado sin Pelluhue,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,41.347454305770164
+Peso recalibrado sin Pelluhue,exclusión de comuna,7308,Teno,22,22,0,False,False,50.50969882768626
+Peso recalibrado sin Pelluhue,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.92409754709019
+Peso recalibrado sin Pelluhue,exclusión de comuna,7401,Linares,14,15,1,True,True,55.305033765201685
+Peso recalibrado sin Pelluhue,exclusión de comuna,7402,Colbún,12,12,0,True,True,56.32229727923317
+Peso recalibrado sin Pelluhue,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.46614407835433
+Peso recalibrado sin Pelluhue,exclusión de comuna,7404,Parral,10,9,-1,True,True,58.35949527723232
+Peso recalibrado sin Pelluhue,exclusión de comuna,7405,Retiro,15,14,-1,False,False,55.72114779636609
+Peso recalibrado sin Pelluhue,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.870644879316664
+Peso recalibrado sin Pelluhue,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,53.30680945622591
+Peso recalibrado sin Pelluhue,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.401452374402254
+Peso recalibrado sin Curicó,exclusión de comuna,7101,Talca,23,23,0,False,False,49.51610865958063
+Peso recalibrado sin Curicó,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.947271657532035
+Peso recalibrado sin Curicó,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.06011333224
+Peso recalibrado sin Curicó,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.74336418740324
+Peso recalibrado sin Curicó,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.333478798453854
+Peso recalibrado sin Curicó,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.61933571839085
+Peso recalibrado sin Curicó,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.91995253595288
+Peso recalibrado sin Curicó,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.17589743580871
+Peso recalibrado sin Curicó,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.41664225710158
+Peso recalibrado sin Curicó,exclusión de comuna,7110,San Rafael,16,16,0,False,False,54.05827157601128
+Peso recalibrado sin Curicó,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.125919617266156
+Peso recalibrado sin Curicó,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.8336788116593
+Peso recalibrado sin Curicó,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.84282558463357
+Peso recalibrado sin Curicó,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.189549453931804
+Peso recalibrado sin Curicó,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.72339678916998
+Peso recalibrado sin Curicó,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.68393743592817
+Peso recalibrado sin Curicó,exclusión de comuna,7304,Molina,19,20,1,False,False,51.22425315150721
+Peso recalibrado sin Curicó,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.02463818781875
+Peso recalibrado sin Curicó,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.20237977220405
+Peso recalibrado sin Curicó,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.67396915118536
+Peso recalibrado sin Curicó,exclusión de comuna,7308,Teno,22,22,0,False,False,50.22101846071278
+Peso recalibrado sin Curicó,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.38725739673521
+Peso recalibrado sin Curicó,exclusión de comuna,7401,Linares,14,14,0,True,True,55.025775083461745
+Peso recalibrado sin Curicó,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.47177324943684
+Peso recalibrado sin Curicó,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.31513052683676
+Peso recalibrado sin Curicó,exclusión de comuna,7404,Parral,10,10,0,True,True,57.65302099693179
+Peso recalibrado sin Curicó,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.82830715969617
+Peso recalibrado sin Curicó,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.78762075701825
+Peso recalibrado sin Curicó,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.66629517769365
+Peso recalibrado sin Curicó,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.120499329014834
+Peso recalibrado sin Hualañé,exclusión de comuna,7101,Talca,23,23,0,False,False,49.444067823722
+Peso recalibrado sin Hualañé,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.938367411815555
+Peso recalibrado sin Hualañé,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.46532069014599
+Peso recalibrado sin Hualañé,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.16506336017868
+Peso recalibrado sin Hualañé,exclusión de comuna,7105,Maule,21,20,-1,False,False,51.06039246208741
+Peso recalibrado sin Hualañé,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.52174988176593
+Peso recalibrado sin Hualañé,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.65923095487215
+Peso recalibrado sin Hualañé,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.19648864545511
+Peso recalibrado sin Hualañé,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.34656525430619
+Peso recalibrado sin Hualañé,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.74128230748885
+Peso recalibrado sin Hualañé,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.349605085825225
+Peso recalibrado sin Hualañé,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.13090654039341
+Peso recalibrado sin Hualañé,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.94534173708843
+Peso recalibrado sin Hualañé,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.04916732601652
+Peso recalibrado sin Hualañé,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.7534964693867
+Peso recalibrado sin Hualañé,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.68562361730014
+Peso recalibrado sin Hualañé,exclusión de comuna,7304,Molina,19,19,0,False,False,51.12781143583452
+Peso recalibrado sin Hualañé,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.105180742962226
+Peso recalibrado sin Hualañé,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.85742518892387
+Peso recalibrado sin Hualañé,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.61994187006424
+Peso recalibrado sin Hualañé,exclusión de comuna,7308,Teno,22,22,0,False,False,50.14878711146846
+Peso recalibrado sin Hualañé,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.41201713566546
+Peso recalibrado sin Hualañé,exclusión de comuna,7401,Linares,14,14,0,True,True,55.25260886501599
+Peso recalibrado sin Hualañé,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.642668009660625
+Peso recalibrado sin Hualañé,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.304564791285244
+Peso recalibrado sin Hualañé,exclusión de comuna,7404,Parral,10,10,0,True,True,57.77812102644854
+Peso recalibrado sin Hualañé,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.88713168828487
+Peso recalibrado sin Hualañé,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.702439822637096
+Peso recalibrado sin Hualañé,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.66273841521663
+Peso recalibrado sin Hualañé,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.03602945874946
+Peso recalibrado sin Licantén,exclusión de comuna,7101,Talca,23,23,0,False,False,49.38873618788633
+Peso recalibrado sin Licantén,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.05474912381942
+Peso recalibrado sin Licantén,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.30215125874834
+Peso recalibrado sin Licantén,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.45169595994326
+Peso recalibrado sin Licantén,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.19144266741007
+Peso recalibrado sin Licantén,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.587258434389604
+Peso recalibrado sin Licantén,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.74055162236908
+Peso recalibrado sin Licantén,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.240617253177554
+Peso recalibrado sin Licantén,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.33540609392481
+Peso recalibrado sin Licantén,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.97944713172212
+Peso recalibrado sin Licantén,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.4950306796157
+Peso recalibrado sin Licantén,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.03546129960382
+Peso recalibrado sin Licantén,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.46259727141833
+Peso recalibrado sin Licantén,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.96532921047379
+Peso recalibrado sin Licantén,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.85565375238811
+Peso recalibrado sin Licantén,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.49714592037488
+Peso recalibrado sin Licantén,exclusión de comuna,7304,Molina,19,21,2,False,False,50.950002112610335
+Peso recalibrado sin Licantén,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.06330011245733
+Peso recalibrado sin Licantén,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.7345990814875
+Peso recalibrado sin Licantén,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.746738811631104
+Peso recalibrado sin Licantén,exclusión de comuna,7308,Teno,22,22,0,False,False,50.13796371039167
+Peso recalibrado sin Licantén,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.537696522440704
+Peso recalibrado sin Licantén,exclusión de comuna,7401,Linares,14,14,0,True,True,55.34990915433109
+Peso recalibrado sin Licantén,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.93952865349851
+Peso recalibrado sin Licantén,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.346080444378096
+Peso recalibrado sin Licantén,exclusión de comuna,7404,Parral,10,10,0,True,True,58.03557964230968
+Peso recalibrado sin Licantén,exclusión de comuna,7405,Retiro,15,15,0,False,False,55.234332548540756
+Peso recalibrado sin Licantén,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.797066300258294
+Peso recalibrado sin Licantén,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.870152569041245
+Peso recalibrado sin Licantén,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.14813519106347
+Peso recalibrado sin Molina,exclusión de comuna,7101,Talca,23,23,0,False,False,49.368909408230905
+Peso recalibrado sin Molina,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.12832179290162
+Peso recalibrado sin Molina,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.02300623988334
+Peso recalibrado sin Molina,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.54470938311753
+Peso recalibrado sin Molina,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.409808254052805
+Peso recalibrado sin Molina,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.641009183172386
+Peso recalibrado sin Molina,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.88740128651824
+Peso recalibrado sin Molina,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.21683561925239
+Peso recalibrado sin Molina,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.33028994908626
+Peso recalibrado sin Molina,exclusión de comuna,7110,San Rafael,16,16,0,False,False,54.26673793355538
+Peso recalibrado sin Molina,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.54409955610166
+Peso recalibrado sin Molina,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.87987268731513
+Peso recalibrado sin Molina,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.86749999085578
+Peso recalibrado sin Molina,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.90785703229794
+Peso recalibrado sin Molina,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.90017930084237
+Peso recalibrado sin Molina,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.30508006860798
+Peso recalibrado sin Molina,exclusión de comuna,7304,Molina,19,21,2,False,False,50.8122687021115
+Peso recalibrado sin Molina,exclusión de comuna,7305,Rauco,9,10,1,False,False,57.97919349164146
+Peso recalibrado sin Molina,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.70887763201904
+Peso recalibrado sin Molina,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.813289179108324
+Peso recalibrado sin Molina,exclusión de comuna,7308,Teno,22,22,0,False,False,50.108016301403424
+Peso recalibrado sin Molina,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.58987005163437
+Peso recalibrado sin Molina,exclusión de comuna,7401,Linares,14,15,1,True,True,55.37635730330566
+Peso recalibrado sin Molina,exclusión de comuna,7402,Colbún,12,12,0,True,True,56.13177976501385
+Peso recalibrado sin Molina,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.378367351570276
+Peso recalibrado sin Molina,exclusión de comuna,7404,Parral,10,9,-1,True,True,58.20975793217072
+Peso recalibrado sin Molina,exclusión de comuna,7405,Retiro,15,14,-1,False,False,55.49545677905878
+Peso recalibrado sin Molina,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.91452746017044
+Peso recalibrado sin Molina,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,53.024025076010254
+Peso recalibrado sin Molina,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.259307608264095
+Peso recalibrado sin Rauco,exclusión de comuna,7101,Talca,23,23,0,False,False,49.37623715367271
+Peso recalibrado sin Rauco,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.816762584613656
+Peso recalibrado sin Rauco,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.52652491232955
+Peso recalibrado sin Rauco,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.1540408563197
+Peso recalibrado sin Rauco,exclusión de comuna,7105,Maule,21,21,0,False,False,50.89169951518454
+Peso recalibrado sin Rauco,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.442378156264034
+Peso recalibrado sin Rauco,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.771374489709565
+Peso recalibrado sin Rauco,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.13161000985569
+Peso recalibrado sin Rauco,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.22355417484272
+Peso recalibrado sin Rauco,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.64037088296274
+Peso recalibrado sin Rauco,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.30818293955793
+Peso recalibrado sin Rauco,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.1038331746305
+Peso recalibrado sin Rauco,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.94391691159224
+Peso recalibrado sin Rauco,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.911139234514266
+Peso recalibrado sin Rauco,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.71068295572177
+Peso recalibrado sin Rauco,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.6378243170057
+Peso recalibrado sin Rauco,exclusión de comuna,7304,Molina,19,19,0,False,False,51.050626570753494
+Peso recalibrado sin Rauco,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.033209785516455
+Peso recalibrado sin Rauco,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.705913821823344
+Peso recalibrado sin Rauco,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.53793982216161
+Peso recalibrado sin Rauco,exclusión de comuna,7308,Teno,22,22,0,False,False,50.05340331966872
+Peso recalibrado sin Rauco,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.463026938397185
+Peso recalibrado sin Rauco,exclusión de comuna,7401,Linares,14,14,0,True,True,55.24165982531263
+Peso recalibrado sin Rauco,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.56995785262712
+Peso recalibrado sin Rauco,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.269768441235
+Peso recalibrado sin Rauco,exclusión de comuna,7404,Parral,10,10,0,True,True,57.730367850880285
+Peso recalibrado sin Rauco,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.86211201422348
+Peso recalibrado sin Rauco,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.690489505313344
+Peso recalibrado sin Rauco,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.59902493703974
+Peso recalibrado sin Rauco,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,50.99398725203898
+Peso recalibrado sin Romeral,exclusión de comuna,7101,Talca,23,23,0,False,False,49.602331443117826
+Peso recalibrado sin Romeral,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.32429849459774
+Peso recalibrado sin Romeral,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.42980760157118
+Peso recalibrado sin Romeral,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.99860663056253
+Peso recalibrado sin Romeral,exclusión de comuna,7105,Maule,21,20,-1,False,False,51.22296407910825
+Peso recalibrado sin Romeral,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.92321566023316
+Peso recalibrado sin Romeral,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.500416632880224
+Peso recalibrado sin Romeral,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.722243479784936
+Peso recalibrado sin Romeral,exclusión de comuna,7109,San Clemente,11,10,-1,True,True,57.75884844042357
+Peso recalibrado sin Romeral,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.99639983873959
+Peso recalibrado sin Romeral,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.29335277057734
+Peso recalibrado sin Romeral,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.00329852935451
+Peso recalibrado sin Romeral,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.58190202969746
+Peso recalibrado sin Romeral,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.663847902294556
+Peso recalibrado sin Romeral,exclusión de comuna,7302,Hualañé,5,5,0,False,False,65.01882780165542
+Peso recalibrado sin Romeral,exclusión de comuna,7303,Licantén,4,3,-1,False,False,66.15644807789454
+Peso recalibrado sin Romeral,exclusión de comuna,7304,Molina,19,19,0,False,False,51.5663401002783
+Peso recalibrado sin Romeral,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.43346817310929
+Peso recalibrado sin Romeral,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.58642728718942
+Peso recalibrado sin Romeral,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,41.173810007319574
+Peso recalibrado sin Romeral,exclusión de comuna,7308,Teno,22,22,0,False,False,50.711799396687056
+Peso recalibrado sin Romeral,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.58964755538113
+Peso recalibrado sin Romeral,exclusión de comuna,7401,Linares,14,14,0,True,True,55.01535542315693
+Peso recalibrado sin Romeral,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.57839840908137
+Peso recalibrado sin Romeral,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.39821877808804
+Peso recalibrado sin Romeral,exclusión de comuna,7404,Parral,10,11,1,True,True,57.69827589561444
+Peso recalibrado sin Romeral,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.80321958006048
+Peso recalibrado sin Romeral,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.60735872110229
+Peso recalibrado sin Romeral,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.83432935629757
+Peso recalibrado sin Romeral,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.15396429238147
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7101,Talca,23,23,0,False,False,49.50515497745037
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.77667187371978
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.16024518171302
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.51305313506666
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7105,Maule,21,20,-1,False,False,51.156503375188876
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.52081594461889
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.98531447075102
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.08398987350731
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.33070291561296
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.86621397120287
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,61.98115902680044
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.84275974660886
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.51845375210051
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.14028504309148
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.61772190167375
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7303,Licantén,4,3,-1,False,False,65.75291662171105
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7304,Molina,19,19,0,False,False,51.277542691406005
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7305,Rauco,9,9,0,False,False,57.97982967865009
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.187961623710464
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.526016505887014
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7308,Teno,22,22,0,False,False,50.15084408703713
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.33809926821578
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7401,Linares,14,14,0,True,True,54.937867541623916
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.216415213092866
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.26260871570139
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7404,Parral,10,10,0,True,True,57.44601327425406
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.589708606280986
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.73262578889107
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.48653132530405
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.026637880661085
+Peso recalibrado sin Teno,exclusión de comuna,7101,Talca,23,23,0,False,False,49.48898185006001
+Peso recalibrado sin Teno,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.90719295527372
+Peso recalibrado sin Teno,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.273309558568
+Peso recalibrado sin Teno,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.7358200639338
+Peso recalibrado sin Teno,exclusión de comuna,7105,Maule,21,20,-1,False,False,51.10094262724505
+Peso recalibrado sin Teno,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.61132396430346
+Peso recalibrado sin Teno,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.88322459249766
+Peso recalibrado sin Teno,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.25852161596372
+Peso recalibrado sin Teno,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.39801742309242
+Peso recalibrado sin Teno,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.876364129646625
+Peso recalibrado sin Teno,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.09849722607473
+Peso recalibrado sin Teno,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.88508345235628
+Peso recalibrado sin Teno,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.63179706935672
+Peso recalibrado sin Teno,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.21252664885418
+Peso recalibrado sin Teno,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.74024210300703
+Peso recalibrado sin Teno,exclusión de comuna,7303,Licantén,4,3,-1,False,False,65.82287644211138
+Peso recalibrado sin Teno,exclusión de comuna,7304,Molina,19,19,0,False,False,51.293371888237694
+Peso recalibrado sin Teno,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.08440073490753
+Peso recalibrado sin Teno,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.19411907209781
+Peso recalibrado sin Teno,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.70401498935898
+Peso recalibrado sin Teno,exclusión de comuna,7308,Teno,22,22,0,False,False,50.27154253841949
+Peso recalibrado sin Teno,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.46175643259549
+Peso recalibrado sin Teno,exclusión de comuna,7401,Linares,14,14,0,True,True,54.989499103511875
+Peso recalibrado sin Teno,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.35617290615973
+Peso recalibrado sin Teno,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.2942897846777
+Peso recalibrado sin Teno,exclusión de comuna,7404,Parral,10,10,0,True,True,57.553711435618574
+Peso recalibrado sin Teno,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.70631172507659
+Peso recalibrado sin Teno,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.69841101758695
+Peso recalibrado sin Teno,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.598303886795826
+Peso recalibrado sin Teno,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.0589117150811
+Peso recalibrado sin Vichuquén,exclusión de comuna,7101,Talca,23,23,0,False,False,49.705112221553605
+Peso recalibrado sin Vichuquén,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.92344594082859
+Peso recalibrado sin Vichuquén,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.06089376611013
+Peso recalibrado sin Vichuquén,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.78150694496518
+Peso recalibrado sin Vichuquén,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.78604868011594
+Peso recalibrado sin Vichuquén,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.3946846920835
+Peso recalibrado sin Vichuquén,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.40189424168649
+Peso recalibrado sin Vichuquén,exclusión de comuna,7108,Río Claro,27,27,0,False,False,43.756591615013356
+Peso recalibrado sin Vichuquén,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.49935464891182
+Peso recalibrado sin Vichuquén,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.899144836294646
+Peso recalibrado sin Vichuquén,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.29608517326251
+Peso recalibrado sin Vichuquén,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.3190834561897
+Peso recalibrado sin Vichuquén,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.76494323108805
+Peso recalibrado sin Vichuquén,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.14642347135721
+Peso recalibrado sin Vichuquén,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.47604397933105
+Peso recalibrado sin Vichuquén,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.51481236593396
+Peso recalibrado sin Vichuquén,exclusión de comuna,7304,Molina,19,20,1,False,False,51.21958491625983
+Peso recalibrado sin Vichuquén,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.021178444828166
+Peso recalibrado sin Vichuquén,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.07792485574524
+Peso recalibrado sin Vichuquén,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.19504909945671
+Peso recalibrado sin Vichuquén,exclusión de comuna,7308,Teno,22,22,0,False,False,49.95489674168361
+Peso recalibrado sin Vichuquén,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,47.74068120185609
+Peso recalibrado sin Vichuquén,exclusión de comuna,7401,Linares,14,14,0,True,True,55.338016702791194
+Peso recalibrado sin Vichuquén,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.63009526964086
+Peso recalibrado sin Vichuquén,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.31985633948928
+Peso recalibrado sin Vichuquén,exclusión de comuna,7404,Parral,10,10,0,True,True,57.73830692343642
+Peso recalibrado sin Vichuquén,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.683080464752386
+Peso recalibrado sin Vichuquén,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.85162783616841
+Peso recalibrado sin Vichuquén,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.526157019972
+Peso recalibrado sin Vichuquén,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.033365997003784
+Peso recalibrado sin Linares,exclusión de comuna,7101,Talca,23,23,0,False,False,49.54306736145264
+Peso recalibrado sin Linares,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.160214900728114
+Peso recalibrado sin Linares,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.33692635669917
+Peso recalibrado sin Linares,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.85637539086307
+Peso recalibrado sin Linares,exclusión de comuna,7105,Maule,21,20,-1,False,False,51.147449080951304
+Peso recalibrado sin Linares,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.82900721950759
+Peso recalibrado sin Linares,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.726837508795064
+Peso recalibrado sin Linares,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.57862577781453
+Peso recalibrado sin Linares,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.61134339058997
+Peso recalibrado sin Linares,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.988147332266706
+Peso recalibrado sin Linares,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.18018119196805
+Peso recalibrado sin Linares,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.88335060007444
+Peso recalibrado sin Linares,exclusión de comuna,7203,Pelluhue,3,4,1,False,False,65.60017323693287
+Peso recalibrado sin Linares,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.498855103615085
+Peso recalibrado sin Linares,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.93043829177401
+Peso recalibrado sin Linares,exclusión de comuna,7303,Licantén,4,3,-1,False,False,66.04121366577556
+Peso recalibrado sin Linares,exclusión de comuna,7304,Molina,19,19,0,False,False,51.46568633232063
+Peso recalibrado sin Linares,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.28827083522889
+Peso recalibrado sin Linares,exclusión de comuna,7306,Romeral,6,6,0,True,True,63.469198306646646
+Peso recalibrado sin Linares,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,41.03932032245989
+Peso recalibrado sin Linares,exclusión de comuna,7308,Teno,22,22,0,False,False,50.56892804637508
+Peso recalibrado sin Linares,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.60330085628314
+Peso recalibrado sin Linares,exclusión de comuna,7401,Linares,14,14,0,True,True,54.95495027328069
+Peso recalibrado sin Linares,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.458953960630375
+Peso recalibrado sin Linares,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.35681475015697
+Peso recalibrado sin Linares,exclusión de comuna,7404,Parral,10,10,0,True,True,57.621108021953
+Peso recalibrado sin Linares,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.77375396137025
+Peso recalibrado sin Linares,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.6432438614843
+Peso recalibrado sin Linares,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.753984114678836
+Peso recalibrado sin Linares,exclusión de comuna,7408,Yerbas Buenas,20,21,1,False,False,51.13100708566808
+Peso recalibrado sin Colbún,exclusión de comuna,7101,Talca,23,23,0,False,False,49.40325724527111
+Peso recalibrado sin Colbún,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.91789563071276
+Peso recalibrado sin Colbún,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.088929495217
+Peso recalibrado sin Colbún,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.134051645737955
+Peso recalibrado sin Colbún,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.278847690862
+Peso recalibrado sin Colbún,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.52461397646146
+Peso recalibrado sin Colbún,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.94855611749245
+Peso recalibrado sin Colbún,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.074558206295265
+Peso recalibrado sin Colbún,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.26614043215074
+Peso recalibrado sin Colbún,exclusión de comuna,7110,San Rafael,16,16,0,False,False,54.05346161453429
+Peso recalibrado sin Colbún,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.315768495191215
+Peso recalibrado sin Colbún,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.88942531783111
+Peso recalibrado sin Colbún,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.35018789810171
+Peso recalibrado sin Colbún,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.909363522291244
+Peso recalibrado sin Colbún,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.73649927199932
+Peso recalibrado sin Colbún,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.42049062992803
+Peso recalibrado sin Colbún,exclusión de comuna,7304,Molina,19,21,2,False,False,50.94102316248221
+Peso recalibrado sin Colbún,exclusión de comuna,7305,Rauco,9,9,0,False,False,57.928336756586184
+Peso recalibrado sin Colbún,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.79580145430449
+Peso recalibrado sin Colbún,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.60003923239856
+Peso recalibrado sin Colbún,exclusión de comuna,7308,Teno,22,22,0,False,False,50.0354566531378
+Peso recalibrado sin Colbún,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.449759011280754
+Peso recalibrado sin Colbún,exclusión de comuna,7401,Linares,14,14,0,True,True,55.23054109021876
+Peso recalibrado sin Colbún,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.75436199099539
+Peso recalibrado sin Colbún,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.31439905918847
+Peso recalibrado sin Colbún,exclusión de comuna,7404,Parral,10,10,0,True,True,57.89850621622316
+Peso recalibrado sin Colbún,exclusión de comuna,7405,Retiro,15,15,0,False,False,55.12222830716029
+Peso recalibrado sin Colbún,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.8521282406831
+Peso recalibrado sin Colbún,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.76720329597765
+Peso recalibrado sin Colbún,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.14067837295868
+Peso recalibrado sin Longaví,exclusión de comuna,7101,Talca,23,23,0,False,False,49.32271436079149
+Peso recalibrado sin Longaví,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.57428894627039
+Peso recalibrado sin Longaví,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.40604562379988
+Peso recalibrado sin Longaví,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.92844323713688
+Peso recalibrado sin Longaví,exclusión de comuna,7105,Maule,21,21,0,False,False,50.83388065900645
+Peso recalibrado sin Longaví,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.27857922950354
+Peso recalibrado sin Longaví,exclusión de comuna,7107,Pencahue,28,28,0,False,False,42.0200765350352
+Peso recalibrado sin Longaví,exclusión de comuna,7108,Río Claro,27,27,0,False,False,43.875144391675036
+Peso recalibrado sin Longaví,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.029693949589294
+Peso recalibrado sin Longaví,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.59213238337499
+Peso recalibrado sin Longaví,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.15488103514755
+Peso recalibrado sin Longaví,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.00058833623285
+Peso recalibrado sin Longaví,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.91178814671716
+Peso recalibrado sin Longaví,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.684884213384045
+Peso recalibrado sin Longaví,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.54715608133728
+Peso recalibrado sin Longaví,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.47303737706066
+Peso recalibrado sin Longaví,exclusión de comuna,7304,Molina,19,20,1,False,False,50.9268359918274
+Peso recalibrado sin Longaví,exclusión de comuna,7305,Rauco,9,9,0,False,False,57.83266479568199
+Peso recalibrado sin Longaví,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.542683599866514
+Peso recalibrado sin Longaví,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.28045369678708
+Peso recalibrado sin Longaví,exclusión de comuna,7308,Teno,22,22,0,False,False,49.82306996148552
+Peso recalibrado sin Longaví,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.39082229983599
+Peso recalibrado sin Longaví,exclusión de comuna,7401,Linares,14,14,0,True,True,55.18384161661994
+Peso recalibrado sin Longaví,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.39350485143455
+Peso recalibrado sin Longaví,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.20892446246121
+Peso recalibrado sin Longaví,exclusión de comuna,7404,Parral,10,10,0,True,True,57.60815194596827
+Peso recalibrado sin Longaví,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.77095862367899
+Peso recalibrado sin Longaví,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.74112461688356
+Peso recalibrado sin Longaví,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.450901635476555
+Peso recalibrado sin Longaví,exclusión de comuna,7408,Yerbas Buenas,20,19,-1,False,False,50.942247739810945
+Peso recalibrado sin Parral,exclusión de comuna,7101,Talca,23,23,0,False,False,49.42062860233265
+Peso recalibrado sin Parral,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.03540916357627
+Peso recalibrado sin Parral,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.35110587168664
+Peso recalibrado sin Parral,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.18594337714297
+Peso recalibrado sin Parral,exclusión de comuna,7105,Maule,21,21,0,False,False,51.08305415732635
+Peso recalibrado sin Parral,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.649212980073436
+Peso recalibrado sin Parral,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.791881448348306
+Peso recalibrado sin Parral,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.35184143573569
+Peso recalibrado sin Parral,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.390389107163095
+Peso recalibrado sin Parral,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.92759438241605
+Peso recalibrado sin Parral,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.33605354073054
+Peso recalibrado sin Parral,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.95715624586838
+Peso recalibrado sin Parral,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.08380335754241
+Peso recalibrado sin Parral,exclusión de comuna,7301,Curicó,18,18,0,False,False,52.12435198671478
+Peso recalibrado sin Parral,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.86426273376574
+Peso recalibrado sin Parral,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.70899933531007
+Peso recalibrado sin Parral,exclusión de comuna,7304,Molina,19,19,0,False,False,51.13420783832879
+Peso recalibrado sin Parral,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.123291097516955
+Peso recalibrado sin Parral,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.97367670751838
+Peso recalibrado sin Parral,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.828417693265834
+Peso recalibrado sin Parral,exclusión de comuna,7308,Teno,22,22,0,False,False,50.274056837777295
+Peso recalibrado sin Parral,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.5908335758247
+Peso recalibrado sin Parral,exclusión de comuna,7401,Linares,14,14,0,True,True,55.172912575960346
+Peso recalibrado sin Parral,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.69095135883628
+Peso recalibrado sin Parral,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.332067059480984
+Peso recalibrado sin Parral,exclusión de comuna,7404,Parral,10,10,0,True,True,57.828950632841945
+Peso recalibrado sin Parral,exclusión de comuna,7405,Retiro,15,15,0,False,False,55.01849930908032
+Peso recalibrado sin Parral,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.72338354904468
+Peso recalibrado sin Parral,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.78430369300532
+Peso recalibrado sin Parral,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.117432706895165
+Peso recalibrado sin Retiro,exclusión de comuna,7101,Talca,23,23,0,False,False,49.33684711049932
+Peso recalibrado sin Retiro,exclusión de comuna,7102,Constitución,25,25,0,False,False,47.08448021360082
+Peso recalibrado sin Retiro,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.1172117248343
+Peso recalibrado sin Retiro,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.5573389109312
+Peso recalibrado sin Retiro,exclusión de comuna,7105,Maule,21,19,-2,False,False,51.27964309849558
+Peso recalibrado sin Retiro,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.61698445376257
+Peso recalibrado sin Retiro,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.904243993021545
+Peso recalibrado sin Retiro,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.23064721132147
+Peso recalibrado sin Retiro,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.2877118633776
+Peso recalibrado sin Retiro,exclusión de comuna,7110,San Rafael,16,16,0,False,False,54.17720370502166
+Peso recalibrado sin Retiro,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.53218947275455
+Peso recalibrado sin Retiro,exclusión de comuna,7202,Chanco,1,1,0,False,False,82.8920573416194
+Peso recalibrado sin Retiro,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.81325077039449
+Peso recalibrado sin Retiro,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.87203641085841
+Peso recalibrado sin Retiro,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.89888288846619
+Peso recalibrado sin Retiro,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.33441194061392
+Peso recalibrado sin Retiro,exclusión de comuna,7304,Molina,19,21,2,False,False,50.807032040137216
+Peso recalibrado sin Retiro,exclusión de comuna,7305,Rauco,9,10,1,False,False,57.98038526358841
+Peso recalibrado sin Retiro,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.65307351681968
+Peso recalibrado sin Retiro,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.805407886625844
+Peso recalibrado sin Retiro,exclusión de comuna,7308,Teno,22,22,0,False,False,50.09803246841019
+Peso recalibrado sin Retiro,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.63632053233652
+Peso recalibrado sin Retiro,exclusión de comuna,7401,Linares,14,15,1,True,True,55.367886076246506
+Peso recalibrado sin Retiro,exclusión de comuna,7402,Colbún,12,12,0,True,True,56.08449144907189
+Peso recalibrado sin Retiro,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.36263531773555
+Peso recalibrado sin Retiro,exclusión de comuna,7404,Parral,10,9,-1,True,True,58.17296232027737
+Peso recalibrado sin Retiro,exclusión de comuna,7405,Retiro,15,14,-1,False,False,55.45926024097616
+Peso recalibrado sin Retiro,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.88136806283178
+Peso recalibrado sin Retiro,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.98993756549582
+Peso recalibrado sin Retiro,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,51.22843087093185
+Peso recalibrado sin San Javier,exclusión de comuna,7101,Talca,23,23,0,False,False,49.29437207568476
+Peso recalibrado sin San Javier,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.38144425227515
+Peso recalibrado sin San Javier,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.57189209639385
+Peso recalibrado sin San Javier,exclusión de comuna,7104,Empedrado,30,30,0,False,False,32.72263612067758
+Peso recalibrado sin San Javier,exclusión de comuna,7105,Maule,21,21,0,False,False,50.58298712041811
+Peso recalibrado sin San Javier,exclusión de comuna,7106,Pelarco,13,12,-1,False,False,55.16232897146138
+Peso recalibrado sin San Javier,exclusión de comuna,7107,Pencahue,28,28,0,False,False,42.07761246171208
+Peso recalibrado sin San Javier,exclusión de comuna,7108,Río Claro,27,27,0,False,False,43.78845528923772
+Peso recalibrado sin San Javier,exclusión de comuna,7109,San Clemente,11,11,0,True,True,56.92062592714382
+Peso recalibrado sin San Javier,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.339541467716735
+Peso recalibrado sin San Javier,exclusión de comuna,7201,Cauquenes,7,8,1,True,True,62.01505748781787
+Peso recalibrado sin San Javier,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.03299572861447
+Peso recalibrado sin San Javier,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.56228642872239
+Peso recalibrado sin San Javier,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.61223555852254
+Peso recalibrado sin San Javier,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.44036305534219
+Peso recalibrado sin San Javier,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.55667546316764
+Peso recalibrado sin San Javier,exclusión de comuna,7304,Molina,19,19,0,False,False,50.974303255981376
+Peso recalibrado sin San Javier,exclusión de comuna,7305,Rauco,9,9,0,False,False,57.79266073688744
+Peso recalibrado sin San Javier,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.48534411946266
+Peso recalibrado sin San Javier,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.1228648461906
+Peso recalibrado sin San Javier,exclusión de comuna,7308,Teno,22,22,0,False,False,49.74345872074481
+Peso recalibrado sin San Javier,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.360847479132346
+Peso recalibrado sin San Javier,exclusión de comuna,7401,Linares,14,14,0,True,True,55.1037055230405
+Peso recalibrado sin San Javier,exclusión de comuna,7402,Colbún,12,13,1,True,True,55.12249471191892
+Peso recalibrado sin San Javier,exclusión de comuna,7403,Longaví,8,7,-1,True,True,62.148125744311926
+Peso recalibrado sin San Javier,exclusión de comuna,7404,Parral,10,10,0,True,True,57.38819443884285
+Peso recalibrado sin San Javier,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.51466655262395
+Peso recalibrado sin San Javier,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.66581609834324
+Peso recalibrado sin San Javier,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.25251634521844
+Peso recalibrado sin San Javier,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,50.82833579514597
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7101,Talca,23,23,0,False,False,49.376640585376194
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.881875766087575
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.41630586661252
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.18023899239027
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7105,Maule,21,21,0,False,False,50.97831378903206
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.50537871517716
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.826799697268214
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.18158933631137
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.255875768767666
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.779214611148
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.320785175456145
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.02020134545914
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,66.07651126669295
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.94346963182676
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.75977491660748
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.60830063610466
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7304,Molina,19,20,1,False,False,51.03425784437994
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7305,Rauco,9,9,0,False,False,58.03041676085287
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.761111820499394
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.62740354984876
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7308,Teno,22,22,0,False,False,50.098988225697575
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.51806192417924
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7401,Linares,14,14,0,True,True,55.22489538748465
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.63889747680241
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.29096462622148
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7404,Parral,10,10,0,True,True,57.79209207399658
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.96381170773978
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.72613865663771
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.68007768800651
+Peso recalibrado sin Villa Alegre,exclusión de comuna,7408,Yerbas Buenas,20,19,-1,False,False,51.050622492778864
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7101,Talca,23,23,0,False,False,49.34858693933393
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7102,Constitución,25,25,0,False,False,46.74503026461019
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7103,Curepto,2,2,0,False,False,75.5434754948039
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7104,Empedrado,30,30,0,False,False,33.1205648295594
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7105,Maule,21,21,0,False,False,50.82150662438188
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7106,Pelarco,13,13,0,False,False,55.39417852207795
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7107,Pencahue,28,28,0,False,False,41.830961215414256
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7108,Río Claro,27,27,0,False,False,44.079885768679574
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7109,San Clemente,11,11,0,True,True,57.16028792833964
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7110,San Rafael,16,16,0,False,False,53.58976921569434
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7201,Cauquenes,7,7,0,True,True,62.275013877737265
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7202,Chanco,1,1,0,False,False,83.08985734822625
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7203,Pelluhue,3,3,0,False,False,65.92409594075671
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7301,Curicó,18,18,0,False,False,51.840762478822576
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7302,Hualañé,5,5,0,False,False,64.67499964410614
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7303,Licantén,4,4,0,False,False,65.60952278046211
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7304,Molina,19,19,0,False,False,51.01565531651742
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7305,Rauco,9,9,0,False,False,57.988972926835146
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7306,Romeral,6,6,0,True,True,62.636996679612174
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7307,Sagrada Familia,29,29,0,False,False,40.47680429418376
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7308,Teno,22,22,0,False,False,49.99517271727532
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7309,Vichuquén,24,24,0,False,False,48.468022094729065
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7401,Linares,14,14,0,True,True,55.231017313453144
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7402,Colbún,12,12,0,True,True,55.51817658405476
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7403,Longaví,8,8,0,True,True,62.24984140763282
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7404,Parral,10,10,0,True,True,57.693752078814484
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7405,Retiro,15,15,0,False,False,54.832830539254566
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7406,San Javier,26,26,0,False,False,45.68811079214846
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7407,Villa Alegre,17,17,0,False,False,52.55427772557625
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,7408,Yerbas Buenas,20,20,0,False,False,50.96948125160778

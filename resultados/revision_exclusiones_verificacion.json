@@ -1,0 +1,74 @@
+{
+  "comunas": 30,
+  "exclusiones": 5,
+  "puestos_y_puntajes_conciliados": 150,
+  "grupos_conciliados": true,
+  "diseno": "Matriz y extremos originales fijos; se retira una columna y se recalculan pesos CRITIC de las cuatro restantes; requerimientos fijos y mediana de índice recalculada.",
+  "resultados": [
+    {
+      "dimension_excluida": "Necesidad habitacional",
+      "escenario": "Sin Déficit",
+      "spearman": 0.875417130144605,
+      "top5_comun": 4,
+      "prioritarias_comunes": 6,
+      "prioritarias_escenario": 6,
+      "jaccard": 0.8571428571428571,
+      "max_cambio": 9,
+      "salen": "San Clemente",
+      "entran": "Ninguna",
+      "cuatro_recomendadas_conservadas": 3
+    },
+    {
+      "dimension_excluida": "Restricción económica",
+      "escenario": "Sin Pobreza SAE",
+      "spearman": 0.7882091212458288,
+      "top5_comun": 4,
+      "prioritarias_comunes": 4,
+      "prioritarias_escenario": 7,
+      "jaccard": 0.4,
+      "max_cambio": 13,
+      "salen": "Linares, Colbún, Parral",
+      "entran": "Curicó, Molina, Teno",
+      "cuatro_recomendadas_conservadas": 3
+    },
+    {
+      "dimension_excluida": "Oferta residencial",
+      "escenario": "Sin Oferta invertida",
+      "spearman": 0.8433815350389321,
+      "top5_comun": 4,
+      "prioritarias_comunes": 6,
+      "prioritarias_escenario": 7,
+      "jaccard": 0.75,
+      "max_cambio": 18,
+      "salen": "Colbún",
+      "entran": "Molina",
+      "cuatro_recomendadas_conservadas": 4
+    },
+    {
+      "dimension_excluida": "Dinámica de hogares",
+      "escenario": "Sin Crecimiento hogares",
+      "spearman": 0.9145717463848719,
+      "top5_comun": 4,
+      "prioritarias_comunes": 7,
+      "prioritarias_escenario": 7,
+      "jaccard": 1.0,
+      "max_cambio": 10,
+      "salen": "Ninguna",
+      "entran": "Ninguna",
+      "cuatro_recomendadas_conservadas": 4
+    },
+    {
+      "dimension_excluida": "Estructura etaria",
+      "escenario": "Sin Jefaturas esperadas",
+      "spearman": 0.9510567296996663,
+      "top5_comun": 4,
+      "prioritarias_comunes": 7,
+      "prioritarias_escenario": 8,
+      "jaccard": 0.875,
+      "max_cambio": 11,
+      "salen": "Ninguna",
+      "entran": "Maule",
+      "cuatro_recomendadas_conservadas": 4
+    }
+  ]
+}

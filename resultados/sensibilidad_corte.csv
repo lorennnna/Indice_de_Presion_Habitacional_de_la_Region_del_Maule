@@ -1,0 +1,10 @@
+﻿percentil_indice,percentil_requerimientos,corte_indice,corte_requerimientos,n_prioritarias,jaccard_vs_mediana,comunas
+40,40,51.62538093967664,280.40000000000003,10,0.7,"Cauquenes, Colbún, Curicó, Linares, Longaví, Parral, Retiro, Romeral, San Clemente, Villa Alegre"
+40,50,51.62538093967664,324.5,8,0.875,"Cauquenes, Colbún, Curicó, Linares, Longaví, Parral, Romeral, San Clemente"
+40,60,51.62538093967664,452.1999999999997,6,0.625,"Cauquenes, Curicó, Linares, Longaví, Parral, San Clemente"
+50,40,54.28506395517509,280.40000000000003,8,0.875,"Cauquenes, Colbún, Linares, Longaví, Parral, Retiro, Romeral, San Clemente"
+50,50,54.28506395517509,324.5,7,1.0,"Cauquenes, Colbún, Linares, Longaví, Parral, Romeral, San Clemente"
+50,60,54.28506395517509,452.1999999999997,5,0.7142857142857143,"Cauquenes, Linares, Longaví, Parral, San Clemente"
+60,40,55.51340794761951,280.40000000000003,6,0.8571428571428571,"Cauquenes, Colbún, Longaví, Parral, Romeral, San Clemente"
+60,50,55.51340794761951,324.5,6,0.8571428571428571,"Cauquenes, Colbún, Longaví, Parral, Romeral, San Clemente"
+60,60,55.51340794761951,452.1999999999997,4,0.5714285714285714,"Cauquenes, Longaví, Parral, San Clemente"

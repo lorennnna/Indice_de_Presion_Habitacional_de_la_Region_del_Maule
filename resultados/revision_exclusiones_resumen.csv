@@ -1,0 +1,6 @@
+﻿dimension_excluida,escenario,spearman,top5_comun,prioritarias_comunes,prioritarias_escenario,jaccard,max_cambio,salen,entran,cuatro_recomendadas_conservadas
+Necesidad habitacional,Sin Déficit,0.875417130144605,4,6,6,0.8571428571428571,9,San Clemente,Ninguna,3
+Restricción económica,Sin Pobreza SAE,0.7882091212458288,4,4,7,0.4,13,"Linares, Colbún, Parral","Curicó, Molina, Teno",3
+Oferta residencial,Sin Oferta invertida,0.8433815350389321,4,6,7,0.75,18,Colbún,Molina,4
+Dinámica de hogares,Sin Crecimiento hogares,0.9145717463848719,4,7,7,1.0,10,Ninguna,Ninguna,4
+Estructura etaria,Sin Jefaturas esperadas,0.9510567296996663,4,7,8,0.875,11,Ninguna,Maule,4

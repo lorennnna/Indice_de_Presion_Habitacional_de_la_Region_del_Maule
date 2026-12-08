@@ -1,0 +1,5 @@
+﻿periodo,peso_oferta_pct,spearman,top5_comun,jaccard_top5,jaccard_prioritarias,max_desplazamiento,comuna_max_desplazamiento,prioritarias
+2022--2024 (principal),18.717710926202294,1.0,5,1.0,1.0,0.0,Talca,"Cauquenes, Colbún, Linares, Longaví, Parral, Romeral, San Clemente"
+2020--2024,22.824656697461528,0.9457174638487208,5,1.0,0.8571428571428571,6.0,Linares,"Cauquenes, Colbún, Longaví, Parral, Romeral, San Clemente"
+2020--2022,18.013760681515464,0.9510567296996663,4,0.6666666666666666,0.625,6.0,Molina,"Cauquenes, Longaví, Molina, Parral, Romeral, San Clemente"
+2021--2023,17.067939105906905,0.9684093437152391,5,1.0,0.8571428571428571,7.0,San Javier,"Cauquenes, Linares, Longaví, Parral, Romeral, San Clemente"

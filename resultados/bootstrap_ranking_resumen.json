@@ -1,0 +1,10 @@
+{
+  "replicas": 5000,
+  "semilla": 20261130,
+  "spearman_mediana": 0.9888765294771968,
+  "spearman_p05": 0.9697441601779755,
+  "top5_coincidencias_mediana": 5.0,
+  "frecuencia_top5_identico": 0.8112,
+  "frecuencia_prioridad_identica": 0.6134,
+  "matriz_original_fija": true
+}

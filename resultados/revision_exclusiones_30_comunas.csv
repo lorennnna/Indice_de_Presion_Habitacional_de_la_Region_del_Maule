@@ -1,0 +1,151 @@
+﻿CUT,COMUNA,dimension_excluida,puesto_original,puesto_sin_dimension,cambio_puestos,prioridad_original,prioridad_sin_dimension,puntaje_sin_dimension
+7101,Talca,Necesidad habitacional,23,25,2,False,False,48.03549780193773
+7102,Constitución,Necesidad habitacional,25,21,-4,False,False,52.31819218187306
+7103,Curepto,Necesidad habitacional,2,3,1,False,False,69.06905978821158
+7104,Empedrado,Necesidad habitacional,30,30,0,False,False,43.56362646460439
+7105,Maule,Necesidad habitacional,21,18,-3,False,False,57.16788721850171
+7106,Pelarco,Necesidad habitacional,13,14,1,False,False,58.74961229205615
+7107,Pencahue,Necesidad habitacional,28,29,1,False,False,43.678305312019866
+7108,Río Claro,Necesidad habitacional,27,26,-1,False,False,46.624724275396424
+7109,San Clemente,Necesidad habitacional,11,16,5,True,False,58.11725332725839
+7110,San Rafael,Necesidad habitacional,16,10,-6,False,False,63.30223853296263
+7201,Cauquenes,Necesidad habitacional,7,5,-2,True,True,67.90824410880171
+7202,Chanco,Necesidad habitacional,1,2,1,False,False,79.78388873674572
+7203,Pelluhue,Necesidad habitacional,3,1,-2,False,False,84.51889382364219
+7301,Curicó,Necesidad habitacional,18,23,5,False,False,50.420587387233
+7302,Hualañé,Necesidad habitacional,5,4,-1,False,False,68.95712516985621
+7303,Licantén,Necesidad habitacional,4,13,9,False,False,59.497281136016014
+7304,Molina,Necesidad habitacional,19,28,9,False,False,45.52046728231527
+7305,Rauco,Necesidad habitacional,9,17,8,False,False,57.33107591507687
+7306,Romeral,Necesidad habitacional,6,12,6,True,True,59.981997562532044
+7307,Sagrada Familia,Necesidad habitacional,29,27,-2,False,False,46.195892398101904
+7308,Teno,Necesidad habitacional,22,22,0,False,False,50.82712560651335
+7309,Vichuquén,Necesidad habitacional,24,20,-4,False,False,52.72125653909399
+7401,Linares,Necesidad habitacional,14,15,1,True,True,58.71855363432329
+7402,Colbún,Necesidad habitacional,12,8,-4,True,True,66.92948238420689
+7403,Longaví,Necesidad habitacional,8,9,1,True,True,64.13129500786167
+7404,Parral,Necesidad habitacional,10,7,-3,True,True,67.43768723297698
+7405,Retiro,Necesidad habitacional,15,6,-9,False,False,67.63676856607967
+7406,San Javier,Necesidad habitacional,26,24,-2,False,False,49.165411621693494
+7407,Villa Alegre,Necesidad habitacional,17,11,-6,False,False,60.7836502786239
+7408,Yerbas Buenas,Necesidad habitacional,20,19,-1,False,False,55.49617824889962
+7101,Talca,Restricción económica,23,25,2,False,False,51.77536544873806
+7102,Constitución,Restricción económica,25,23,-2,False,False,53.2213016414939
+7103,Curepto,Restricción económica,2,4,2,False,False,71.60511180399632
+7104,Empedrado,Restricción económica,30,30,0,False,False,27.100341815802686
+7105,Maule,Restricción económica,21,18,-3,False,False,54.11650621195779
+7106,Pelarco,Restricción económica,13,8,-5,False,False,63.515364347119444
+7107,Pencahue,Restricción económica,28,29,1,False,False,43.25647023934077
+7108,Río Claro,Restricción económica,27,19,-8,False,False,53.94262705799757
+7109,San Clemente,Restricción económica,11,6,-5,True,True,64.08829857471551
+7110,San Rafael,Restricción económica,16,11,-5,False,False,60.98683078118534
+7201,Cauquenes,Restricción económica,7,14,7,True,True,59.06084226185198
+7202,Chanco,Restricción económica,1,2,1,False,False,76.84590796415165
+7203,Pelluhue,Restricción económica,3,13,10,False,False,59.847765191468184
+7301,Curicó,Restricción económica,18,9,-9,False,True,63.006430436896686
+7302,Hualañé,Restricción económica,5,5,0,False,False,69.67524683768278
+7303,Licantén,Restricción económica,4,3,-1,False,False,73.68756011570053
+7304,Molina,Restricción económica,19,15,-4,False,True,58.779587339908936
+7305,Rauco,Restricción económica,9,10,1,False,False,62.63641641177827
+7306,Romeral,Restricción económica,6,1,-5,True,True,77.5572155822266
+7307,Sagrada Familia,Restricción económica,29,26,-3,False,False,51.66104098034876
+7308,Teno,Restricción económica,22,12,-10,False,True,60.62235640033762
+7309,Vichuquén,Restricción económica,24,22,-2,False,False,53.53198602851211
+7401,Linares,Restricción económica,14,27,13,True,False,48.52529994519559
+7402,Colbún,Restricción económica,12,24,12,True,False,52.74173395476288
+7403,Longaví,Restricción económica,8,7,-1,True,True,63.860320690040126
+7404,Parral,Restricción económica,10,17,7,True,False,55.26692038307138
+7405,Retiro,Restricción económica,15,21,6,False,False,53.754193727565536
+7406,San Javier,Restricción económica,26,28,2,False,False,44.66910704417278
+7407,Villa Alegre,Restricción económica,17,16,-1,False,False,55.99677535740243
+7408,Yerbas Buenas,Restricción económica,20,20,0,False,False,53.94061903197804
+7101,Talca,Oferta residencial,23,19,-4,False,False,47.122823930949686
+7102,Constitución,Oferta residencial,25,27,2,False,False,35.12045725419185
+7103,Curepto,Oferta residencial,2,2,0,False,False,74.19179828372302
+7104,Empedrado,Oferta residencial,30,30,0,False,False,21.748032829450665
+7105,Maule,Oferta residencial,21,23,2,False,False,44.74819291212042
+7106,Pelarco,Oferta residencial,13,14,1,False,False,47.731528540621966
+7107,Pencahue,Oferta residencial,28,10,-18,False,False,51.19382364386711
+7108,Río Claro,Oferta residencial,27,28,1,False,False,33.6597990565664
+7109,San Clemente,Oferta residencial,11,13,2,True,True,48.70490095638574
+7110,San Rafael,Oferta residencial,16,16,0,False,False,47.59463849950988
+7201,Cauquenes,Oferta residencial,7,8,1,True,True,54.62006263537178
+7202,Chanco,Oferta residencial,1,1,0,False,False,80.22751441052489
+7203,Pelluhue,Oferta residencial,3,5,2,False,False,58.71000886489879
+7301,Curicó,Oferta residencial,18,25,7,False,False,42.88352116683332
+7302,Hualañé,Oferta residencial,5,6,1,False,False,57.14060494812129
+7303,Licantén,Oferta residencial,4,3,-1,False,False,61.37114882258601
+7304,Molina,Oferta residencial,19,15,-4,False,True,47.63961062627446
+7305,Rauco,Oferta residencial,9,11,2,False,False,50.42716547255698
+7306,Romeral,Oferta residencial,6,7,1,True,True,56.123465628516726
+7307,Sagrada Familia,Oferta residencial,29,29,0,False,False,28.791446395519102
+7308,Teno,Oferta residencial,22,26,4,False,False,40.674111638312475
+7309,Vichuquén,Oferta residencial,24,21,-3,False,False,45.232115454777855
+7401,Linares,Oferta residencial,14,9,-5,True,True,51.92234662921951
+7402,Colbún,Oferta residencial,12,22,10,True,False,44.80946464886643
+7403,Longaví,Oferta residencial,8,4,-4,True,True,59.12420928330226
+7404,Parral,Oferta residencial,10,12,2,True,True,49.706404989766625
+7405,Retiro,Oferta residencial,15,18,3,False,False,47.207181604353366
+7406,San Javier,Oferta residencial,26,20,-6,False,False,46.159138891267766
+7407,Villa Alegre,Oferta residencial,17,24,7,False,False,44.007962735442504
+7408,Yerbas Buenas,Oferta residencial,20,17,-3,False,False,47.22003416100905
+7101,Talca,Dinámica de hogares,23,22,-1,False,False,47.44950468913048
+7102,Constitución,Dinámica de hogares,25,24,-1,False,False,46.23446754811359
+7103,Curepto,Dinámica de hogares,2,2,0,False,False,90.73988291116152
+7104,Empedrado,Dinámica de hogares,30,25,-5,False,False,42.62467813348022
+7105,Maule,Dinámica de hogares,21,29,8,False,False,38.99938156450697
+7106,Pelarco,Dinámica de hogares,13,14,1,False,False,53.443982065667896
+7107,Pencahue,Dinámica de hogares,28,30,2,False,False,33.78320415498126
+7108,Río Claro,Dinámica de hogares,27,23,-4,False,False,47.380206721168136
+7109,San Clemente,Dinámica de hogares,11,12,1,True,True,55.93759653346355
+7110,San Rafael,Dinámica de hogares,16,26,10,False,False,41.59331526421158
+7201,Cauquenes,Dinámica de hogares,7,4,-3,True,True,66.9237049687243
+7202,Chanco,Dinámica de hogares,1,1,0,False,False,91.77125070046611
+7203,Pelluhue,Dinámica de hogares,3,7,4,False,False,61.92889810351181
+7301,Curicó,Dinámica de hogares,18,20,2,False,False,50.331333742761146
+7302,Hualañé,Dinámica de hogares,5,5,0,False,False,66.10986220824788
+7303,Licantén,Dinámica de hogares,4,3,-1,False,False,70.11513700183558
+7304,Molina,Dinámica de hogares,19,16,-3,False,False,51.45400870284176
+7305,Rauco,Dinámica de hogares,9,6,-3,False,False,62.15317658022481
+7306,Romeral,Dinámica de hogares,6,13,7,True,True,55.59152224596315
+7307,Sagrada Familia,Dinámica de hogares,29,28,-1,False,False,40.60484580261502
+7308,Teno,Dinámica de hogares,22,19,-3,False,False,50.48487291428399
+7309,Vichuquén,Dinámica de hogares,24,18,-6,False,False,50.6919529204296
+7401,Linares,Dinámica de hogares,14,9,-5,True,True,59.50362844658083
+7402,Colbún,Dinámica de hogares,12,11,-1,True,True,56.54595875321092
+7403,Longaví,Dinámica de hogares,8,8,0,True,True,61.643121593435396
+7404,Parral,Dinámica de hogares,10,10,0,True,True,57.956061807339395
+7405,Retiro,Dinámica de hogares,15,15,0,False,False,52.662032266513734
+7406,San Javier,Dinámica de hogares,26,27,1,False,False,41.17580530959273
+7407,Villa Alegre,Dinámica de hogares,17,17,0,False,False,50.864850709687246
+7408,Yerbas Buenas,Dinámica de hogares,20,21,1,False,False,47.478390705756354
+7101,Talca,Estructura etaria,23,19,-4,False,False,52.37662237197222
+7102,Constitución,Estructura etaria,25,24,-1,False,False,47.764575707307756
+7103,Curepto,Estructura etaria,2,2,0,False,False,72.43830922321406
+7104,Empedrado,Estructura etaria,30,30,0,False,False,31.239411832160165
+7105,Maule,Estructura etaria,21,10,-11,False,True,58.883365690919575
+7106,Pelarco,Estructura etaria,13,16,3,False,False,54.41498021763086
+7107,Pencahue,Estructura etaria,28,28,0,False,False,36.95444772650775
+7108,Río Claro,Estructura etaria,27,27,0,False,False,40.197967260658956
+7109,San Clemente,Estructura etaria,11,9,-2,True,True,59.60888616777038
+7110,San Rafael,Estructura etaria,16,15,-1,False,False,54.91993976816896
+7201,Cauquenes,Estructura etaria,7,6,-1,True,True,63.18246163991537
+7202,Chanco,Estructura etaria,1,1,0,False,False,86.59046513866153
+7203,Pelluhue,Estructura etaria,3,3,0,False,False,64.7876375232554
+7301,Curicó,Estructura etaria,18,17,-1,False,False,53.49614143437069
+7302,Hualañé,Estructura etaria,5,8,3,False,False,62.36167521478131
+7303,Licantén,Estructura etaria,4,5,1,False,False,64.17489341928434
+7304,Molina,Estructura etaria,19,20,1,False,False,52.18132534864113
+7305,Rauco,Estructura etaria,9,12,3,False,False,58.12539116542593
+7306,Romeral,Estructura etaria,6,4,-2,True,True,64.77966552495431
+7307,Sagrada Familia,Estructura etaria,29,29,0,False,False,36.62756188751807
+7308,Teno,Estructura etaria,22,23,1,False,False,48.53781567022561
+7309,Vichuquén,Estructura etaria,24,26,2,False,False,41.12555114183031
+7401,Linares,Estructura etaria,14,13,-1,True,True,57.29406304431404
+7402,Colbún,Estructura etaria,12,14,2,True,True,56.999540732092726
+7403,Longaví,Estructura etaria,8,7,-1,True,True,62.71549096230686
+7404,Parral,Estructura etaria,10,11,1,True,True,58.42749551628128
+7405,Retiro,Estructura etaria,15,18,3,False,False,53.38353682768772
+7406,San Javier,Estructura etaria,26,25,-1,False,False,47.0382574363964
+7407,Villa Alegre,Estructura etaria,17,21,4,False,False,51.82398049633568
+7408,Yerbas Buenas,Estructura etaria,20,22,2,False,False,51.02522195920481

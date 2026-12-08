@@ -1,0 +1,42 @@
+﻿escenario,tipo,spearman_puestos,coincidencia_top5,coincidencia_prioridad_7,desplazamiento_max_puestos,desplazamiento_mediano_puestos,puesto_Chanco,puesto_Curepto,puesto_Pelluhue,puesto_Licantén,puesto_Hualañé
+Pesos iguales,ponderación,0.9911012235817575,5,7,3,0.0,1,2,3,4,5
+CRITIC con Pearson,correlación,0.9964404894327029,5,7,2,0.0,1,2,3,4,5
+Extremos recortados 5–95 %,normalización,0.9399332591768631,5,6,7,1.5,1,2,3,5,4
+Rangos percentiles,normalización,0.8687430478309233,4,6,15,2.0,1,3,5,8,2
+Puntajes z,normalización,0.9844271412680755,5,6,3,1.0,1,2,3,5,4
+Agregación geométrica +1,agregación,0.7913236929922135,4,6,22,2.0,1,2,25,5,3
+Sin Déficit,exclusión de dimensión,0.875417130144605,4,6,9,2.0,2,3,1,13,4
+Sin Pobreza SAE,exclusión de dimensión,0.7882091212458288,4,4,13,3.0,2,4,13,3,5
+Sin Oferta invertida,exclusión de dimensión,0.8433815350389321,4,6,18,2.0,1,2,5,3,6
+Sin Crecimiento hogares,exclusión de dimensión,0.9145717463848719,4,7,10,1.0,1,2,7,3,5
+Sin Jefaturas esperadas,exclusión de dimensión,0.9510567296996663,4,7,11,1.0,1,2,3,5,8
+Peso recalibrado sin Talca,exclusión de comuna,0.9982202447163514,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Constitución,exclusión de comuna,0.9977753058954394,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Curepto,exclusión de comuna,0.9986651835372636,5,7,1,0.0,1,2,3,4,5
+Peso recalibrado sin Empedrado,exclusión de comuna,0.9982202447163514,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Maule,exclusión de comuna,0.9986651835372636,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Pelarco,exclusión de comuna,0.9986651835372636,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Pencahue,exclusión de comuna,0.985761957730812,5,7,3,1.0,1,2,3,4,5
+Peso recalibrado sin Río Claro,exclusión de comuna,0.9982202447163514,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin San Clemente,exclusión de comuna,0.9977753058954394,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin San Rafael,exclusión de comuna,0.9982202447163514,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Cauquenes,exclusión de comuna,0.9986651835372636,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Chanco,exclusión de comuna,0.9991101223581758,5,7,1,0.0,1,2,3,4,5
+Peso recalibrado sin Pelluhue,exclusión de comuna,0.9973303670745272,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Curicó,exclusión de comuna,0.9977753058954394,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Hualañé,exclusión de comuna,0.9995550611790878,5,7,1,0.0,1,2,3,4,5
+Peso recalibrado sin Licantén,exclusión de comuna,0.9982202447163514,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Molina,exclusión de comuna,0.9973303670745272,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Rauco,exclusión de comuna,1.0,5,7,0,0.0,1,2,3,4,5
+Peso recalibrado sin Romeral,exclusión de comuna,0.9977753058954394,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Sagrada Familia,exclusión de comuna,0.9982202447163514,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Teno,exclusión de comuna,0.9982202447163514,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Vichuquén,exclusión de comuna,0.9982202447163514,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Linares,exclusión de comuna,0.9982202447163514,5,7,1,0.0,1,2,4,3,5
+Peso recalibrado sin Colbún,exclusión de comuna,0.9982202447163514,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin Longaví,exclusión de comuna,0.9991101223581758,5,7,1,0.0,1,2,3,4,5
+Peso recalibrado sin Parral,exclusión de comuna,1.0,5,7,0,0.0,1,2,3,4,5
+Peso recalibrado sin Retiro,exclusión de comuna,0.9973303670745272,5,7,2,0.0,1,2,3,4,5
+Peso recalibrado sin San Javier,exclusión de comuna,0.9991101223581758,5,7,1,0.0,1,2,3,4,5
+Peso recalibrado sin Villa Alegre,exclusión de comuna,0.9995550611790878,5,7,1,0.0,1,2,3,4,5
+Peso recalibrado sin Yerbas Buenas,exclusión de comuna,1.0,5,7,0,0.0,1,2,3,4,5

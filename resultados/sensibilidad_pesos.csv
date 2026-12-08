@@ -1,0 +1,181 @@
+﻿escenario,indicador,peso_base_pct,peso_escenario_pct
+Pesos iguales,Déficit,22.297642250383916,20.0
+Pesos iguales,Pobreza SAE,22.61987221183949,20.0
+Pesos iguales,Oferta invertida,18.717711000656013,20.0
+Pesos iguales,Crecimiento hogares,21.026651699683608,20.0
+Pesos iguales,Jefaturas esperadas,15.338122837436973,20.0
+CRITIC con Pearson,Déficit,22.297642250383916,21.284067635580843
+CRITIC con Pearson,Pobreza SAE,22.61987221183949,21.781171775586287
+CRITIC con Pearson,Oferta invertida,18.717711000656013,18.6277518030143
+CRITIC con Pearson,Crecimiento hogares,21.026651699683608,22.462031306669505
+CRITIC con Pearson,Jefaturas esperadas,15.338122837436973,15.844977479149062
+Extremos recortados 5–95 %,Déficit,22.297642250383916,19.14507702198264
+Extremos recortados 5–95 %,Pobreza SAE,22.61987221183949,21.037261597962956
+Extremos recortados 5–95 %,Oferta invertida,18.717711000656013,21.1967671616451
+Extremos recortados 5–95 %,Crecimiento hogares,21.026651699683608,19.87965189727209
+Extremos recortados 5–95 %,Jefaturas esperadas,15.338122837436973,18.741242321137225
+Rangos percentiles,Déficit,22.297642250383916,19.501861599691875
+Rangos percentiles,Pobreza SAE,22.61987221183949,19.882740617109604
+Rangos percentiles,Oferta invertida,18.717711000656013,20.113835751273168
+Rangos percentiles,Crecimiento hogares,21.026651699683608,22.03106945692643
+Rangos percentiles,Jefaturas esperadas,15.338122837436973,18.470492574998932
+Puntajes z,Déficit,22.297642250383916,19.50186159969187
+Puntajes z,Pobreza SAE,22.61987221183949,19.8827406171096
+Puntajes z,Oferta invertida,18.717711000656013,20.113835751273175
+Puntajes z,Crecimiento hogares,21.026651699683608,22.03106945692643
+Puntajes z,Jefaturas esperadas,15.338122837436973,18.470492574998932
+Agregación geométrica +1,Déficit,22.297642250383916,22.297642250383916
+Agregación geométrica +1,Pobreza SAE,22.61987221183949,22.61987221183949
+Agregación geométrica +1,Oferta invertida,18.717711000656013,18.717711000656013
+Agregación geométrica +1,Crecimiento hogares,21.026651699683608,21.026651699683608
+Agregación geométrica +1,Jefaturas esperadas,15.338122837436973,15.338122837436973
+Peso recalibrado sin Talca,Déficit,22.297642250383916,21.92309076249657
+Peso recalibrado sin Talca,Pobreza SAE,22.61987221183949,22.822244284922622
+Peso recalibrado sin Talca,Oferta invertida,18.717711000656013,18.7663178898322
+Peso recalibrado sin Talca,Crecimiento hogares,21.026651699683608,21.265930930681197
+Peso recalibrado sin Talca,Jefaturas esperadas,15.338122837436973,15.222416132067417
+Peso recalibrado sin Constitución,Déficit,22.297642250383916,22.47234358538379
+Peso recalibrado sin Constitución,Pobreza SAE,22.61987221183949,22.691211099513758
+Peso recalibrado sin Constitución,Oferta invertida,18.717711000656013,18.02532402921586
+Peso recalibrado sin Constitución,Crecimiento hogares,21.026651699683608,21.488600327210033
+Peso recalibrado sin Constitución,Jefaturas esperadas,15.338122837436973,15.32252095867657
+Peso recalibrado sin Curepto,Déficit,22.297642250383916,22.125904032949006
+Peso recalibrado sin Curepto,Pobreza SAE,22.61987221183949,23.35258172283751
+Peso recalibrado sin Curepto,Oferta invertida,18.717711000656013,19.776995596177642
+Peso recalibrado sin Curepto,Crecimiento hogares,21.026651699683608,20.04575282704943
+Peso recalibrado sin Curepto,Jefaturas esperadas,15.338122837436973,14.698765820986415
+Peso recalibrado sin Empedrado,Déficit,22.297642250383916,22.271306507548744
+Peso recalibrado sin Empedrado,Pobreza SAE,22.61987221183949,22.688426424719292
+Peso recalibrado sin Empedrado,Oferta invertida,18.717711000656013,19.571389178407365
+Peso recalibrado sin Empedrado,Crecimiento hogares,21.026651699683608,19.575999731378193
+Peso recalibrado sin Empedrado,Jefaturas esperadas,15.338122837436973,15.892878157946411
+Peso recalibrado sin Maule,Déficit,22.297642250383916,23.273882081384194
+Peso recalibrado sin Maule,Pobreza SAE,22.61987221183949,23.677155723331346
+Peso recalibrado sin Maule,Oferta invertida,18.717711000656013,19.8026378543728
+Peso recalibrado sin Maule,Crecimiento hogares,21.026651699683608,19.73000598087715
+Peso recalibrado sin Maule,Jefaturas esperadas,15.338122837436973,13.516318360034498
+Peso recalibrado sin Pelarco,Déficit,22.297642250383916,22.518839004006843
+Peso recalibrado sin Pelarco,Pobreza SAE,22.61987221183949,22.274662964709613
+Peso recalibrado sin Pelarco,Oferta invertida,18.717711000656013,18.668956658826175
+Peso recalibrado sin Pelarco,Crecimiento hogares,21.026651699683608,21.115825409196827
+Peso recalibrado sin Pelarco,Jefaturas esperadas,15.338122837436973,15.421715963260551
+Peso recalibrado sin Pencahue,Déficit,22.297642250383916,23.66712906488384
+Peso recalibrado sin Pencahue,Pobreza SAE,22.61987221183949,24.440362060553394
+Peso recalibrado sin Pencahue,Oferta invertida,18.717711000656013,13.236084802036416
+Peso recalibrado sin Pencahue,Crecimiento hogares,21.026651699683608,22.298925601624322
+Peso recalibrado sin Pencahue,Jefaturas esperadas,15.338122837436973,16.35749847090203
+Peso recalibrado sin Río Claro,Déficit,22.297642250383916,22.905801348685458
+Peso recalibrado sin Río Claro,Pobreza SAE,22.61987221183949,22.203637051484986
+Peso recalibrado sin Río Claro,Oferta invertida,18.717711000656013,18.78328256065159
+Peso recalibrado sin Río Claro,Crecimiento hogares,21.026651699683608,20.946557856142263
+Peso recalibrado sin Río Claro,Jefaturas esperadas,15.338122837436973,15.160721183035708
+Peso recalibrado sin San Clemente,Déficit,22.297642250383916,22.44603704803018
+Peso recalibrado sin San Clemente,Pobreza SAE,22.61987221183949,22.495345004452005
+Peso recalibrado sin San Clemente,Oferta invertida,18.717711000656013,18.65227454237398
+Peso recalibrado sin San Clemente,Crecimiento hogares,21.026651699683608,21.35757542214456
+Peso recalibrado sin San Clemente,Jefaturas esperadas,15.338122837436973,15.048767982999275
+Peso recalibrado sin San Rafael,Déficit,22.297642250383916,22.596360853113854
+Peso recalibrado sin San Rafael,Pobreza SAE,22.61987221183949,23.174810348120005
+Peso recalibrado sin San Rafael,Oferta invertida,18.717711000656013,19.373920542776315
+Peso recalibrado sin San Rafael,Crecimiento hogares,21.026651699683608,19.099011959278222
+Peso recalibrado sin San Rafael,Jefaturas esperadas,15.338122837436973,15.755896296711597
+Peso recalibrado sin Cauquenes,Déficit,22.297642250383916,22.6011512736675
+Peso recalibrado sin Cauquenes,Pobreza SAE,22.61987221183949,22.402845590393323
+Peso recalibrado sin Cauquenes,Oferta invertida,18.717711000656013,18.806904027203476
+Peso recalibrado sin Cauquenes,Crecimiento hogares,21.026651699683608,20.770175027455302
+Peso recalibrado sin Cauquenes,Jefaturas esperadas,15.338122837436973,15.4189240812804
+Peso recalibrado sin Chanco,Déficit,22.297642250383916,22.011227562854025
+Peso recalibrado sin Chanco,Pobreza SAE,22.61987221183949,21.82062930190617
+Peso recalibrado sin Chanco,Oferta invertida,18.717711000656013,19.25626999135056
+Peso recalibrado sin Chanco,Crecimiento hogares,21.026651699683608,21.081954438053863
+Peso recalibrado sin Chanco,Jefaturas esperadas,15.338122837436973,15.82991870583538
+Peso recalibrado sin Pelluhue,Déficit,22.297642250383916,20.91150719347365
+Peso recalibrado sin Pelluhue,Pobreza SAE,22.61987221183949,22.33863030947195
+Peso recalibrado sin Pelluhue,Oferta invertida,18.717711000656013,19.459354259375296
+Peso recalibrado sin Pelluhue,Crecimiento hogares,21.026651699683608,21.404648554770876
+Peso recalibrado sin Pelluhue,Jefaturas esperadas,15.338122837436973,15.885859682908224
+Peso recalibrado sin Curicó,Déficit,22.297642250383916,22.37650968944185
+Peso recalibrado sin Curicó,Pobreza SAE,22.61987221183949,22.144446259024754
+Peso recalibrado sin Curicó,Oferta invertida,18.717711000656013,18.64284041695169
+Peso recalibrado sin Curicó,Crecimiento hogares,21.026651699683608,21.59253738412771
+Peso recalibrado sin Curicó,Jefaturas esperadas,15.338122837436973,15.243666250454005
+Peso recalibrado sin Hualañé,Déficit,22.297642250383916,22.29188874524281
+Peso recalibrado sin Hualañé,Pobreza SAE,22.61987221183949,22.652795425226337
+Peso recalibrado sin Hualañé,Oferta invertida,18.717711000656013,18.87212045745391
+Peso recalibrado sin Hualañé,Crecimiento hogares,21.026651699683608,20.963662748211444
+Peso recalibrado sin Hualañé,Jefaturas esperadas,15.338122837436973,15.219532623865486
+Peso recalibrado sin Licantén,Déficit,22.297642250383916,21.66492306366912
+Peso recalibrado sin Licantén,Pobreza SAE,22.61987221183949,22.81666142233683
+Peso recalibrado sin Licantén,Oferta invertida,18.717711000656013,19.02816155215955
+Peso recalibrado sin Licantén,Crecimiento hogares,21.026651699683608,21.093862628462343
+Peso recalibrado sin Licantén,Jefaturas esperadas,15.338122837436973,15.396391333372158
+Peso recalibrado sin Molina,Déficit,22.297642250383916,21.176938775820048
+Peso recalibrado sin Molina,Pobreza SAE,22.61987221183949,22.867690418113884
+Peso recalibrado sin Molina,Oferta invertida,18.717711000656013,19.062290179428363
+Peso recalibrado sin Molina,Crecimiento hogares,21.026651699683608,21.41056493044816
+Peso recalibrado sin Molina,Jefaturas esperadas,15.338122837436973,15.482515696189544
+Peso recalibrado sin Rauco,Déficit,22.297642250383916,22.258037762508902
+Peso recalibrado sin Rauco,Pobreza SAE,22.61987221183949,22.713520863774868
+Peso recalibrado sin Rauco,Oferta invertida,18.717711000656013,18.69589153225925
+Peso recalibrado sin Rauco,Crecimiento hogares,21.026651699683608,20.918522289128454
+Peso recalibrado sin Rauco,Jefaturas esperadas,15.338122837436973,15.414027552328527
+Peso recalibrado sin Romeral,Déficit,22.297642250383916,22.66861982524627
+Peso recalibrado sin Romeral,Pobreza SAE,22.61987221183949,21.69034374641944
+Peso recalibrado sin Romeral,Oferta invertida,18.717711000656013,19.248207644356587
+Peso recalibrado sin Romeral,Crecimiento hogares,21.026651699683608,21.099526651044833
+Peso recalibrado sin Romeral,Jefaturas esperadas,15.338122837436973,15.29330213293286
+Peso recalibrado sin Sagrada Familia,Déficit,22.297642250383916,22.74112810407676
+Peso recalibrado sin Sagrada Familia,Pobreza SAE,22.61987221183949,22.055296037016298
+Peso recalibrado sin Sagrada Familia,Oferta invertida,18.717711000656013,18.380723984795207
+Peso recalibrado sin Sagrada Familia,Crecimiento hogares,21.026651699683608,21.54753584059142
+Peso recalibrado sin Sagrada Familia,Jefaturas esperadas,15.338122837436973,15.275316033520312
+Peso recalibrado sin Teno,Déficit,22.297642250383916,22.59152884186511
+Peso recalibrado sin Teno,Pobreza SAE,22.61987221183949,22.036254397719382
+Peso recalibrado sin Teno,Oferta invertida,18.717711000656013,18.608080274280226
+Peso recalibrado sin Teno,Crecimiento hogares,21.026651699683608,21.36532382791179
+Peso recalibrado sin Teno,Jefaturas esperadas,15.338122837436973,15.39881265822349
+Peso recalibrado sin Vichuquén,Déficit,22.297642250383916,22.750988937466612
+Peso recalibrado sin Vichuquén,Pobreza SAE,22.61987221183949,23.044533618774025
+Peso recalibrado sin Vichuquén,Oferta invertida,18.717711000656013,18.9205549610369
+Peso recalibrado sin Vichuquén,Crecimiento hogares,21.026651699683608,21.36426441377423
+Peso recalibrado sin Vichuquén,Jefaturas esperadas,15.338122837436973,13.919658068948223
+Peso recalibrado sin Linares,Déficit,22.297642250383916,22.607722475069238
+Peso recalibrado sin Linares,Pobreza SAE,22.61987221183949,21.69586528228244
+Peso recalibrado sin Linares,Oferta invertida,18.717711000656013,18.945342773060844
+Peso recalibrado sin Linares,Crecimiento hogares,21.026651699683608,21.27689207882984
+Peso recalibrado sin Linares,Jefaturas esperadas,15.338122837436973,15.47417739075765
+Peso recalibrado sin Colbún,Déficit,22.297642250383916,21.786211889067207
+Peso recalibrado sin Colbún,Pobreza SAE,22.61987221183949,22.68255388785018
+Peso recalibrado sin Colbún,Oferta invertida,18.717711000656013,18.716561878419267
+Peso recalibrado sin Colbún,Crecimiento hogares,21.026651699683608,21.442707089355522
+Peso recalibrado sin Colbún,Jefaturas esperadas,15.338122837436973,15.371965255307826
+Peso recalibrado sin Longaví,Déficit,22.297642250383916,22.27679481273188
+Peso recalibrado sin Longaví,Pobreza SAE,22.61987221183949,22.81027455445444
+Peso recalibrado sin Longaví,Oferta invertida,18.717711000656013,18.289861110303146
+Peso recalibrado sin Longaví,Crecimiento hogares,21.026651699683608,21.135037525029038
+Peso recalibrado sin Longaví,Jefaturas esperadas,15.338122837436973,15.488031997481503
+Peso recalibrado sin Parral,Déficit,22.297642250383916,22.061410154431975
+Peso recalibrado sin Parral,Pobreza SAE,22.61987221183949,22.36357275380949
+Peso recalibrado sin Parral,Oferta invertida,18.717711000656013,18.89885169296189
+Peso recalibrado sin Parral,Crecimiento hogares,21.026651699683608,21.147451058365473
+Peso recalibrado sin Parral,Jefaturas esperadas,15.338122837436973,15.528714340431177
+Peso recalibrado sin Retiro,Déficit,22.297642250383916,21.2187569116969
+Peso recalibrado sin Retiro,Pobreza SAE,22.61987221183949,22.86060345967433
+Peso recalibrado sin Retiro,Oferta invertida,18.717711000656013,19.010715891399197
+Peso recalibrado sin Retiro,Crecimiento hogares,21.026651699683608,21.310728612325146
+Peso recalibrado sin Retiro,Jefaturas esperadas,15.338122837436973,15.599195124904416
+Peso recalibrado sin San Javier,Déficit,22.297642250383916,22.663785803986453
+Peso recalibrado sin San Javier,Pobreza SAE,22.61987221183949,22.74555647801376
+Peso recalibrado sin San Javier,Oferta invertida,18.717711000656013,18.014574098653128
+Peso recalibrado sin San Javier,Crecimiento hogares,21.026651699683608,21.009917713739252
+Peso recalibrado sin San Javier,Jefaturas esperadas,15.338122837436973,15.566165905607413
+Peso recalibrado sin Villa Alegre,Déficit,22.297642250383916,22.08546340934075
+Peso recalibrado sin Villa Alegre,Pobreza SAE,22.61987221183949,22.628010196769193
+Peso recalibrado sin Villa Alegre,Oferta invertida,18.717711000656013,18.738937415960468
+Peso recalibrado sin Villa Alegre,Crecimiento hogares,21.026651699683608,21.056431387929006
+Peso recalibrado sin Villa Alegre,Jefaturas esperadas,15.338122837436973,15.491157590000576
+Peso recalibrado sin Yerbas Buenas,Déficit,22.297642250383916,22.268425126989122
+Peso recalibrado sin Yerbas Buenas,Pobreza SAE,22.61987221183949,22.745348868863164
+Peso recalibrado sin Yerbas Buenas,Oferta invertida,18.717711000656013,18.58908033052616
+Peso recalibrado sin Yerbas Buenas,Crecimiento hogares,21.026651699683608,20.916159016734394
+Peso recalibrado sin Yerbas Buenas,Jefaturas esperadas,15.338122837436973,15.480986656887156
